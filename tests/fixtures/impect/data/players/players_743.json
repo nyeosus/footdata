@@ -1,0 +1,482 @@
+[
+ {
+  "id": 101,
+  "firstname": "Player",
+  "lastname": "1",
+  "commonname": "SV Werder Bremen #1",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 102,
+  "firstname": "Player",
+  "lastname": "2",
+  "commonname": "SV Werder Bremen #2",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 103,
+  "firstname": "Player",
+  "lastname": "3",
+  "commonname": "SV Werder Bremen #3",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 104,
+  "firstname": "Player",
+  "lastname": "4",
+  "commonname": "SV Werder Bremen #4",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 105,
+  "firstname": "Player",
+  "lastname": "5",
+  "commonname": "SV Werder Bremen #5",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 106,
+  "firstname": "Player",
+  "lastname": "6",
+  "commonname": "SV Werder Bremen #6",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 107,
+  "firstname": "Player",
+  "lastname": "7",
+  "commonname": "SV Werder Bremen #7",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 108,
+  "firstname": "Player",
+  "lastname": "8",
+  "commonname": "SV Werder Bremen #8",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 109,
+  "firstname": "Player",
+  "lastname": "9",
+  "commonname": "SV Werder Bremen #9",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 110,
+  "firstname": "Player",
+  "lastname": "10",
+  "commonname": "SV Werder Bremen #10",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 111,
+  "firstname": "Player",
+  "lastname": "11",
+  "commonname": "SV Werder Bremen #11",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 112,
+  "firstname": "Player",
+  "lastname": "12",
+  "commonname": "SV Werder Bremen #12",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 113,
+  "firstname": "Player",
+  "lastname": "13",
+  "commonname": "SV Werder Bremen #13",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 114,
+  "firstname": "Player",
+  "lastname": "14",
+  "commonname": "SV Werder Bremen #14",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 115,
+  "firstname": "Player",
+  "lastname": "15",
+  "commonname": "SV Werder Bremen #15",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 116,
+  "firstname": "Player",
+  "lastname": "16",
+  "commonname": "SV Werder Bremen #16",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9101,
+  "idMappings": []
+ },
+ {
+  "id": 201,
+  "firstname": "Player",
+  "lastname": "1",
+  "commonname": "FC Bayern München #1",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 202,
+  "firstname": "Player",
+  "lastname": "2",
+  "commonname": "FC Bayern München #2",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 203,
+  "firstname": "Player",
+  "lastname": "3",
+  "commonname": "FC Bayern München #3",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 204,
+  "firstname": "Player",
+  "lastname": "4",
+  "commonname": "FC Bayern München #4",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 205,
+  "firstname": "Player",
+  "lastname": "5",
+  "commonname": "FC Bayern München #5",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 206,
+  "firstname": "Player",
+  "lastname": "6",
+  "commonname": "FC Bayern München #6",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 207,
+  "firstname": "Player",
+  "lastname": "7",
+  "commonname": "FC Bayern München #7",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 208,
+  "firstname": "Player",
+  "lastname": "8",
+  "commonname": "FC Bayern München #8",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 209,
+  "firstname": "Player",
+  "lastname": "9",
+  "commonname": "FC Bayern München #9",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 210,
+  "firstname": "Player",
+  "lastname": "10",
+  "commonname": "FC Bayern München #10",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 211,
+  "firstname": "Player",
+  "lastname": "11",
+  "commonname": "FC Bayern München #11",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 212,
+  "firstname": "Player",
+  "lastname": "12",
+  "commonname": "FC Bayern München #12",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 213,
+  "firstname": "Player",
+  "lastname": "13",
+  "commonname": "FC Bayern München #13",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 214,
+  "firstname": "Player",
+  "lastname": "14",
+  "commonname": "FC Bayern München #14",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 215,
+  "firstname": "Player",
+  "lastname": "15",
+  "commonname": "FC Bayern München #15",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ },
+ {
+  "id": 216,
+  "firstname": "Player",
+  "lastname": "16",
+  "commonname": "FC Bayern München #16",
+  "birthdate": null,
+  "birthplace": null,
+  "leg": "RIGHT",
+  "countryIds": [
+   1
+  ],
+  "gender": "MALE",
+  "currentSquadId": 9102,
+  "idMappings": []
+ }
+]

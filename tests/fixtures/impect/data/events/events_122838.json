@@ -1,0 +1,5028 @@
+[
+ {
+  "index": 0,
+  "id": 1000000,
+  "gameTime": {
+   "gameTime": "00:00.0000",
+   "gameTimeInSec": 0.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 110,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "KICK_OFF",
+  "start": {
+   "coordinates": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": -10.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": -10.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "KICKOFF_WHISTLE",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 0,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 1,
+  "id": 1000001,
+  "gameTime": {
+   "gameTime": "00:57.0000",
+   "gameTimeInSec": 57.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 107,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 1,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 2,
+  "id": 1000002,
+  "gameTime": {
+   "gameTime": "01:00.0000",
+   "gameTimeInSec": 60.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 110,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 2,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 3,
+  "id": 1000003,
+  "gameTime": {
+   "gameTime": "01:57.0000",
+   "gameTimeInSec": 117.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 107,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 3,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 4,
+  "id": 1000004,
+  "gameTime": {
+   "gameTime": "02:00.0000",
+   "gameTimeInSec": 120.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 111,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 4,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 5,
+  "id": 1000005,
+  "gameTime": {
+   "gameTime": "02:57.0000",
+   "gameTimeInSec": 177.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 107,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 5,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 6,
+  "id": 1000006,
+  "gameTime": {
+   "gameTime": "03:00.0000",
+   "gameTimeInSec": 180.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 110,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 6,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 7,
+  "id": 1000007,
+  "gameTime": {
+   "gameTime": "03:57.0000",
+   "gameTimeInSec": 237.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 7,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 8,
+  "id": 1000008,
+  "gameTime": {
+   "gameTime": "04:00.0000",
+   "gameTimeInSec": 240.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 8,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 9,
+  "id": 1000009,
+  "gameTime": {
+   "gameTime": "04:01.0000",
+   "gameTimeInSec": 241.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "GOAL",
+  "start": {
+   "coordinates": {
+    "x": 52.5,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 52.5,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": null,
+  "action": "GOAL",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": null,
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 9,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 10,
+  "id": 1000010,
+  "gameTime": {
+   "gameTime": "04:57.0000",
+   "gameTimeInSec": 297.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 10,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 11,
+  "id": 1000011,
+  "gameTime": {
+   "gameTime": "05:00.0000",
+   "gameTimeInSec": 300.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 11,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 12,
+  "id": 1000012,
+  "gameTime": {
+   "gameTime": "05:57.0000",
+   "gameTimeInSec": 357.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 12,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 13,
+  "id": 1000013,
+  "gameTime": {
+   "gameTime": "06:00.0000",
+   "gameTimeInSec": 360.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 13,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 14,
+  "id": 1000014,
+  "gameTime": {
+   "gameTime": "06:57.0000",
+   "gameTimeInSec": 417.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 14,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 15,
+  "id": 1000015,
+  "gameTime": {
+   "gameTime": "07:00.0000",
+   "gameTimeInSec": 420.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 15,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 16,
+  "id": 1000016,
+  "gameTime": {
+   "gameTime": "07:01.0000",
+   "gameTimeInSec": 421.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "GOAL",
+  "start": {
+   "coordinates": {
+    "x": 52.5,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 52.5,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": null,
+  "action": "GOAL",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": null,
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 16,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 17,
+  "id": 1000017,
+  "gameTime": {
+   "gameTime": "07:57.0000",
+   "gameTimeInSec": 477.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 17,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 18,
+  "id": 1000018,
+  "gameTime": {
+   "gameTime": "08:00.0000",
+   "gameTimeInSec": 480.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 18,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 19,
+  "id": 1000019,
+  "gameTime": {
+   "gameTime": "08:57.0000",
+   "gameTimeInSec": 537.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 19,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 20,
+  "id": 1000020,
+  "gameTime": {
+   "gameTime": "09:00.0000",
+   "gameTimeInSec": 540.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 20,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 21,
+  "id": 1000021,
+  "gameTime": {
+   "gameTime": "09:57.0000",
+   "gameTimeInSec": 597.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 21,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 22,
+  "id": 1000022,
+  "gameTime": {
+   "gameTime": "10:00.0000",
+   "gameTimeInSec": 600.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 22,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 23,
+  "id": 1000023,
+  "gameTime": {
+   "gameTime": "10:57.0000",
+   "gameTimeInSec": 657.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 23,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 24,
+  "id": 1000024,
+  "gameTime": {
+   "gameTime": "11:00.0000",
+   "gameTimeInSec": 660.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 24,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 25,
+  "id": 1000025,
+  "gameTime": {
+   "gameTime": "11:57.0000",
+   "gameTimeInSec": 717.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 25,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 26,
+  "id": 1000026,
+  "gameTime": {
+   "gameTime": "12:00.0000",
+   "gameTimeInSec": 720.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 26,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 27,
+  "id": 1000027,
+  "gameTime": {
+   "gameTime": "12:57.0000",
+   "gameTimeInSec": 777.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 27,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 28,
+  "id": 1000028,
+  "gameTime": {
+   "gameTime": "13:00.0000",
+   "gameTimeInSec": 780.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 28,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 29,
+  "id": 1000029,
+  "gameTime": {
+   "gameTime": "13:57.0000",
+   "gameTimeInSec": 837.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 29,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 30,
+  "id": 1000030,
+  "gameTime": {
+   "gameTime": "14:00.0000",
+   "gameTimeInSec": 840.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 30,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 31,
+  "id": 1000031,
+  "gameTime": {
+   "gameTime": "14:57.0000",
+   "gameTimeInSec": 897.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 31,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 32,
+  "id": 1000032,
+  "gameTime": {
+   "gameTime": "15:00.0000",
+   "gameTimeInSec": 900.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 32,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 33,
+  "id": 1000033,
+  "gameTime": {
+   "gameTime": "15:30.0000",
+   "gameTimeInSec": 930.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 201,
+   "position": "GOALKEEPER",
+   "positionSide": "CENTER"
+  },
+  "pressure": 0.0,
+  "actionType": "FINAL_WHISTLE",
+  "start": {
+   "coordinates": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": null,
+  "action": "FINAL_WHISTLE",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": null,
+  "periodId": 1,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 33,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 34,
+  "id": 1000034,
+  "gameTime": {
+   "gameTime": "00:00.0000",
+   "gameTimeInSec": 0.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "KICK_OFF",
+  "start": {
+   "coordinates": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": -10.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": -10.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "KICKOFF_WHISTLE",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 34,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 35,
+  "id": 1000035,
+  "gameTime": {
+   "gameTime": "00:57.0000",
+   "gameTimeInSec": 57.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 107,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 35,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 36,
+  "id": 1000036,
+  "gameTime": {
+   "gameTime": "01:00.0000",
+   "gameTimeInSec": 60.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 110,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 36,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 37,
+  "id": 1000037,
+  "gameTime": {
+   "gameTime": "01:57.0000",
+   "gameTimeInSec": 117.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 107,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 37,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 38,
+  "id": 1000038,
+  "gameTime": {
+   "gameTime": "02:00.0000",
+   "gameTimeInSec": 120.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 111,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 38,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 39,
+  "id": 1000039,
+  "gameTime": {
+   "gameTime": "02:57.0000",
+   "gameTimeInSec": 177.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 107,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 39,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 40,
+  "id": 1000040,
+  "gameTime": {
+   "gameTime": "03:00.0000",
+   "gameTimeInSec": 180.0
+  },
+  "squadId": 9101,
+  "player": {
+   "id": 110,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9101,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 40,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 41,
+  "id": 1000041,
+  "gameTime": {
+   "gameTime": "03:57.0000",
+   "gameTimeInSec": 237.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 41,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 42,
+  "id": 1000042,
+  "gameTime": {
+   "gameTime": "04:00.0000",
+   "gameTimeInSec": 240.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 42,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 43,
+  "id": 1000043,
+  "gameTime": {
+   "gameTime": "04:01.0000",
+   "gameTimeInSec": 241.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "GOAL",
+  "start": {
+   "coordinates": {
+    "x": 52.5,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 52.5,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": null,
+  "action": "GOAL",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": null,
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 43,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 44,
+  "id": 1000044,
+  "gameTime": {
+   "gameTime": "04:57.0000",
+   "gameTimeInSec": 297.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 44,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 45,
+  "id": 1000045,
+  "gameTime": {
+   "gameTime": "05:00.0000",
+   "gameTimeInSec": 300.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 45,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 46,
+  "id": 1000046,
+  "gameTime": {
+   "gameTime": "05:57.0000",
+   "gameTimeInSec": 357.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 46,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 47,
+  "id": 1000047,
+  "gameTime": {
+   "gameTime": "06:00.0000",
+   "gameTimeInSec": 360.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 47,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 48,
+  "id": 1000048,
+  "gameTime": {
+   "gameTime": "06:57.0000",
+   "gameTimeInSec": 417.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 48,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 49,
+  "id": 1000049,
+  "gameTime": {
+   "gameTime": "07:00.0000",
+   "gameTimeInSec": 420.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 49,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 50,
+  "id": 1000050,
+  "gameTime": {
+   "gameTime": "07:01.0000",
+   "gameTimeInSec": 421.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "GOAL",
+  "start": {
+   "coordinates": {
+    "x": 52.5,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 52.5,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": null,
+  "action": "GOAL",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": null,
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 50,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 51,
+  "id": 1000051,
+  "gameTime": {
+   "gameTime": "07:57.0000",
+   "gameTimeInSec": 477.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 51,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 52,
+  "id": 1000052,
+  "gameTime": {
+   "gameTime": "08:00.0000",
+   "gameTimeInSec": 480.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 52,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 53,
+  "id": 1000053,
+  "gameTime": {
+   "gameTime": "08:57.0000",
+   "gameTimeInSec": 537.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 53,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 54,
+  "id": 1000054,
+  "gameTime": {
+   "gameTime": "09:00.0000",
+   "gameTimeInSec": 540.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 54,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 55,
+  "id": 1000055,
+  "gameTime": {
+   "gameTime": "09:57.0000",
+   "gameTimeInSec": 597.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 55,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 56,
+  "id": 1000056,
+  "gameTime": {
+   "gameTime": "10:00.0000",
+   "gameTimeInSec": 600.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 56,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 57,
+  "id": 1000057,
+  "gameTime": {
+   "gameTime": "10:57.0000",
+   "gameTimeInSec": 657.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 57,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 58,
+  "id": 1000058,
+  "gameTime": {
+   "gameTime": "11:00.0000",
+   "gameTimeInSec": 660.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 58,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 59,
+  "id": 1000059,
+  "gameTime": {
+   "gameTime": "11:57.0000",
+   "gameTimeInSec": 717.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 59,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 60,
+  "id": 1000060,
+  "gameTime": {
+   "gameTime": "12:00.0000",
+   "gameTimeInSec": 720.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 60,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 61,
+  "id": 1000061,
+  "gameTime": {
+   "gameTime": "12:57.0000",
+   "gameTimeInSec": 777.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 61,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 62,
+  "id": 1000062,
+  "gameTime": {
+   "gameTime": "13:00.0000",
+   "gameTimeInSec": 780.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 62,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 63,
+  "id": 1000063,
+  "gameTime": {
+   "gameTime": "13:57.0000",
+   "gameTimeInSec": 837.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 63,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 64,
+  "id": 1000064,
+  "gameTime": {
+   "gameTime": "14:00.0000",
+   "gameTimeInSec": 840.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 210,
+   "position": "CENTER_FORWARD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 64,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 65,
+  "id": 1000065,
+  "gameTime": {
+   "gameTime": "14:57.0000",
+   "gameTimeInSec": 897.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 207,
+   "position": "CENTRAL_MIDFIELD",
+   "positionSide": "RIGHT"
+  },
+  "pressure": 0.0,
+  "actionType": "PASS",
+  "start": {
+   "coordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "adjCoordinates": {
+    "x": 20.0,
+    "y": 5.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "adjCoordinates": {
+    "x": 35.0,
+    "y": 2.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "LOW_PASS",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": {
+   "distance": 10.0,
+   "angle": 0.0,
+   "receiver": null
+  },
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "SUCCESS",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 65,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 66,
+  "id": 1000066,
+  "gameTime": {
+   "gameTime": "15:00.0000",
+   "gameTimeInSec": 900.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 211,
+   "position": "CENTER_FORWARD",
+   "positionSide": "LEFT"
+  },
+  "pressure": 0.0,
+  "actionType": "SHOT",
+  "start": {
+   "coordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "adjCoordinates": {
+    "x": 36.0,
+    "y": -1.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": {
+   "coordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 150.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "action": "MID_RANGE_SHOT",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": {
+   "distance": 15.0,
+   "angle": 30.0,
+   "targetPoint": {
+    "y": 0.5,
+    "z": 1.0
+   }
+  },
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": "FAIL",
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 66,
+  "inferredSetPiece": false
+ },
+ {
+  "index": 67,
+  "id": 1000067,
+  "gameTime": {
+   "gameTime": "15:30.0000",
+   "gameTimeInSec": 930.0
+  },
+  "squadId": 9102,
+  "player": {
+   "id": 201,
+   "position": "GOALKEEPER",
+   "positionSide": "CENTER"
+  },
+  "pressure": 0.0,
+  "actionType": "FINAL_WHISTLE",
+  "start": {
+   "coordinates": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "adjCoordinates": {
+    "x": 0.0,
+    "y": 0.0
+   },
+   "packingZone": null,
+   "pitchPosition": "ATTACKING_THIRD",
+   "lane": "CENTER"
+  },
+  "end": null,
+  "action": "FINAL_WHISTLE",
+  "phase": "IN_POSSESSION",
+  "duel": null,
+  "shot": null,
+  "pass": null,
+  "currentAttackingSquadId": 9102,
+  "bodyPart": "FOOT",
+  "bodyPartExtended": "FOOT",
+  "previousPassHeight": null,
+  "duration": 0.5,
+  "opponents": 11,
+  "pxT": {
+   "team": 0.0,
+   "opponent": 0.0
+  },
+  "distanceToGoal": 15.0,
+  "result": null,
+  "periodId": 2,
+  "pressingPlayerId": null,
+  "fouledPlayerId": null,
+  "distanceToOpponent": "MEDIUM",
+  "formation": {
+   "team": "4-4-2",
+   "opponent": "4-4-2"
+  },
+  "setPiece": null,
+  "sequenceIndex": 67,
+  "inferredSetPiece": false
+ }
+]

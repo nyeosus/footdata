@@ -1,0 +1,1650 @@
+[
+ {
+  "id": "90c00499-fb93-5024-8cfc-fefd2665615f",
+  "index": 1,
+  "period": 1,
+  "timestamp": "00:00:00.000",
+  "minute": 0,
+  "second": 0,
+  "type": {
+   "id": 35,
+   "name": "Starting XI"
+  },
+  "possession": 1,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "duration": 0.0,
+  "tactics": {
+   "formation": 442,
+   "lineup": [
+    {
+     "player": {
+      "id": 301,
+      "name": "Argentina #1"
+     },
+     "position": {
+      "id": 1,
+      "name": "Goalkeeper"
+     },
+     "jersey_number": 1
+    },
+    {
+     "player": {
+      "id": 302,
+      "name": "Argentina #2"
+     },
+     "position": {
+      "id": 2,
+      "name": "Right Back"
+     },
+     "jersey_number": 2
+    },
+    {
+     "player": {
+      "id": 303,
+      "name": "Argentina #3"
+     },
+     "position": {
+      "id": 3,
+      "name": "Right Center Back"
+     },
+     "jersey_number": 3
+    },
+    {
+     "player": {
+      "id": 304,
+      "name": "Argentina #4"
+     },
+     "position": {
+      "id": 5,
+      "name": "Left Center Back"
+     },
+     "jersey_number": 4
+    },
+    {
+     "player": {
+      "id": 305,
+      "name": "Argentina #5"
+     },
+     "position": {
+      "id": 6,
+      "name": "Left Back"
+     },
+     "jersey_number": 5
+    },
+    {
+     "player": {
+      "id": 306,
+      "name": "Argentina #6"
+     },
+     "position": {
+      "id": 12,
+      "name": "Right Midfield"
+     },
+     "jersey_number": 6
+    },
+    {
+     "player": {
+      "id": 307,
+      "name": "Argentina #7"
+     },
+     "position": {
+      "id": 13,
+      "name": "Right Center Midfield"
+     },
+     "jersey_number": 7
+    },
+    {
+     "player": {
+      "id": 308,
+      "name": "Argentina #8"
+     },
+     "position": {
+      "id": 15,
+      "name": "Left Center Midfield"
+     },
+     "jersey_number": 8
+    },
+    {
+     "player": {
+      "id": 309,
+      "name": "Argentina #9"
+     },
+     "position": {
+      "id": 16,
+      "name": "Left Midfield"
+     },
+     "jersey_number": 9
+    },
+    {
+     "player": {
+      "id": 310,
+      "name": "Argentina #10"
+     },
+     "position": {
+      "id": 22,
+      "name": "Right Center Forward"
+     },
+     "jersey_number": 10
+    },
+    {
+     "player": {
+      "id": 311,
+      "name": "Argentina #11"
+     },
+     "position": {
+      "id": 24,
+      "name": "Left Center Forward"
+     },
+     "jersey_number": 11
+    }
+   ]
+  }
+ },
+ {
+  "id": "c2ce4133-5b81-5607-b327-34b51d7f1e1e",
+  "index": 2,
+  "period": 1,
+  "timestamp": "00:00:00.000",
+  "minute": 0,
+  "second": 0,
+  "type": {
+   "id": 35,
+   "name": "Starting XI"
+  },
+  "possession": 2,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "duration": 0.0,
+  "tactics": {
+   "formation": 442,
+   "lineup": [
+    {
+     "player": {
+      "id": 401,
+      "name": "France #1"
+     },
+     "position": {
+      "id": 1,
+      "name": "Goalkeeper"
+     },
+     "jersey_number": 1
+    },
+    {
+     "player": {
+      "id": 402,
+      "name": "France #2"
+     },
+     "position": {
+      "id": 2,
+      "name": "Right Back"
+     },
+     "jersey_number": 2
+    },
+    {
+     "player": {
+      "id": 403,
+      "name": "France #3"
+     },
+     "position": {
+      "id": 3,
+      "name": "Right Center Back"
+     },
+     "jersey_number": 3
+    },
+    {
+     "player": {
+      "id": 404,
+      "name": "France #4"
+     },
+     "position": {
+      "id": 5,
+      "name": "Left Center Back"
+     },
+     "jersey_number": 4
+    },
+    {
+     "player": {
+      "id": 405,
+      "name": "France #5"
+     },
+     "position": {
+      "id": 6,
+      "name": "Left Back"
+     },
+     "jersey_number": 5
+    },
+    {
+     "player": {
+      "id": 406,
+      "name": "France #6"
+     },
+     "position": {
+      "id": 12,
+      "name": "Right Midfield"
+     },
+     "jersey_number": 6
+    },
+    {
+     "player": {
+      "id": 407,
+      "name": "France #7"
+     },
+     "position": {
+      "id": 13,
+      "name": "Right Center Midfield"
+     },
+     "jersey_number": 7
+    },
+    {
+     "player": {
+      "id": 408,
+      "name": "France #8"
+     },
+     "position": {
+      "id": 15,
+      "name": "Left Center Midfield"
+     },
+     "jersey_number": 8
+    },
+    {
+     "player": {
+      "id": 409,
+      "name": "France #9"
+     },
+     "position": {
+      "id": 16,
+      "name": "Left Midfield"
+     },
+     "jersey_number": 9
+    },
+    {
+     "player": {
+      "id": 410,
+      "name": "France #10"
+     },
+     "position": {
+      "id": 22,
+      "name": "Right Center Forward"
+     },
+     "jersey_number": 10
+    },
+    {
+     "player": {
+      "id": 411,
+      "name": "France #11"
+     },
+     "position": {
+      "id": 24,
+      "name": "Left Center Forward"
+     },
+     "jersey_number": 11
+    }
+   ]
+  }
+ },
+ {
+  "id": "df031825-901d-52f9-b804-aaaf12d8fa7a",
+  "index": 3,
+  "period": 1,
+  "timestamp": "00:00:00.000",
+  "minute": 0,
+  "second": 0,
+  "type": {
+   "id": 18,
+   "name": "Half Start"
+  },
+  "possession": 3,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  }
+ },
+ {
+  "id": "92f4c1dd-ec13-578b-a314-7786c7ab2186",
+  "index": 4,
+  "period": 1,
+  "timestamp": "00:00:00.000",
+  "minute": 0,
+  "second": 0,
+  "type": {
+   "id": 18,
+   "name": "Half Start"
+  },
+  "possession": 4,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  }
+ },
+ {
+  "id": "01b63bb4-e230-5894-ab44-e4b2c58af3e4",
+  "index": 5,
+  "period": 1,
+  "timestamp": "00:01:28.000",
+  "minute": 1,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 5,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 307,
+   "name": "Argentina #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 310,
+    "name": "Argentina #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "cdd0cb3c-1eb9-5e95-87e1-a803bdd0fe10",
+  "index": 6,
+  "period": 1,
+  "timestamp": "00:01:30.000",
+  "minute": 1,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 6,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 310,
+   "name": "Argentina #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "01b63bb4-e230-5894-ab44-e4b2c58af3e4",
+   "outcome": {
+    "id": 97,
+    "name": "Goal"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "1fcc208b-2b7e-5ff8-b99a-800c6e4afc7c",
+  "index": 7,
+  "period": 1,
+  "timestamp": "00:02:58.000",
+  "minute": 2,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 7,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 307,
+   "name": "Argentina #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 310,
+    "name": "Argentina #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "3ccf5413-7f4b-5eef-9e5c-42a9266c5954",
+  "index": 8,
+  "period": 1,
+  "timestamp": "00:03:00.000",
+  "minute": 3,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 8,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 311,
+   "name": "Argentina #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "1fcc208b-2b7e-5ff8-b99a-800c6e4afc7c",
+   "outcome": {
+    "id": 98,
+    "name": "Off T"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "4f2774aa-2ab7-5310-9728-ad476fe1bc0c",
+  "index": 9,
+  "period": 1,
+  "timestamp": "00:04:28.000",
+  "minute": 4,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 9,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 307,
+   "name": "Argentina #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 310,
+    "name": "Argentina #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    106.0,
+    38.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "78943bb7-1349-535d-bb16-68b622406a8e",
+  "index": 10,
+  "period": 1,
+  "timestamp": "00:04:30.000",
+  "minute": 4,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 10,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 310,
+   "name": "Argentina #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   106.0,
+   38.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "4f2774aa-2ab7-5310-9728-ad476fe1bc0c",
+   "outcome": {
+    "id": 97,
+    "name": "Goal"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "65f564ca-422c-5ee0-a422-7c98f0db525d",
+  "index": 11,
+  "period": 1,
+  "timestamp": "00:05:58.000",
+  "minute": 5,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 11,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "player": {
+   "id": 407,
+   "name": "France #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 410,
+    "name": "France #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "bfe1459b-7a12-56c0-b4d9-adf849bcbb23",
+  "index": 12,
+  "period": 1,
+  "timestamp": "00:06:00.000",
+  "minute": 6,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 12,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "player": {
+   "id": 410,
+   "name": "France #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "65f564ca-422c-5ee0-a422-7c98f0db525d",
+   "outcome": {
+    "id": 97,
+    "name": "Goal"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "515c802d-b1a4-55cc-a813-874d8e143d26",
+  "index": 13,
+  "period": 1,
+  "timestamp": "00:07:28.000",
+  "minute": 7,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 13,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "player": {
+   "id": 407,
+   "name": "France #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 410,
+    "name": "France #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "aerial_won": true
+  }
+ },
+ {
+  "id": "dc0c1058-2072-51aa-a0ed-219339a03be4",
+  "index": 14,
+  "period": 1,
+  "timestamp": "00:07:30.000",
+  "minute": 7,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 14,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "player": {
+   "id": 411,
+   "name": "France #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "515c802d-b1a4-55cc-a813-874d8e143d26",
+   "outcome": {
+    "id": 98,
+    "name": "Off T"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "5223c828-f8eb-513d-b887-8a705a149bfe",
+  "index": 15,
+  "period": 1,
+  "timestamp": "00:08:30.000",
+  "minute": 8,
+  "second": 30,
+  "type": {
+   "id": 34,
+   "name": "Half End"
+  },
+  "possession": 15,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  }
+ },
+ {
+  "id": "5a6d91f1-9caa-53de-b323-36c7190f3efe",
+  "index": 16,
+  "period": 1,
+  "timestamp": "00:08:30.000",
+  "minute": 8,
+  "second": 30,
+  "type": {
+   "id": 34,
+   "name": "Half End"
+  },
+  "possession": 16,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  }
+ },
+ {
+  "id": "affad4cf-b065-5537-ae62-ab42ce6e2903",
+  "index": 17,
+  "period": 2,
+  "timestamp": "00:00:00.000",
+  "minute": 45,
+  "second": 0,
+  "type": {
+   "id": 18,
+   "name": "Half Start"
+  },
+  "possession": 17,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  }
+ },
+ {
+  "id": "88b09634-438b-5627-85f2-67b6b1183a12",
+  "index": 18,
+  "period": 2,
+  "timestamp": "00:00:00.000",
+  "minute": 45,
+  "second": 0,
+  "type": {
+   "id": 18,
+   "name": "Half Start"
+  },
+  "possession": 18,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  }
+ },
+ {
+  "id": "d0c4da50-d5a2-51fb-8d06-2502ec1ba72e",
+  "index": 19,
+  "period": 2,
+  "timestamp": "00:01:28.000",
+  "minute": 46,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 19,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 307,
+   "name": "Argentina #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 310,
+    "name": "Argentina #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "ca909cec-d2b0-5191-8146-76d2c92c6e84",
+  "index": 20,
+  "period": 2,
+  "timestamp": "00:01:30.000",
+  "minute": 46,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 20,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 310,
+   "name": "Argentina #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "d0c4da50-d5a2-51fb-8d06-2502ec1ba72e",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "a5d73485-3dc8-5f87-a304-ef44c6edbef3",
+  "index": 21,
+  "period": 2,
+  "timestamp": "00:02:58.000",
+  "minute": 47,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 21,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 307,
+   "name": "Argentina #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 310,
+    "name": "Argentina #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "d0beae80-b04b-503e-93c1-fe71f4660b07",
+  "index": 22,
+  "period": 2,
+  "timestamp": "00:03:00.000",
+  "minute": 48,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 22,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "player": {
+   "id": 311,
+   "name": "Argentina #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "a5d73485-3dc8-5f87-a304-ef44c6edbef3",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "65eb6b95-248e-5fe6-904b-4b495bec24a7",
+  "index": 23,
+  "period": 2,
+  "timestamp": "00:04:28.000",
+  "minute": 49,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 23,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "player": {
+   "id": 407,
+   "name": "France #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 410,
+    "name": "France #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "10767e91-8b50-5207-9a34-fab81bdc1d5e",
+  "index": 24,
+  "period": 2,
+  "timestamp": "00:04:30.000",
+  "minute": 49,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 24,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "player": {
+   "id": 410,
+   "name": "France #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "65eb6b95-248e-5fe6-904b-4b495bec24a7",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "2bece83b-c57b-54a0-b1be-c4d379ffd72a",
+  "index": 25,
+  "period": 2,
+  "timestamp": "00:05:58.000",
+  "minute": 50,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 25,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "player": {
+   "id": 407,
+   "name": "France #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 410,
+    "name": "France #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "ef2146ee-da66-53a1-a1bc-ae8450583469",
+  "index": 26,
+  "period": 2,
+  "timestamp": "00:06:00.000",
+  "minute": 51,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 26,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "player": {
+   "id": 411,
+   "name": "France #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "2bece83b-c57b-54a0-b1be-c4d379ffd72a",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "fca7afc5-efaf-5488-a09c-1fac480d48e3",
+  "index": 27,
+  "period": 2,
+  "timestamp": "00:07:00.000",
+  "minute": 52,
+  "second": 0,
+  "type": {
+   "id": 34,
+   "name": "Half End"
+  },
+  "possession": 27,
+  "possession_team": {
+   "id": 9203,
+   "name": "Argentina"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9203,
+   "name": "Argentina"
+  }
+ },
+ {
+  "id": "4317c01d-a077-5b00-932c-6ddbab0a4912",
+  "index": 28,
+  "period": 2,
+  "timestamp": "00:07:00.000",
+  "minute": 52,
+  "second": 0,
+  "type": {
+   "id": 34,
+   "name": "Half End"
+  },
+  "possession": 28,
+  "possession_team": {
+   "id": 9204,
+   "name": "France"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9204,
+   "name": "France"
+  }
+ }
+]

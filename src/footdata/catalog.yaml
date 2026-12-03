@@ -1,0 +1,205 @@
+# footdata catalog: what each source offers, under which licence.
+#
+# Competition names are canonical (StatsBomb's naming); `aliases` maps extra spellings
+# users may type. Seasons are canonical "YYYY/YY" for split-year leagues and "YYYY"
+# for tournaments. `coverage` says how complete each competition-season is; read it
+# before treating numbers as league-wide.
+
+aliases:
+  "La Liga": ["laliga", "liga", "spain", "primera division", "primera división", "laliga ea sports"]
+  "Premier League": ["epl", "england", "english premier league", "pl"]
+  "Serie A": ["italy", "serie a tim"]
+  "1. Bundesliga": ["bundesliga", "germany", "1 bundesliga"]
+  "2. Bundesliga": ["2 bundesliga", "bundesliga 2", "zweite bundesliga"]
+  "Metrica Sample Data": ["metrica", "metrica sample", "sample data"]
+  "Ligue 1": ["france", "ligue 1 uber eats"]
+  "FIFA World Cup": ["world cup", "wc", "fifa wc", "mens world cup", "men's world cup"]
+  "UEFA Euro": ["euro", "euros", "european championship", "uefa european championship"]
+  "Champions League": ["ucl", "uefa champions league", "european cup"]
+  "Women's World Cup": ["wwc", "fifa women's world cup", "womens world cup"]
+  "UEFA Women's Euro": ["women's euro", "womens euro", "weuro"]
+  "FA Women's Super League": ["wsl", "fawsl", "women's super league"]
+  "Major League Soccer": ["mls"]
+  "Copa America": ["copa américa"]
+  "African Cup of Nations": ["afcon", "africa cup of nations"]
+
+sources:
+  statsbomb:
+    name: "StatsBomb open data"
+    homepage: "https://github.com/statsbomb/open-data"
+    licence: "StatsBomb open data user agreement: non-commercial use, attribution required (https://github.com/statsbomb/open-data/blob/master/LICENSE.pdf)"
+    attribution: "Data provided by Hudl StatsBomb. Credit StatsBomb and use their logo when publishing."
+    base_url: "https://raw.githubusercontent.com/statsbomb/open-data/master/"
+    kinds: [events, freeze_frames, lineups]
+    seasons:
+      - {competition: "1. Bundesliga", season: "2015/16", competition_id: 9, season_id: 27, matches: 34, kinds: [events, lineups], coverage: "34 matches, all involving Bayer Leverkusen (not league-wide)"}
+      - {competition: "1. Bundesliga", season: "2023/24", competition_id: 9, season_id: 281, matches: 34, kinds: [events, freeze_frames, lineups], coverage: "34 matches, all involving Bayer Leverkusen (not league-wide); 360 freeze frames where available"}
+      - {competition: "African Cup of Nations", season: "2023", competition_id: 1267, season_id: 107, matches: 52, kinds: [events, freeze_frames, lineups], coverage: "complete tournament (52 matches); 360 freeze frames where available"}
+      - {competition: "Champions League", season: "1970/71", competition_id: 16, season_id: 276, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "1971/72", competition_id: 16, season_id: 71, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "1972/73", competition_id: 16, season_id: 277, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "1999/00", competition_id: 16, season_id: 76, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2003/04", competition_id: 16, season_id: 44, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2004/05", competition_id: 16, season_id: 37, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2006/07", competition_id: 16, season_id: 39, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2008/09", competition_id: 16, season_id: 41, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2009/10", competition_id: 16, season_id: 21, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2010/11", competition_id: 16, season_id: 22, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2011/12", competition_id: 16, season_id: 23, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2012/13", competition_id: 16, season_id: 24, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2013/14", competition_id: 16, season_id: 25, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2014/15", competition_id: 16, season_id: 26, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2015/16", competition_id: 16, season_id: 27, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2016/17", competition_id: 16, season_id: 2, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2017/18", competition_id: 16, season_id: 1, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Champions League", season: "2018/19", competition_id: 16, season_id: 4, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Copa America", season: "2024", competition_id: 223, season_id: 282, matches: 32, kinds: [events, lineups], coverage: "complete tournament (32 matches)"}
+      - {competition: "Copa del Rey", season: "1977/78", competition_id: 87, season_id: 279, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Copa del Rey", season: "1982/83", competition_id: 87, season_id: 268, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Copa del Rey", season: "1983/84", competition_id: 87, season_id: 84, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "FA Women's Super League", season: "2018/19", competition_id: 37, season_id: 4, matches: 107, kinds: [events, lineups], coverage: "107 matches"}
+      - {competition: "FA Women's Super League", season: "2019/20", competition_id: 37, season_id: 42, matches: 87, kinds: [events, lineups], coverage: "87 matches"}
+      - {competition: "FA Women's Super League", season: "2020/21", competition_id: 37, season_id: 90, matches: 131, kinds: [events, lineups], coverage: "131 matches"}
+      - {competition: "FA Women's Super League", season: "2023/24", competition_id: 37, season_id: 281, matches: 132, kinds: [events, lineups], coverage: "132 matches"}
+      - {competition: "FIFA U20 World Cup", season: "1979", competition_id: 1470, season_id: 274, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "FIFA World Cup", season: "1958", competition_id: 43, season_id: 269, matches: 2, kinds: [events, lineups], coverage: "2 matches, all involving Brazil (not league-wide)"}
+      - {competition: "FIFA World Cup", season: "1962", competition_id: 43, season_id: 270, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "FIFA World Cup", season: "1970", competition_id: 43, season_id: 272, matches: 6, kinds: [events, lineups], coverage: "6 matches, all involving Brazil (not league-wide)"}
+      - {competition: "FIFA World Cup", season: "1974", competition_id: 43, season_id: 51, matches: 6, kinds: [events, lineups], coverage: "6 matches"}
+      - {competition: "FIFA World Cup", season: "1986", competition_id: 43, season_id: 54, matches: 3, kinds: [events, lineups], coverage: "3 matches, all involving Argentina (not league-wide)"}
+      - {competition: "FIFA World Cup", season: "1990", competition_id: 43, season_id: 55, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "FIFA World Cup", season: "2018", competition_id: 43, season_id: 3, matches: 64, kinds: [events, lineups], coverage: "complete tournament (64 matches)"}
+      - {competition: "FIFA World Cup", season: "2022", competition_id: 43, season_id: 106, matches: 64, kinds: [events, freeze_frames, lineups], coverage: "complete tournament (64 matches); 360 freeze frames where available"}
+      - {competition: "Frauen Bundesliga", season: "2023/24", competition_id: 135, season_id: 281, matches: 132, kinds: [events, lineups], coverage: "132 matches"}
+      - {competition: "Indian Super league", season: "2021/22", competition_id: 1238, season_id: 108, matches: 115, kinds: [events, lineups], coverage: "115 matches"}
+      - {competition: "La Liga", season: "1973/74", competition_id: 11, season_id: 278, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "La Liga", season: "2004/05", competition_id: 11, season_id: 37, matches: 7, kinds: [events, lineups], coverage: "7 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2005/06", competition_id: 11, season_id: 38, matches: 17, kinds: [events, lineups], coverage: "17 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2006/07", competition_id: 11, season_id: 39, matches: 26, kinds: [events, lineups], coverage: "26 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2007/08", competition_id: 11, season_id: 40, matches: 27, kinds: [events, lineups], coverage: "27 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2008/09", competition_id: 11, season_id: 41, matches: 31, kinds: [events, lineups], coverage: "31 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2009/10", competition_id: 11, season_id: 21, matches: 35, kinds: [events, lineups], coverage: "35 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2010/11", competition_id: 11, season_id: 22, matches: 33, kinds: [events, lineups], coverage: "33 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2011/12", competition_id: 11, season_id: 23, matches: 37, kinds: [events, lineups], coverage: "37 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2012/13", competition_id: 11, season_id: 24, matches: 32, kinds: [events, lineups], coverage: "32 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2013/14", competition_id: 11, season_id: 25, matches: 31, kinds: [events, lineups], coverage: "31 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2014/15", competition_id: 11, season_id: 26, matches: 38, kinds: [events, lineups], coverage: "38 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2015/16", competition_id: 11, season_id: 27, matches: 380, kinds: [events, lineups], coverage: "complete season (380 matches)"}
+      - {competition: "La Liga", season: "2016/17", competition_id: 11, season_id: 2, matches: 34, kinds: [events, lineups], coverage: "34 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2017/18", competition_id: 11, season_id: 1, matches: 36, kinds: [events, lineups], coverage: "36 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2018/19", competition_id: 11, season_id: 4, matches: 34, kinds: [events, lineups], coverage: "34 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2019/20", competition_id: 11, season_id: 42, matches: 33, kinds: [events, lineups], coverage: "33 matches, all involving Barcelona (not league-wide)"}
+      - {competition: "La Liga", season: "2020/21", competition_id: 11, season_id: 90, matches: 35, kinds: [events, freeze_frames, lineups], coverage: "35 matches, all involving Barcelona (not league-wide); 360 freeze frames where available"}
+      - {competition: "Liga F", season: "2023/24", competition_id: 182, season_id: 281, matches: 240, kinds: [events, lineups], coverage: "240 matches"}
+      - {competition: "Liga Profesional", season: "1981", competition_id: 81, season_id: 275, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Liga Profesional", season: "1997/98", competition_id: 81, season_id: 48, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Ligue 1", season: "2015/16", competition_id: 7, season_id: 27, matches: 377, kinds: [events, lineups], coverage: "377 of 380 matches"}
+      - {competition: "Ligue 1", season: "2021/22", competition_id: 7, season_id: 108, matches: 26, kinds: [events, freeze_frames, lineups], coverage: "26 matches, all involving Paris Saint-Germain (not league-wide); 360 freeze frames where available"}
+      - {competition: "Ligue 1", season: "2022/23", competition_id: 7, season_id: 235, matches: 32, kinds: [events, freeze_frames, lineups], coverage: "32 matches, all involving Paris Saint-Germain (not league-wide); 360 freeze frames where available"}
+      - {competition: "Major League Soccer", season: "2023", competition_id: 44, season_id: 107, matches: 6, kinds: [events, freeze_frames, lineups], coverage: "6 matches, all involving Inter Miami (not league-wide); 360 freeze frames where available"}
+      - {competition: "NWSL", season: "2018", competition_id: 49, season_id: 3, matches: 36, kinds: [events, lineups], coverage: "36 matches"}
+      - {competition: "NWSL", season: "2023", competition_id: 49, season_id: 107, matches: 137, kinds: [events, lineups], coverage: "137 matches"}
+      - {competition: "North American League", season: "1977", competition_id: 116, season_id: 68, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Premier League", season: "2003/04", competition_id: 2, season_id: 44, matches: 38, kinds: [events, lineups], coverage: "38 matches, all involving Arsenal (not league-wide)"}
+      - {competition: "Premier League", season: "2015/16", competition_id: 2, season_id: 27, matches: 380, kinds: [events, lineups], coverage: "complete season (380 matches)"}
+      - {competition: "Serie A", season: "1986/87", competition_id: 12, season_id: 86, matches: 1, kinds: [events, lineups], coverage: "1 match only"}
+      - {competition: "Serie A", season: "2015/16", competition_id: 12, season_id: 27, matches: 380, kinds: [events, lineups], coverage: "complete season (380 matches)"}
+      - {competition: "Serie A Women", season: "2023/24", competition_id: 131, season_id: 281, matches: 130, kinds: [events, lineups], coverage: "130 matches"}
+      - {competition: "UEFA Euro", season: "2020", competition_id: 55, season_id: 43, matches: 51, kinds: [events, freeze_frames, lineups], coverage: "complete tournament (51 matches); 360 freeze frames where available"}
+      - {competition: "UEFA Euro", season: "2024", competition_id: 55, season_id: 282, matches: 51, kinds: [events, freeze_frames, lineups], coverage: "complete tournament (51 matches); 360 freeze frames where available"}
+      - {competition: "UEFA Europa League", season: "1988/89", competition_id: 35, season_id: 75, matches: 3, kinds: [events, lineups], coverage: "3 matches, all involving Napoli (not league-wide)"}
+      - {competition: "UEFA Women's Euro", season: "2022", competition_id: 53, season_id: 106, matches: 31, kinds: [events, freeze_frames, lineups], coverage: "complete tournament (31 matches); 360 freeze frames where available"}
+      - {competition: "UEFA Women's Euro", season: "2025", competition_id: 53, season_id: 315, matches: 31, kinds: [events, freeze_frames, lineups], coverage: "complete tournament (31 matches); 360 freeze frames where available"}
+      - {competition: "Women's World Cup", season: "2019", competition_id: 72, season_id: 30, matches: 52, kinds: [events, lineups], coverage: "complete tournament (52 matches)"}
+      - {competition: "Women's World Cup", season: "2023", competition_id: 72, season_id: 107, matches: 64, kinds: [events, freeze_frames, lineups], coverage: "complete tournament (64 matches); 360 freeze frames where available"}
+
+  wyscout:
+    name: "Wyscout public dataset (Pappalardo et al., 2019)"
+    homepage: "https://doi.org/10.6084/m9.figshare.c.4415000"
+    licence: "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    attribution: "Pappalardo, L., Cintia, P., Rossi, A. et al. A public data set of spatio-temporal match events in soccer competitions. Sci Data 6, 236 (2019). https://doi.org/10.1038/s41597-019-0247-7. Per-match files processed by koenvo/wyscout-soccer-match-event-dataset."
+    base_url: "https://raw.githubusercontent.com/koenvo/wyscout-soccer-match-event-dataset/main/"
+    kinds: [events, lineups]
+    seasons:
+      - {competition: "Premier League", season: "2017/18", matches_file: "matches_England.json", matches: 380, kinds: [events, lineups], coverage: "complete season (380 matches)"}
+      - {competition: "La Liga", season: "2017/18", matches_file: "matches_Spain.json", matches: 380, kinds: [events, lineups], coverage: "complete season (380 matches)"}
+      - {competition: "Serie A", season: "2017/18", matches_file: "matches_Italy.json", matches: 380, kinds: [events, lineups], coverage: "complete season (380 matches)"}
+      - {competition: "1. Bundesliga", season: "2017/18", matches_file: "matches_Germany.json", matches: 306, kinds: [events, lineups], coverage: "complete season (306 matches)"}
+      - {competition: "Ligue 1", season: "2017/18", matches_file: "matches_France.json", matches: 380, kinds: [events, lineups], coverage: "complete season (380 matches)"}
+      - {competition: "FIFA World Cup", season: "2018", matches_file: "matches_World_Cup.json", matches: 64, kinds: [events, lineups], coverage: "complete tournament (64 matches)"}
+      - {competition: "UEFA Euro", season: "2016", matches_file: "matches_European_Championship.json", matches: 51, kinds: [events, lineups], coverage: "complete tournament (51 matches)"}
+
+  impect:
+    name: "Impect open data"
+    homepage: "https://github.com/ImpectAPI/open-data"
+    licence: "IMPECT Terms of Use (https://github.com/ImpectAPI/open-data/blob/main/LICENSE.pdf): analytical/research use only, non-commercial; no editing, redistribution or reproduction of the data; credit IMPECT when publishing insights"
+    attribution: "Data provided by Impect. Credit Impect and use their logo (img/ folder of the open-data repo) when publishing."
+    base_url: "https://raw.githubusercontent.com/ImpectAPI/open-data/main/"
+    kinds: [events, lineups]
+    seasons:
+      - {competition: "1. Bundesliga", season: "2023/24", iteration_id: 743, matches: 306, kinds: [events, lineups], coverage: "complete season (306 matches)"}
+
+  # --- tracking sources (phase 2) ---------------------------------------------------
+  idsse:
+    name: "IDSSE (DFL/Sportec) integrated event + tracking dataset"
+    homepage: "https://huggingface.co/datasets/pysport/idsse-data"
+    licence: "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
+    attribution: "Bassek, M., Rein, R., Weber, H. et al. An integrated dataset of spatiotemporal and event data in elite soccer. Sci Data 12, 195 (2025). https://doi.org/10.1038/s41597-025-04505-y. Data: DFL Deutsche Fussball Liga / Sportec Solutions."
+    base_url: "https://huggingface.co/datasets/pysport/idsse-data/resolve/main/"
+    kinds: [events, tracking, lineups]
+    seasons:
+      - competition: "1. Bundesliga"
+        season: "2022/23"
+        dfl_competition: "DFL-COM-000001"
+        matches: 2
+        kinds: [events, tracking, lineups]
+        coverage: "2 matches (final matchday), tracking at 25 fps"
+        # scores and team ids from each match's DFL_02_01_matchinformation XML (Result, HomeTeamId, GuestTeamId)
+        fixtures:
+          - {id: "J03WMX", date: "2023-05-27", home: "1. FC Köln", away: "FC Bayern München", home_id: "DFL-CLU-000008", away_id: "DFL-CLU-00000G", home_score: 1, away_score: 2}
+          - {id: "J03WN1", date: "2023-05-27", home: "VfL Bochum 1848", away: "Bayer 04 Leverkusen", home_id: "DFL-CLU-00000S", away_id: "DFL-CLU-00000B", home_score: 3, away_score: 0}
+      - competition: "2. Bundesliga"
+        season: "2022/23"
+        dfl_competition: "DFL-COM-000002"
+        matches: 5
+        kinds: [events, tracking, lineups]
+        coverage: "5 matches, all involving Fortuna Düsseldorf (not league-wide), tracking at 25 fps"
+        fixtures:
+          - {id: "J03WOH", date: "2022-08-26", home: "Fortuna Düsseldorf", away: "SSV Jahn Regensburg", home_id: "DFL-CLU-00000P", away_id: "DFL-CLU-000011", home_score: 4, away_score: 0}
+          - {id: "J03WOY", date: "2022-09-10", home: "Fortuna Düsseldorf", away: "F.C. Hansa Rostock", home_id: "DFL-CLU-00000P", away_id: "DFL-CLU-00000Q", home_score: 3, away_score: 1}
+          - {id: "J03WPY", date: "2022-10-15", home: "Fortuna Düsseldorf", away: "1. FC Nürnberg", home_id: "DFL-CLU-00000P", away_id: "DFL-CLU-000005", home_score: 0, away_score: 1}
+          - {id: "J03WQQ", date: "2022-11-05", home: "Fortuna Düsseldorf", away: "FC St. Pauli", home_id: "DFL-CLU-00000P", away_id: "DFL-CLU-00000H", home_score: 1, away_score: 0}
+          - {id: "J03WR9", date: "2022-11-11", home: "Fortuna Düsseldorf", away: "1. FC Kaiserslautern", home_id: "DFL-CLU-00000P", away_id: "DFL-CLU-00000I", home_score: 1, away_score: 2}
+
+  metrica:
+    name: "Metrica Sports sample data"
+    homepage: "https://github.com/metrica-sports/sample-data"
+    licence: "No licence stated in the repository (all rights reserved): personal, non-commercial use only; do not redistribute"
+    attribution: "Data: Metrica Sports sample data (https://github.com/metrica-sports/sample-data)."
+    base_url: "https://raw.githubusercontent.com/metrica-sports/sample-data/master/"
+    kinds: [events, tracking]
+    seasons:
+      - competition: "Metrica Sample Data"
+        season: "sample"
+        matches: 3
+        kinds: [events, tracking]
+        coverage: "3 anonymised matches; tracking at 25 fps; events only for game 3 (games 1-2 ship CSV events kloppy can't parse)"
+        fixtures:
+          - {id: "1", date: null, home: "Home", away: "Away", format: "csv"}
+          - {id: "2", date: null, home: "Home", away: "Away", format: "csv"}
+          - {id: "3", date: null, home: "Home", away: "Away", format: "epts"}
+
+  pff:
+    name: "PFF FC (Gradient Sports) FIFA World Cup 2022 dataset"
+    homepage: "https://www.blog.fc.pff.com/"
+    licence: "PFF FC / Gradient Sports terms accepted at sign-up (TODO: record the exact terms when the data is downloaded); free, access on request"
+    attribution: "Data: PFF FC (Gradient Sports), FIFA World Cup 2022 broadcast tracking dataset."
+    base_url: ""
+    local_only: true
+    kinds: [tracking, lineups]
+    seasons:
+      - competition: "FIFA World Cup"
+        season: "2022"
+        matches: 64
+        kinds: [tracking, lineups]
+        coverage: "complete tournament (64 matches), broadcast tracking ~30 fps; read from a local copy (sign-up required)"

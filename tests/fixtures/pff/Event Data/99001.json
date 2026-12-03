@@ -1,0 +1,2810 @@
+[
+ {
+  "gameId": 99001,
+  "stadiumMetadata": {
+   "stadiumId": 1,
+   "stadiumName": "Test Ground",
+   "pitchLength": 105.0,
+   "pitchWidth": 68.0,
+   "homeTeamStartLeft": true,
+   "teamAttackingDirection": "R"
+  },
+  "gameEvents": {
+   "gameEventType": "FIRSTKICKOFF",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true
+  }
+ },
+ {
+  "gameId": 99001,
+  "stadiumMetadata": {
+   "stadiumId": 1,
+   "stadiumName": "Test Ground",
+   "pitchLength": 105.0,
+   "pitchWidth": 68.0,
+   "homeTeamStartLeft": true,
+   "teamAttackingDirection": "R"
+  },
+  "gameEvents": {
+   "gameEventType": "FIRSTKICKOFF",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false
+  }
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1001,
+   "playerName": "Home FC #1"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1002,
+   "playerName": "Home FC #2"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1003,
+   "playerName": "Home FC #3"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1004,
+   "playerName": "Home FC #4"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1005,
+   "playerName": "Home FC #5"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1006,
+   "playerName": "Home FC #6"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1007,
+   "playerName": "Home FC #7"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1008,
+   "playerName": "Home FC #8"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1009,
+   "playerName": "Home FC #9"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1010,
+   "playerName": "Home FC #10"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 901,
+   "teamName": "Home FC",
+   "homeTeam": true,
+   "playerId": 1011,
+   "playerName": "Home FC #11"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2001,
+   "playerName": "Away FC #1"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2003,
+   "playerName": "Away FC #3"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2004,
+   "playerName": "Away FC #4"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2005,
+   "playerName": "Away FC #5"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2006,
+   "playerName": "Away FC #6"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2008,
+   "playerName": "Away FC #8"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2010,
+   "playerName": "Away FC #10"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2014,
+   "playerName": "Away FC #14"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2017,
+   "playerName": "Away FC #17"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2019,
+   "playerName": "Away FC #19"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ },
+ {
+  "gameId": 99001,
+  "gameEvents": {
+   "gameEventType": "OTB",
+   "period": 1,
+   "teamId": 902,
+   "teamName": "Away FC",
+   "homeTeam": false,
+   "playerId": 2023,
+   "playerName": "Away FC #23"
+  },
+  "homePlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 1001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 2,
+    "playerId": 1002,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 1003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 1004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 1005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 1006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 7,
+    "playerId": 1007,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 1008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 9,
+    "playerId": 1009,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 1010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 11,
+    "playerId": 1011,
+    "positionGroupType": "CM"
+   }
+  ],
+  "awayPlayers": [
+   {
+    "jerseyNum": 1,
+    "playerId": 2001,
+    "positionGroupType": "GK"
+   },
+   {
+    "jerseyNum": 3,
+    "playerId": 2003,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 4,
+    "playerId": 2004,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 5,
+    "playerId": 2005,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 6,
+    "playerId": 2006,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 8,
+    "playerId": 2008,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 10,
+    "playerId": 2010,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 14,
+    "playerId": 2014,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 17,
+    "playerId": 2017,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 19,
+    "playerId": 2019,
+    "positionGroupType": "CM"
+   },
+   {
+    "jerseyNum": 23,
+    "playerId": 2023,
+    "positionGroupType": "CM"
+   }
+  ]
+ }
+]

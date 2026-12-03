@@ -1,0 +1,325 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<PutDataRequest RequestId="7f328859-5e48-4289-b2f9-cb7cfeff0b2f" MessageTime="2023-05-29T07:50:27.942+00:00" TransmissionComplete="true" TransmissionSuspended="false" DataStatus="postmatch">
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="52.50" EventTime="2023-05-27T15:30:12.230+02:00" Y-Source-Position="34.00" EventId="18226500000006" X-Position="52.50" Y-Position="34.00">
+ <KickOff TeamLeft="DFL-CLU-00000G" TeamRight="DFL-CLU-000008" GameSection="firstHalf">
+  <Play SemiField="false" Player="DFL-OBJ-0027G6" Team="DFL-CLU-00000G" FromOpenPlay="false" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="ownHalf" PlayAngle="179.19" Recipient="DFL-OBJ-0027KL" BallPossessionPhase="6" Evaluation="successfullyCompleted">
+   <Pass FreeKickLayup="false"/>
+  </Play>
+ </KickOff>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="38.27" EventTime="2023-05-27T15:30:15.059+02:00" Y-Source-Position="33.80" EventId="18226500000007" X-Position="38.27" Y-Position="33.80">
+ <Play SemiField="false" Player="DFL-OBJ-0027KL" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="high" Distance="long" PlayOrigin="ownHalf" PlayAngle="320.43" BallPossessionPhase="7" Evaluation="unsuccessful">
+  <Pass FreeKickLayup="false" Direction="diagonalBall"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="79.65" EventTime="2023-05-27T15:30:33.781+02:00" Y-Source-Position="68.00" EventId="18226500000008" X-Position="79.65" Y-Position="68.00">
+ <ThrowIn Team="DFL-CLU-000008" Side="right" DecisionTimestamp="2023-05-27T15:30:16.916+02:00">
+  <Play SemiField="false" Player="DFL-OBJ-0002BO" Team="DFL-CLU-000008" FromOpenPlay="false" PenaltyBox="false" FlatCross="false" Height="high" Distance="medium" PlayOrigin="ownHalf" PlayAngle="348.75" Recipient="DFL-OBJ-0027KL" BallPossessionPhase="8" Evaluation="unsuccessful">
+   <Pass FreeKickLayup="false"/>
+  </Play>
+ </ThrowIn>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" EventTime="2023-05-27T15:30:34.498+02:00" EventId="18226500000009" X-Position="50.55" Y-Position="59.11">
+ <TacklingGame WinnerTeam="DFL-CLU-00000G" Winner="DFL-OBJ-0027KL" WinnerRole="withoutBallControl" PossessionChange="false" GoalKeeperInvolved="false" Loser="DFL-OBJ-J01BGM" LoserRole="withBallControl" WinnerResult="ballcontactSucceeded" LoserTeam="DFL-CLU-000008" Type="air"/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="49.90" EventTime="2023-05-27T15:30:34.963+02:00" Y-Source-Position="62.08" EventId="18226500000010" X-Position="49.90" Y-Position="62.08">
+ <OtherBallAction Player="DFL-OBJ-0027KL" Team="DFL-CLU-00000G" BallPossessionPhase="10"/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="55.21" EventTime="2023-05-27T15:30:36.890+02:00" Y-Source-Position="55.96" EventId="18226500000011" X-Position="55.21" Y-Position="55.96">
+ <Play SemiField="false" Player="DFL-OBJ-J01B8N" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="oppositionHalf" PlayAngle="118.17" Recipient="DFL-OBJ-0002F5" BallPossessionPhase="11" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" EventTime="2023-05-27T15:30:37.446+02:00" EventId="18226500000012" X-Position="56.75" Y-Position="53.22">
+ <TacklingGame WinnerTeam="DFL-CLU-00000G" Winner="DFL-OBJ-J01B8N" WinnerRole="withoutBallControl" PossessionChange="true" GoalKeeperInvolved="false" Loser="DFL-OBJ-0027AX" LoserRole="withBallControl" WinnerResult="ballcontactSucceeded" LoserTeam="DFL-CLU-000008" Type="ground"/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="56.01" EventTime="2023-05-27T15:30:41.036+02:00" Y-Source-Position="31.09" EventId="18226500000013" X-Position="60.72" Y-Position="16.15">
+ <Play SemiField="false" Player="DFL-OBJ-0002AU" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="oppositionHalf" PlayAngle="182.63" Recipient="DFL-OBJ-0027G0" BallPossessionPhase="13" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="36.77" EventTime="2023-05-27T15:30:44.290+02:00" Y-Source-Position="17.25" EventId="18226500000014" X-Position="36.77" Y-Position="17.25">
+ <Play SemiField="false" Player="DFL-OBJ-0027G0" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="247.76" Recipient="DFL-OBJ-0027KL" BallPossessionPhase="14" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="30.66" EventTime="2023-05-27T15:30:46.892+02:00" Y-Source-Position="32.19" EventId="18226500000015" X-Position="30.66" Y-Position="32.19">
+ <Play SemiField="false" Player="DFL-OBJ-0027KL" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="ownHalf" PlayAngle="275.47" Recipient="DFL-OBJ-J017RE" BallPossessionPhase="15" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="32.36" EventTime="2023-05-27T15:30:50.970+02:00" Y-Source-Position="49.95" EventId="18226500000016" X-Position="32.36" Y-Position="49.95">
+ <Play SemiField="false" Player="DFL-OBJ-J017RE" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="high" Distance="long" PlayOrigin="ownHalf" PlayAngle="341.79" Recipient="DFL-OBJ-0026PM" BallPossessionPhase="16" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false" Direction="throughBall"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" EventTime="2023-05-27T15:30:52.920+02:00" EventId="18226500000017" X-Position="71.93" Y-Position="60.71">
+ <TacklingGame WinnerTeam="DFL-CLU-00000G" Winner="DFL-OBJ-0026PM" WinnerRole="withBallControl" PossessionChange="true" GoalKeeperInvolved="false" Loser="DFL-OBJ-0002BO" LoserRole="withoutBallControl" WinnerResult="layoff" LoserTeam="DFL-CLU-000008" Type="air"/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="75.34" EventTime="2023-05-27T15:30:53.797+02:00" Y-Source-Position="64.09" EventId="18226500000018" X-Position="75.34" Y-Position="64.09">
+ <Play SemiField="false" Player="DFL-OBJ-0026PM" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="high" Distance="medium" PlayOrigin="oppositionHalf" PlayAngle="94.58" Recipient="DFL-OBJ-0027B6" BallPossessionPhase="18" Evaluation="unsuccessful">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="74.24" EventTime="2023-05-27T15:30:56.521+02:00" Y-Source-Position="50.35" EventId="18226500000019" X-Position="74.24" Y-Position="50.35">
+ <OtherBallAction Player="DFL-OBJ-0027B6" Team="DFL-CLU-000008" DefensiveClearance="true" BallPossessionPhase="19"/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="13.73" EventTime="2023-05-27T15:31:02.828+02:00" Y-Source-Position="33.30" EventId="18226500000020" X-Position="13.73" Y-Position="33.30">
+ <Play GoalKeeperAction="throwOut" SemiField="false" Player="DFL-OBJ-0002DR" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="47.68" Recipient="DFL-OBJ-0027KL" BallPossessionPhase="20" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="19.94" EventTime="2023-05-27T15:31:05.837+02:00" Y-Source-Position="26.48" EventId="18226500000021" X-Position="19.94" Y-Position="26.48">
+ <Play SemiField="false" Player="DFL-OBJ-0027KL" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="ownHalf" PlayAngle="10.26" Recipient="DFL-OBJ-0027G0" BallPossessionPhase="21" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="36.57" EventTime="2023-05-27T15:31:09.012+02:00" Y-Source-Position="23.47" EventId="18226500000022" X-Position="36.57" Y-Position="23.47">
+ <Play SemiField="false" Player="DFL-OBJ-0027G0" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="290.29" Recipient="DFL-OBJ-J01B8N" BallPossessionPhase="22" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="41.28" EventTime="2023-05-27T15:31:12.305+02:00" Y-Source-Position="36.21" EventId="18226500000023" X-Position="37.27" Y-Position="19.56">
+ <Play SemiField="false" Player="DFL-OBJ-J01B8N" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="226.07" Recipient="DFL-OBJ-0027KL" BallPossessionPhase="23" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="49.09" EventTime="2023-05-27T15:30:38.600+02:00" Y-Source-Position="44.53" EventId="18226500000024" X-Position="49.09" Y-Position="44.53">
+ <Play SemiField="false" Player="DFL-OBJ-0002F5" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="62.76" Recipient="DFL-OBJ-0002AU" BallPossessionPhase="24" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="26.55" EventTime="2023-05-27T15:31:15.072+02:00" Y-Source-Position="30.69" EventId="18226500000025" X-Position="26.55" Y-Position="30.69">
+ <Play SemiField="false" Player="DFL-OBJ-0027KL" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="ownHalf" PlayAngle="181.66" Recipient="DFL-OBJ-0002DR" BallPossessionPhase="25" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="12.72" EventTime="2023-05-27T15:31:17.494+02:00" Y-Source-Position="31.09" EventId="18226500000026" X-Position="12.72" Y-Position="31.09">
+ <Play SemiField="false" Player="DFL-OBJ-0002DR" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="18.94" Recipient="DFL-OBJ-0027KL" BallPossessionPhase="26" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="18.84" EventTime="2023-05-27T15:31:21.098+02:00" Y-Source-Position="28.99" EventId="18226500000027" X-Position="18.84" Y-Position="28.99">
+ <Play SemiField="false" Player="DFL-OBJ-0027KL" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="57.66" Recipient="DFL-OBJ-0002F5" BallPossessionPhase="27" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" EventTime="2023-05-27T15:31:20.594+02:00" EventId="18226500000028">
+ <Delete/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="24.05" EventTime="2023-05-27T15:31:23.883+02:00" Y-Source-Position="20.76" EventId="18226500000029" X-Position="24.05" Y-Position="20.76">
+ <Play SemiField="false" Player="DFL-OBJ-0002F5" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="ownHalf" PlayAngle="25.33" Recipient="DFL-OBJ-0027G0" BallPossessionPhase="29" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="44.18" EventTime="2023-05-27T15:31:27.253+02:00" Y-Source-Position="11.23" EventId="18226500000030" X-Position="44.18" Y-Position="11.23">
+ <Play SemiField="false" Player="DFL-OBJ-0027G0" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="239.98" Recipient="DFL-OBJ-0002F5" BallPossessionPhase="30" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="37.57" EventTime="2023-05-27T15:31:28.726+02:00" Y-Source-Position="22.67" EventId="18226500000031" X-Position="37.57" Y-Position="22.67">
+ <Play SemiField="false" Player="DFL-OBJ-0002F5" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="123.11" Recipient="DFL-OBJ-0027KL" BallPossessionPhase="31" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="31.16" EventTime="2023-05-27T15:31:31.075+02:00" Y-Source-Position="12.84" EventId="18226500000032" X-Position="31.16" Y-Position="12.84">
+ <Play SemiField="false" Player="DFL-OBJ-0027KL" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="ownHalf" PlayAngle="32.97" Recipient="DFL-OBJ-0002AU" BallPossessionPhase="32" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="45.39" EventTime="2023-05-27T15:31:32.389+02:00" Y-Source-Position="3.61" EventId="18226500000033" X-Position="55.31" Y-Position="2.71">
+ <Play SemiField="false" Player="DFL-OBJ-0002AU" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="oppositionHalf" PlayAngle="324.46" Recipient="DFL-OBJ-J01D1W" BallPossessionPhase="33" Evaluation="unsuccessful">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" EventTime="2023-05-27T15:31:33.577+02:00" EventId="18226500000034" X-Position="47.85" Y-Position="0.70">
+ <TacklingGame WinnerTeam="DFL-CLU-00000G" Winner="DFL-OBJ-0002AU" DribbleEvaluation="successful" WinnerRole="withBallControl" PossessionChange="false" GoalKeeperInvolved="false" Loser="DFL-OBJ-00012X" LoserRole="withoutBallControl" DribblingSide="right" WinnerResult="dribbledAround" LoserTeam="DFL-CLU-000008" BallPossessionPhase="33" DribblingType="atTheFoot" Type="ground"/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="56.01" EventTime="2023-05-27T15:31:36.030+02:00" Y-Source-Position="3.21" EventId="18226500000035" X-Position="56.01" Y-Position="3.21">
+ <OtherBallAction Player="DFL-OBJ-J01D1W" Team="DFL-CLU-000008" BallPossessionPhase="35"/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" EventTime="2023-05-27T15:31:36.372+02:00" EventId="18226500000036" X-Position="55.65" Y-Position="1.20">
+ <TacklingGame WinnerTeam="DFL-CLU-000008" Winner="DFL-OBJ-J01D1W" WinnerRole="withoutBallControl" PossessionChange="false" GoalKeeperInvolved="false" Loser="DFL-OBJ-0002AU" LoserRole="withBallControl" WinnerResult="layoff" LoserTeam="DFL-CLU-00000G" Type="ground"/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="31.86" EventTime="2023-05-27T15:31:39.387+02:00" Y-Source-Position="5.52" EventId="18226500000037" X-Position="31.86" Y-Position="5.52">
+ <Play SemiField="false" Player="DFL-OBJ-0027KL" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="ownHalf" PlayAngle="281.40" Recipient="DFL-OBJ-0002F5" BallPossessionPhase="37" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="36.57" EventTime="2023-05-27T15:31:44.293+02:00" Y-Source-Position="28.88" EventId="18226500000038" X-Position="36.57" Y-Position="28.88">
+ <Play SemiField="false" Player="DFL-OBJ-0002F5" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="ownHalf" PlayAngle="296.81" Recipient="DFL-OBJ-002GKO" BallPossessionPhase="38" Evaluation="unsuccessful">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="48.69" EventTime="2023-05-27T15:31:47.509+02:00" Y-Source-Position="52.86" EventId="18226500000039" X-Position="48.69" Y-Position="52.86">
+ <Play SemiField="false" Player="DFL-OBJ-002GKO" Team="DFL-CLU-000008" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="high" Distance="medium" PlayOrigin="oppositionHalf" PlayAngle="17.32" Recipient="DFL-OBJ-J01BGM" BallPossessionPhase="39" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="11.72" EventTime="2023-05-27T15:31:51.240+02:00" Y-Source-Position="64.39" EventId="18226500000040" X-Position="11.72" Y-Position="64.39">
+ <Play SemiField="false" Player="DFL-OBJ-J01BGM" Team="DFL-CLU-000008" FromOpenPlay="true" PenaltyBox="true" FlatCross="false" Height="high" Distance="medium" PlayOrigin="oppositionHalf" PlayAngle="263.88" Rotation="awayFromGoal" Recipient="DFL-OBJ-0027AX" BallPossessionPhase="40" Evaluation="successfullyCompleted">
+  <Cross Side="right"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="12519" X-Source-Position="14.13" EventTime="2023-05-27T15:31:54.566+02:00" Y-Source-Position="41.92" CalculatedTimestamp="2023-05-27T15:31:53.360+02:00" EventId="18226500000041" X-PositionFromTracking="15.00" X-Position="14.13" Y-PositionFromTracking="42.31" Y-Position="41.92">
+ <ShotAtGoal Team="DFL-CLU-000008" Pressure="0.68" GoalDistanceGoalkeeper="1.58" ShotOrigin="3" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-J01BGM" AngleToGoal="21.37" PlayerSpeed="3.63" TakerBallControl="controlShot" CounterAttack="true" Player="DFL-OBJ-0027AX" ChanceEvaluation="chance" SetupOrigin="right" TypeOfShot="rightLeg" TakerSetup="crossFromOpenPlay" AfterFreeKick="false" DistanceToGoal="17.15" InsideBox="true" SignificanceEvaluation="average" BuildUp="crossOpenPlay" AssistAction="crossFromOpenPlay" xG="0.0476" BallPossessionPhase="41" AmountOfDefenders="1" ShotCondition="notComplicated">
+  <ShotWide Placing="far" PitchMarking="over"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="0.00" EventTime="2023-05-27T15:32:08.070+02:00" Y-Source-Position="36.11" EventId="18226500000042" X-Position="4.51" Y-Position="35.91">
+ <GoalKick Team="DFL-CLU-00000G" DecisionTimestamp="2023-05-27T15:31:56.552+02:00">
+  <Play SemiField="false" Player="DFL-OBJ-0002DR" Team="DFL-CLU-00000G" FromOpenPlay="false" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="268.20" Recipient="DFL-OBJ-J017RE" BallPossessionPhase="42" Evaluation="successfullyCompleted">
+   <Pass FreeKickLayup="false"/>
+  </Play>
+ </GoalKick>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="4.01" EventTime="2023-05-27T15:32:09.765+02:00" Y-Source-Position="51.85" EventId="18226500000043" X-Position="4.01" Y-Position="51.85">
+ <Play SemiField="false" Player="DFL-OBJ-J017RE" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="90.00" Recipient="DFL-OBJ-0002DR" BallPossessionPhase="43" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="4.01" EventTime="2023-05-27T15:32:12.151+02:00" Y-Source-Position="35.40" EventId="18226500000044" X-Position="4.01" Y-Position="35.40">
+ <Play SemiField="false" Player="DFL-OBJ-0002DR" Team="DFL-CLU-00000G" FromOpenPlay="true" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="70.85" Recipient="DFL-OBJ-0027KL" BallPossessionPhase="44" Evaluation="successfullyCompleted">
+  <Pass FreeKickLayup="false"/>
+ </Play>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" EventTime="2023-05-27T15:32:12.817+02:00" EventId="18226500000045">
+ <Delete/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="21707" X-Source-Position="84.46" EventTime="2023-05-27T15:38:02.000+02:00" Y-Source-Position="53.36" CalculatedTimestamp="2023-05-27T15:38:00.880+02:00" EventId="18226500000187" X-PositionFromTracking="89.53" X-Position="89.51" Y-PositionFromTracking="47.48" Y-Position="47.63">
+ <ShotAtGoal Team="DFL-CLU-00000G" ExtendedTypeOfShot="scoop" Pressure="0.90" GoalDistanceGoalkeeper="2.73" ShotOrigin="2" AssistTypeShotAtGoal="others" AssistShotAtGoal="DFL-OBJ-0002AU" AngleToGoal="15.53" PlayerSpeed="12.52" TakerBallControl="dribblingLess10m" CounterAttack="false" Player="DFL-OBJ-0026PM" ChanceEvaluation="chance" SetupOrigin="insideLeft" TypeOfShot="rightLeg" TakerSetup="otherPassFromOpenPlay" AfterFreeKick="false" DistanceToGoal="20.52" InsideBox="true" BuildUp="passOpenPlay" AssistAction="otherPassFromOpenPlay" xG="0.0399" BallPossessionPhase="187" AmountOfDefenders="1" ShotCondition="notComplicated">
+  <SuccessfulShot CurrentResult="0:1" GoalZone="5" RefDecisionEvaluation="correct" Assist="DFL-OBJ-0002AU" AssistType="others" Solo="false"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="52.50" EventTime="2023-05-27T15:38:52.340+02:00" Y-Source-Position="34.00" EventId="18226500000189" X-Position="52.50" Y-Position="34.00">
+ <KickOff TeamLeft="DFL-CLU-00000G" TeamRight="DFL-CLU-000008">
+  <Play SemiField="false" Player="DFL-OBJ-0027AX" Team="DFL-CLU-000008" FromOpenPlay="false" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="221.88" Recipient="DFL-OBJ-002G4A" BallPossessionPhase="189" Evaluation="successfullyCompleted">
+   <Pass FreeKickLayup="false"/>
+  </Play>
+ </KickOff>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="28277" X-Source-Position="6.91" EventTime="2023-05-27T15:42:23.200+02:00" Y-Source-Position="44.93" CalculatedTimestamp="2023-05-27T15:42:23.680+02:00" EventId="18226500000282" X-PositionFromTracking="4.12" X-Position="5.79" Y-PositionFromTracking="40.86" Y-Position="41.64">
+ <ShotAtGoal Team="DFL-CLU-000008" Pressure="0.85" GoalDistanceGoalkeeper="5.10" ShotOrigin="3" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-0002BO" AngleToGoal="30.78" PlayerSpeed="12.52" TakerBallControl="dribblingLess10m" CounterAttack="false" Player="DFL-OBJ-J01BGM" ChanceEvaluation="chance" SetupOrigin="right" TypeOfShot="rightLeg" TakerSetup="throwIn" AfterFreeKick="false" DistanceToGoal="8.00" InsideBox="true" SignificanceEvaluation="outstanding" BuildUp="throwIn" AssistAction="throwIn" xG="0.0847" BallPossessionPhase="282" AmountOfDefenders="0" ShotCondition="complicated">
+  <SavedShot SaveEvaluation="average" GoalKeeper="DFL-OBJ-0002DR" SaveType="legs" SaveResult="notCleared"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="35103" X-Source-Position="90.17" EventTime="2023-05-27T15:46:57.166+02:00" Y-Source-Position="44.63" CalculatedTimestamp="2023-05-27T15:46:56.720+02:00" EventId="18226500000365" X-PositionFromTracking="92.17" X-Position="90.17" Y-PositionFromTracking="44.26" Y-Position="44.63">
+ <ShotAtGoal Team="DFL-CLU-00000G" Pressure="0.73" GoalDistanceGoalkeeper="1.78" ShotOrigin="2" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-J01APO" AngleToGoal="20.11" PlayerSpeed="9.07" TakerBallControl="direct" CounterAttack="false" Player="DFL-OBJ-0002AU" ChanceEvaluation="chance" SetupOrigin="left" TypeOfShot="leftLeg" TakerSetup="otherPassFromOpenPlay" AfterFreeKick="false" DistanceToGoal="16.43" InsideBox="true" SignificanceEvaluation="average" BuildUp="passOpenPlay" AssistAction="otherPassFromOpenPlay" xG="0.0448" BallPossessionPhase="365" AmountOfDefenders="2" ShotCondition="notComplicated">
+  <BlockedShot Player="DFL-OBJ-002G4A" GoalPrevented="false"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="37680" X-Source-Position="98.69" EventTime="2023-05-27T15:48:43.613+02:00" Y-Source-Position="38.91" CalculatedTimestamp="2023-05-27T15:48:39.800+02:00" EventId="18226500000396" X-PositionFromTracking="98.98" X-Position="98.41" Y-PositionFromTracking="37.92" Y-Position="37.54">
+ <ShotAtGoal Team="DFL-CLU-00000G" ExtendedTypeOfShot="frontalVolley" Pressure="1.31" GoalDistanceGoalkeeper="0.84" ShotOrigin="3" AssistTypeShotAtGoal="direct" ShotContribution="51085" AssistShotAtGoal="DFL-OBJ-0027G0" AngleToGoal="49.07" PlayerSpeed="10.07" TakerBallControl="volley" CounterAttack="false" Player="DFL-OBJ-0000IA" ChanceEvaluation="chance" SetupOrigin="right" TypeOfShot="head" TakerSetup="crossFromOpenPlay" AfterFreeKick="false" DistanceToGoal="7.18" InsideBox="true" SignificanceEvaluation="outstanding" BuildUp="crossOpenPlay" AssistAction="crossFromOpenPlay" xG="0.1542" BallPossessionPhase="396" AmountOfDefenders="2" ShotCondition="notComplicated">
+  <ShotWoodWork Location="rightPost"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="43775" X-Source-Position="17.93" EventTime="2023-05-27T15:52:44.680+02:00" Y-Source-Position="50.95" CalculatedTimestamp="2023-05-27T15:52:43.600+02:00" EventId="18226500000482" X-PositionFromTracking="12.60" X-Position="12.29" Y-PositionFromTracking="37.98" Y-Position="36.85">
+ <ShotAtGoal Team="DFL-CLU-000008" Pressure="1.09" GoalDistanceGoalkeeper="2.54" ShotOrigin="3" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-000270" AngleToGoal="29.78" PlayerSpeed="20.22" TakerBallControl="dribblingLess10m" CounterAttack="true" Player="DFL-OBJ-002GKO" ChanceEvaluation="chance" SetupOrigin="insideRight" TypeOfShot="rightLeg" TakerSetup="otherPassFromOpenPlay" AfterFreeKick="false" DistanceToGoal="13.21" InsideBox="true" SignificanceEvaluation="decent" BuildUp="passOpenPlay" AssistAction="otherPassFromOpenPlay" xG="0.1040" BallPossessionPhase="482" AmountOfDefenders="1" ShotCondition="notComplicated">
+  <ShotWide Placing="near" PitchMarking="over"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="49851" X-Source-Position="18.03" EventTime="2023-05-27T15:56:46.928+02:00" Y-Source-Position="8.32" CalculatedTimestamp="2023-05-27T15:56:46.640+02:00" EventId="18226500000536" X-PositionFromTracking="20.72" X-Position="20.28" Y-PositionFromTracking="16.83" Y-Position="17.47">
+ <ShotAtGoal Team="DFL-CLU-000008" Pressure="1.06" GoalDistanceGoalkeeper="1.28" ShotOrigin="7" AngleToGoal="12.05" PlayerSpeed="12.90" TakerBallControl="dribblingLess10m" CounterAttack="false" Player="DFL-OBJ-0027AX" ChanceEvaluation="none" SetupOrigin="insideLeft" TypeOfShot="rightLeg" TakerSetup="oppositionOtherAction" AfterFreeKick="false" DistanceToGoal="26.91" InsideBox="false" SignificanceEvaluation="average" BuildUp="lossOfPossession" xG="0.0202" BallPossessionPhase="536" AmountOfDefenders="3" ShotCondition="notComplicated">
+  <BlockedShot Player="DFL-OBJ-0000IA" GoalPrevented="false"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="55535" X-Source-Position="12.62" EventTime="2023-05-27T16:00:41.213+02:00" Y-Source-Position="40.82" CalculatedTimestamp="2023-05-27T16:00:34.000+02:00" EventId="18226500000602" X-PositionFromTracking="12.96" X-Position="12.59" Y-PositionFromTracking="39.13" Y-Position="39.84">
+ <ShotAtGoal Team="DFL-CLU-000008" ExtendedTypeOfShot="frontalVolley" Pressure="0.79" GoalDistanceGoalkeeper="1.42" ShotOrigin="3" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-J01BGM" AngleToGoal="27.68" PlayerSpeed="12.74" TakerBallControl="volley" CounterAttack="false" Player="DFL-OBJ-000270" ChanceEvaluation="chance" SetupOrigin="right" TypeOfShot="head" TakerSetup="crossFromOpenPlay" AfterFreeKick="false" DistanceToGoal="13.94" InsideBox="true" SignificanceEvaluation="average" BuildUp="crossOpenPlay" AssistAction="crossFromOpenPlay" xG="0.0155" BallPossessionPhase="602" AmountOfDefenders="1" ShotCondition="complicated">
+  <ShotWide Placing="far" PitchMarking="overCrossbarRight"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="75078" X-Source-Position="96.68" EventTime="2023-05-27T16:13:36.341+02:00" Y-Source-Position="22.06" CalculatedTimestamp="2023-05-27T16:13:35.720+02:00" EventId="18226500000848" X-PositionFromTracking="97.55" X-Position="97.61" Y-PositionFromTracking="21.56" Y-Position="22.17">
+ <ShotAtGoal Team="DFL-CLU-00000G" ExtendedTypeOfShot="frontalVolley" Pressure="0.17" GoalDistanceGoalkeeper="0.93" ShotOrigin="4" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-0026PM" AngleToGoal="15.48" PlayerSpeed="23.38" TakerBallControl="volley" CounterAttack="false" Player="DFL-OBJ-0002AU" ChanceEvaluation="chance" SetupOrigin="left" TypeOfShot="head" TakerSetup="crossFromOpenPlay" AfterFreeKick="false" DistanceToGoal="14.50" InsideBox="true" SignificanceEvaluation="average" BuildUp="crossOpenPlay" AssistAction="crossFromOpenPlay" xG="0.0713" BallPossessionPhase="848" AmountOfDefenders="2" ShotCondition="notComplicated">
+  <ShotWide Placing="far" PitchMarking="over"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" EventTime="2023-05-27T16:17:12.820+02:00" EventId="18226500000872">
+ <FinalWhistle GameSection="firstHalf" FinalResult="0:1" BreakingOff="false"/>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="52.50" EventTime="2023-05-27T16:35:43.390+02:00" Y-Source-Position="34.00" EventId="18226500000878" X-Position="52.50" Y-Position="34.00">
+ <KickOff TeamLeft="DFL-CLU-000008" TeamRight="DFL-CLU-00000G" GameSection="secondHalf">
+  <Play SemiField="false" Player="DFL-OBJ-0027AX" Team="DFL-CLU-000008" FromOpenPlay="false" PenaltyBox="false" FlatCross="false" Height="flat" Distance="medium" PlayOrigin="ownHalf" PlayAngle="178.39" Recipient="DFL-OBJ-0027B6" BallPossessionPhase="878" Evaluation="successfullyCompleted">
+   <Pass FreeKickLayup="false"/>
+  </Play>
+ </KickOff>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="115922" X-Source-Position="78.75" EventTime="2023-05-27T16:46:20.211+02:00" Y-Source-Position="42.63" CalculatedTimestamp="2023-05-27T16:46:20.240+02:00" EventId="18226500001065" X-PositionFromTracking="78.24" X-Position="79.12" Y-PositionFromTracking="39.61" Y-Position="39.84">
+ <ShotAtGoal Team="DFL-CLU-000008" Pressure="0.55" GoalDistanceGoalkeeper="1.02" ShotOrigin="8" AssistTypeShotAtGoal="indirect" AssistShotAtGoal="DFL-OBJ-0002BO" AngleToGoal="14.94" PlayerSpeed="9.55" TakerBallControl="direct" CounterAttack="false" Player="DFL-OBJ-00012X" ChanceEvaluation="none" SetupOrigin="right" TypeOfShot="leftLeg" TakerSetup="oppositionDefensiveAction" AfterFreeKick="false" DistanceToGoal="27.34" InsideBox="false" SignificanceEvaluation="none" BuildUp="crossOpenPlay" AssistAction="crossFromOpenPlay" xG="0.0188" BallPossessionPhase="1065" AmountOfDefenders="3" ShotCondition="notComplicated">
+  <ShotWide Placing="far" PitchMarking="overCrossbarLeft"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="2.81" EventTime="2023-05-27T16:47:59.922+02:00" Y-Source-Position="30.09" EventId="18226500001093" X-Position="2.70" Y-Position="29.46">
+ <ShotAtGoal Team="DFL-CLU-00000G" ExtendedTypeOfShot="frontalVolley" ShotOrigin="3" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-0026PM" AngleToGoal="53.72" TakerBallControl="volley" CounterAttack="true" Player="DFL-OBJ-0002AU" ChanceEvaluation="sitter" SetupOrigin="right" TypeOfShot="head" TakerSetup="crossFromOpenPlay" AfterFreeKick="false" DistanceToGoal="5.28" InsideBox="true" SignificanceEvaluation="outstanding" AssistAction="crossFromOpenPlay" BuildUp="crossOpenPlay" xG="0.0437" BallPossessionPhase="1093" ShotCondition="veryComplicated" SitterContribution="DFL-OBJ-0026PM">
+  <ShotWide Placing="near" PitchMarking="over"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="121590" X-Source-Position="96.38" EventTime="2023-05-27T16:50:10.483+02:00" Y-Source-Position="41.42" CalculatedTimestamp="2023-05-27T16:50:06.960+02:00" EventId="18226500001126" X-PositionFromTracking="95.82" X-Position="95.81" Y-PositionFromTracking="41.11" Y-Position="41.94">
+ <ShotAtGoal Team="DFL-CLU-000008" ExtendedTypeOfShot="frontalVolley" Pressure="1.79" GoalDistanceGoalkeeper="0.57" ShotOrigin="3" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-0027AX" AngleToGoal="28.96" PlayerSpeed="8.28" TakerBallControl="volley" CounterAttack="false" Player="DFL-OBJ-000270" ChanceEvaluation="chance" SetupOrigin="right" TypeOfShot="head" TakerSetup="cornerKick" AfterFreeKick="false" DistanceToGoal="11.61" InsideBox="true" SignificanceEvaluation="decent" BuildUp="cornerKick" AssistAction="cornerKick" xG="0.0258" BallPossessionPhase="1126" AmountOfDefenders="4" ShotCondition="notComplicated">
+  <SavedShot SaveEvaluation="average" GoalKeeper="DFL-OBJ-0002DR" SaveType="arms" SaveResult="cleared"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="136134" X-Source-Position="31.06" EventTime="2023-05-27T16:59:48.182+02:00" Y-Source-Position="65.29" CalculatedTimestamp="2023-05-27T16:59:48.720+02:00" EventId="18226500001277" X-PositionFromTracking="13.17" X-Position="12.42" Y-PositionFromTracking="40.70" Y-Position="40.02">
+ <ShotAtGoal Team="DFL-CLU-00000G" Pressure="1.02" GoalDistanceGoalkeeper="2.16" ShotOrigin="3" AssistTypeShotAtGoal="others" AssistShotAtGoal="DFL-OBJ-J01APO" AngleToGoal="25.19" PlayerSpeed="13.33" TakerBallControl="dribblingMore10m" CounterAttack="false" Player="DFL-OBJ-0002AU" ChanceEvaluation="chance" SetupOrigin="right" TypeOfShot="leftLeg" TakerSetup="otherPassFromOpenPlay" AfterFreeKick="false" DistanceToGoal="14.78" InsideBox="true" SignificanceEvaluation="decent" BuildUp="run" AssistAction="otherPassFromOpenPlay" xG="0.0815" BallPossessionPhase="1277" AmountOfDefenders="3" ShotCondition="notComplicated">
+  <BlockedShot Player="DFL-OBJ-002GKO" GoalPrevented="false"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="136202" X-Source-Position="3.41" EventTime="2023-05-27T16:59:51.760+02:00" Y-Source-Position="26.58" CalculatedTimestamp="2023-05-27T16:59:51.440+02:00" EventId="18226500001279" X-PositionFromTracking="3.94" X-Position="3.41" Y-PositionFromTracking="26.37" Y-Position="26.58">
+ <ShotAtGoal Team="DFL-CLU-00000G" ExtendedTypeOfShot="frontalVolley" Pressure="1.33" GoalDistanceGoalkeeper="4.73" ShotOrigin="3" AssistTypeShotAtGoal="indirect" AssistShotAtGoal="DFL-OBJ-0002AU" AngleToGoal="25.54" PlayerSpeed="3.23" TakerBallControl="volley" CounterAttack="false" Player="DFL-OBJ-0027G6" ChanceEvaluation="chance" SetupOrigin="right" TypeOfShot="head" TakerSetup="oppositionDefensiveAction" AfterFreeKick="false" DistanceToGoal="8.59" InsideBox="true" SignificanceEvaluation="decent" BuildUp="run" AssistAction="shot" xG="0.0544" BallPossessionPhase="1279" AmountOfDefenders="0" ShotCondition="notComplicated">
+  <SavedShot SaveEvaluation="average" GoalKeeper="DFL-OBJ-0002HE" SaveType="arms" SaveResult="notCleared"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="135032" X-Source-Position="9.39" EventTime="2023-05-27T16:59:05.360+02:00" Y-Source-Position="31.25" CalculatedTimestamp="2023-05-27T16:59:04.640+02:00" EventId="18226500001292" X-PositionFromTracking="9.33" X-Position="9.39" Y-PositionFromTracking="31.54" Y-Position="31.25">
+ <ShotAtGoal Team="DFL-CLU-00000G" ExtendedTypeOfShot="frontalVolley" Pressure="2.97" GoalDistanceGoalkeeper="0.61" ShotOrigin="3" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-0002F5" AngleToGoal="40.59" PlayerSpeed="1.97" TakerBallControl="volley" CounterAttack="false" Player="DFL-OBJ-J017RE" ChanceEvaluation="chance" SetupOrigin="right" TypeOfShot="head" TakerSetup="cornerKick" AfterFreeKick="false" DistanceToGoal="9.65" InsideBox="true" SignificanceEvaluation="average" BuildUp="cornerKick" AssistAction="cornerKick" xG="0.0466" BallPossessionPhase="1292" AmountOfDefenders="4" ShotCondition="notComplicated">
+  <BlockedShot Player="DFL-OBJ-0027KL" BlockedByOwnTeam="true" GoalPrevented="false"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="142937" X-Source-Position="100.89" EventTime="2023-05-27T17:04:25.000+02:00" Y-Source-Position="36.91" CalculatedTimestamp="2023-05-27T17:04:20.840+02:00" EventId="18226500001344" X-PositionFromTracking="100.25" X-Position="100.89" Y-PositionFromTracking="38.43" Y-Position="36.91">
+ <ShotAtGoal Team="DFL-CLU-000008" Pressure="0.89" GoalDistanceGoalkeeper="0.24" ShotOrigin="3" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-002G89" AngleToGoal="50.37" PlayerSpeed="13.91" TakerBallControl="direct" CounterAttack="false" Player="DFL-OBJ-002G4A" ChanceEvaluation="chance" SetupOrigin="right" TypeOfShot="leftLeg" TakerSetup="header" AfterFreeKick="false" DistanceToGoal="6.50" InsideBox="true" SignificanceEvaluation="outstanding" BuildUp="cornerKick" AssistAction="header" xG="0.2451" BallPossessionPhase="1344" AmountOfDefenders="1" ShotCondition="notComplicated">
+  <ShotWide Placing="far" PitchMarking="right"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="143598" X-Source-Position="38.57" EventTime="2023-05-27T17:04:47.060+02:00" Y-Source-Position="53.86" CalculatedTimestamp="2023-05-27T17:04:47.280+02:00" EventId="18226500001347" X-PositionFromTracking="9.21" X-Position="7.71" Y-PositionFromTracking="47.66" Y-Position="46.84">
+ <ShotAtGoal Team="DFL-CLU-00000G" Pressure="0.47" GoalDistanceGoalkeeper="2.58" ShotOrigin="4" AssistTypeShotAtGoal="others" AssistShotAtGoal="DFL-OBJ-0000RP" AngleToGoal="14.64" PlayerSpeed="25.60" TakerBallControl="dribblingMore10m" CounterAttack="false" Player="DFL-OBJ-0002AU" ChanceEvaluation="chance" SetupOrigin="insideRight" TypeOfShot="rightLeg" TakerSetup="otherPassFromOpenPlay" AfterFreeKick="false" DistanceToGoal="16.47" InsideBox="true" SignificanceEvaluation="average" BuildUp="run" AssistAction="otherPassFromOpenPlay" xG="0.0577" BallPossessionPhase="1347" AmountOfDefenders="0" ShotCondition="notComplicated">
+  <ShotWide Placing="far" PitchMarking="left"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="147027" X-Source-Position="19.04" EventTime="2023-05-27T17:07:06.354+02:00" Y-Source-Position="16.45" CalculatedTimestamp="2023-05-27T17:07:04.440+02:00" EventId="18226500001392" X-PositionFromTracking="13.38" X-Position="13.79" Y-PositionFromTracking="27.54" Y-Position="27.76">
+ <ShotAtGoal Team="DFL-CLU-00000G" Pressure="0.84" GoalDistanceGoalkeeper="3.33" ShotOrigin="3" AngleToGoal="25.28" PlayerSpeed="8.68" TakerBallControl="dribblingLess10m" CounterAttack="false" Player="DFL-OBJ-0000RP" ChanceEvaluation="chance" SetupOrigin="left" TypeOfShot="rightLeg" TakerSetup="oppositionMisplacedPass" AfterFreeKick="false" DistanceToGoal="14.86" InsideBox="true" SignificanceEvaluation="decent" BuildUp="lossOfPossession" xG="0.1118" BallPossessionPhase="1392" AmountOfDefenders="2" ShotCondition="notComplicated">
+  <ShotWide Placing="near" PitchMarking="right"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="87.42" EventTime="2023-05-27T17:10:47.960+02:00" Y-Source-Position="54.12" EventId="18226500001426" X-Position="94.00" Y-Position="34.00">
+ <Penalty Team="DFL-CLU-000008" CausingPlayer="DFL-OBJ-0027G6" GoalkeeperBehaviour="regular" DecisionTimestamp="2023-05-27T17:09:49.240+02:00" ProspectiveTaker="DFL-OBJ-J01BGM" RefDecisionEvaluation="correct" RetakenPenalty="false" PlayersInBox="playerOfExecutiveTeam" GoalkeeperMovement="left">
+  <ShotAtGoal Team="DFL-CLU-000008" Pressure="0.00" ShotOrigin="3" AngleToGoal="37.00" PenaltyDirection="101" TakerBallControl="setPiece" CounterAttack="false" Player="DFL-OBJ-J01BGM" ChanceEvaluation="sitter" SetupOrigin="left" TypeOfShot="rightLeg" TakerSetup="ownSetPiece" AfterFreeKick="false" DistanceToGoal="11.00" InsideBox="true" BuildUp="penaltyKick" PenaltyExecution="targetedShot" xG="0.7670" BallPossessionPhase="1426" ShotCondition="notComplicated">
+   <SuccessfulShot CurrentResult="1:1" GoalZone="11" RefDecisionEvaluation="correct" Solo="false"/>
+  </ShotAtGoal>
+ </Penalty>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="52.50" EventTime="2023-05-27T17:12:20.065+02:00" Y-Source-Position="34.00" EventId="18226500001431" X-Position="52.50" Y-Position="34.00">
+ <KickOff TeamLeft="DFL-CLU-000008" TeamRight="DFL-CLU-00000G">
+  <Play SemiField="false" Player="DFL-OBJ-000191" Team="DFL-CLU-00000G" FromOpenPlay="false" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="130.72" Recipient="DFL-OBJ-0002F5" BallPossessionPhase="1431" Evaluation="successfullyCompleted">
+   <Pass FreeKickLayup="false"/>
+  </Play>
+ </KickOff>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="20.14" EventTime="2023-05-27T17:18:42.782+02:00" Y-Source-Position="55.66" EventId="18226500001548" X-Position="9.59" Y-Position="42.24">
+ <ShotAtGoal Team="DFL-CLU-00000G" ShotOrigin="3" AssistTypeShotAtGoal="others" AssistShotAtGoal="DFL-OBJ-J01N65" AngleToGoal="25.56" TakerBallControl="dribblingMore10m" CounterAttack="true" Player="DFL-OBJ-0002AU" ChanceEvaluation="sitter" SetupOrigin="right" TypeOfShot="leftLeg" TakerSetup="teammateAction" AfterFreeKick="false" DistanceToGoal="12.77" InsideBox="true" SignificanceEvaluation="outstanding" BuildUp="run" AssistAction="teammateAction" xG="0.4215" BallPossessionPhase="1548" ShotCondition="notComplicated">
+  <SavedShot SaveEvaluation="exceptional" GoalKeeper="DFL-OBJ-0002HE" SaveType="legs" SaveResult="notCleared"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" CalculatedFrame="164857" X-Source-Position="17.63" EventTime="2023-05-27T17:18:58.640+02:00" Y-Source-Position="25.88" CalculatedTimestamp="2023-05-27T17:18:57.640+02:00" EventId="18226500001554" X-PositionFromTracking="17.10" X-Position="17.63" Y-PositionFromTracking="24.86" Y-Position="25.88">
+ <ShotAtGoal Team="DFL-CLU-00000G" ExtendedTypeOfShot="scoop" Pressure="0.97" GoalDistanceGoalkeeper="2.06" ShotOrigin="8" AssistTypeShotAtGoal="direct" AssistShotAtGoal="DFL-OBJ-0027G6" AngleToGoal="19.05" PlayerSpeed="18.30" TakerBallControl="dribblingLess10m" CounterAttack="false" Player="DFL-OBJ-002GCR" ChanceEvaluation="chance" SetupOrigin="left" TypeOfShot="rightLeg" TakerSetup="otherPassFromOpenPlay" AfterFreeKick="false" DistanceToGoal="19.39" InsideBox="false" BuildUp="passOpenPlay" AssistAction="otherPassFromOpenPlay" xG="0.0498" BallPossessionPhase="1554" AmountOfDefenders="3" ShotCondition="notComplicated">
+  <SuccessfulShot CurrentResult="1:2" GoalZone="15" RefDecisionEvaluation="correct" Assist="DFL-OBJ-0027G6" AssistType="direct" Solo="false"/>
+ </ShotAtGoal>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" X-Source-Position="52.50" EventTime="2023-05-27T17:20:14.210+02:00" Y-Source-Position="34.00" EventId="18226500001556" X-Position="52.50" Y-Position="34.00">
+ <KickOff TeamLeft="DFL-CLU-000008" TeamRight="DFL-CLU-00000G">
+  <Play SemiField="false" Player="DFL-OBJ-00012X" Team="DFL-CLU-000008" FromOpenPlay="false" PenaltyBox="false" FlatCross="false" Height="flat" Distance="short" PlayOrigin="ownHalf" PlayAngle="203.77" Recipient="DFL-OBJ-002G4A" BallPossessionPhase="1556" Evaluation="successfullyCompleted">
+   <Pass FreeKickLayup="false"/>
+  </Play>
+ </KickOff>
+</Event>
+<Event MatchId="DFL-MAT-J03WMX" EventTime="2023-05-27T17:25:47.420+02:00" EventId="18226500001657">
+ <FinalWhistle GameSection="secondHalf" FinalResult="1:2" BreakingOff="false"/>
+</Event>
+</PutDataRequest>

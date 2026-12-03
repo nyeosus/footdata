@@ -1,0 +1,53 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "footdata"
+version = "0.4.0"
+description = "One consistent interface to free football (soccer) data sources."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "nyeosus" }]
+dependencies = [
+    "pandas>=2.0",
+    "pyarrow>=17.0",
+    "kloppy>=3.19,<4",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10"]
+# Notebooks only (all preinstalled in Colab); the package itself never imports these.
+analysis = ["matplotlib>=3.8", "scikit-learn>=1.4", "scipy>=1.11", "nbclient>=0.10", "ipykernel>=6.29"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/footdata"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-m 'not network'"
+markers = [
+    "network: test needs internet access (deselected by default; run with -m network)",
+    "pff: needs the PFF FC download (skipped unless FOOTDATA_PFF_PATH is set)",
+]
+filterwarnings = ["ignore:.*You are about to use.*:UserWarning"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+packages = ["footdata"]
+mypy_path = "src"
+
+[[tool.mypy.overrides]]
+# No type stubs installed for these (types-PyYAML / pandas-stubs need approval).
+module = ["yaml", "yaml.*", "pandas", "pandas.*", "pyarrow", "pyarrow.*", "kloppy", "kloppy.*"]
+ignore_missing_imports = true

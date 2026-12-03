@@ -1,0 +1,278 @@
+{
+ "id": 122838,
+ "dateTime": "2023-08-18T18:30:00Z",
+ "lastCalculationDate": "2023-08-18T18:30:00Z",
+ "iterationId": 743,
+ "squadHome": {
+  "id": 9101,
+  "players": [
+   {
+    "id": 101,
+    "shirtNumber": 1
+   },
+   {
+    "id": 102,
+    "shirtNumber": 2
+   },
+   {
+    "id": 103,
+    "shirtNumber": 3
+   },
+   {
+    "id": 104,
+    "shirtNumber": 4
+   },
+   {
+    "id": 105,
+    "shirtNumber": 5
+   },
+   {
+    "id": 106,
+    "shirtNumber": 6
+   },
+   {
+    "id": 107,
+    "shirtNumber": 7
+   },
+   {
+    "id": 108,
+    "shirtNumber": 8
+   },
+   {
+    "id": 109,
+    "shirtNumber": 9
+   },
+   {
+    "id": 110,
+    "shirtNumber": 10
+   },
+   {
+    "id": 111,
+    "shirtNumber": 11
+   },
+   {
+    "id": 112,
+    "shirtNumber": 12
+   },
+   {
+    "id": 113,
+    "shirtNumber": 13
+   },
+   {
+    "id": 114,
+    "shirtNumber": 14
+   },
+   {
+    "id": 115,
+    "shirtNumber": 15
+   },
+   {
+    "id": 116,
+    "shirtNumber": 16
+   }
+  ],
+  "startingPositions": [
+   {
+    "playerId": 101,
+    "position": "GOALKEEPER",
+    "positionSide": "CENTER"
+   },
+   {
+    "playerId": 102,
+    "position": "RIGHT_WINGBACK_DEFENDER",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 103,
+    "position": "CENTRAL_DEFENDER",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 104,
+    "position": "CENTRAL_DEFENDER",
+    "positionSide": "LEFT"
+   },
+   {
+    "playerId": 105,
+    "position": "LEFT_WINGBACK_DEFENDER",
+    "positionSide": "LEFT"
+   },
+   {
+    "playerId": 106,
+    "position": "RIGHT_WINGER",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 107,
+    "position": "CENTRAL_MIDFIELD",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 108,
+    "position": "CENTRAL_MIDFIELD",
+    "positionSide": "LEFT"
+   },
+   {
+    "playerId": 109,
+    "position": "LEFT_WINGER",
+    "positionSide": "LEFT"
+   },
+   {
+    "playerId": 110,
+    "position": "CENTER_FORWARD",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 111,
+    "position": "CENTER_FORWARD",
+    "positionSide": "LEFT"
+   }
+  ],
+  "substitutions": [],
+  "startingFormation": "4-4-2",
+  "formations": [
+   {
+    "gameTime": "00:00.0000",
+    "gameTimeInSec": 0.0,
+    "formation": "4-4-2"
+   }
+  ],
+  "coachId": null
+ },
+ "squadAway": {
+  "id": 9102,
+  "players": [
+   {
+    "id": 201,
+    "shirtNumber": 1
+   },
+   {
+    "id": 202,
+    "shirtNumber": 2
+   },
+   {
+    "id": 203,
+    "shirtNumber": 3
+   },
+   {
+    "id": 204,
+    "shirtNumber": 4
+   },
+   {
+    "id": 205,
+    "shirtNumber": 5
+   },
+   {
+    "id": 206,
+    "shirtNumber": 6
+   },
+   {
+    "id": 207,
+    "shirtNumber": 7
+   },
+   {
+    "id": 208,
+    "shirtNumber": 8
+   },
+   {
+    "id": 209,
+    "shirtNumber": 9
+   },
+   {
+    "id": 210,
+    "shirtNumber": 10
+   },
+   {
+    "id": 211,
+    "shirtNumber": 11
+   },
+   {
+    "id": 212,
+    "shirtNumber": 12
+   },
+   {
+    "id": 213,
+    "shirtNumber": 13
+   },
+   {
+    "id": 214,
+    "shirtNumber": 14
+   },
+   {
+    "id": 215,
+    "shirtNumber": 15
+   },
+   {
+    "id": 216,
+    "shirtNumber": 16
+   }
+  ],
+  "startingPositions": [
+   {
+    "playerId": 201,
+    "position": "GOALKEEPER",
+    "positionSide": "CENTER"
+   },
+   {
+    "playerId": 202,
+    "position": "RIGHT_WINGBACK_DEFENDER",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 203,
+    "position": "CENTRAL_DEFENDER",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 204,
+    "position": "CENTRAL_DEFENDER",
+    "positionSide": "LEFT"
+   },
+   {
+    "playerId": 205,
+    "position": "LEFT_WINGBACK_DEFENDER",
+    "positionSide": "LEFT"
+   },
+   {
+    "playerId": 206,
+    "position": "RIGHT_WINGER",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 207,
+    "position": "CENTRAL_MIDFIELD",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 208,
+    "position": "CENTRAL_MIDFIELD",
+    "positionSide": "LEFT"
+   },
+   {
+    "playerId": 209,
+    "position": "LEFT_WINGER",
+    "positionSide": "LEFT"
+   },
+   {
+    "playerId": 210,
+    "position": "CENTER_FORWARD",
+    "positionSide": "RIGHT"
+   },
+   {
+    "playerId": 211,
+    "position": "CENTER_FORWARD",
+    "positionSide": "LEFT"
+   }
+  ],
+  "substitutions": [],
+  "startingFormation": "4-4-2",
+  "formations": [
+   {
+    "gameTime": "00:00.0000",
+    "gameTimeInSec": 0.0,
+    "formation": "4-4-2"
+   }
+  ],
+  "coachId": null
+ }
+}

@@ -1,0 +1,3047 @@
+[
+ {
+  "id": "f38b898f-4353-5c89-a3b7-a60594bae516",
+  "index": 1,
+  "period": 1,
+  "timestamp": "00:00:00.000",
+  "minute": 0,
+  "second": 0,
+  "type": {
+   "id": 35,
+   "name": "Starting XI"
+  },
+  "possession": 1,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "duration": 0.0,
+  "tactics": {
+   "formation": 442,
+   "lineup": [
+    {
+     "player": {
+      "id": 101,
+      "name": "Russia #1"
+     },
+     "position": {
+      "id": 1,
+      "name": "Goalkeeper"
+     },
+     "jersey_number": 1
+    },
+    {
+     "player": {
+      "id": 102,
+      "name": "Russia #2"
+     },
+     "position": {
+      "id": 2,
+      "name": "Right Back"
+     },
+     "jersey_number": 2
+    },
+    {
+     "player": {
+      "id": 103,
+      "name": "Russia #3"
+     },
+     "position": {
+      "id": 3,
+      "name": "Right Center Back"
+     },
+     "jersey_number": 3
+    },
+    {
+     "player": {
+      "id": 104,
+      "name": "Russia #4"
+     },
+     "position": {
+      "id": 5,
+      "name": "Left Center Back"
+     },
+     "jersey_number": 4
+    },
+    {
+     "player": {
+      "id": 105,
+      "name": "Russia #5"
+     },
+     "position": {
+      "id": 6,
+      "name": "Left Back"
+     },
+     "jersey_number": 5
+    },
+    {
+     "player": {
+      "id": 106,
+      "name": "Russia #6"
+     },
+     "position": {
+      "id": 12,
+      "name": "Right Midfield"
+     },
+     "jersey_number": 6
+    },
+    {
+     "player": {
+      "id": 107,
+      "name": "Russia #7"
+     },
+     "position": {
+      "id": 13,
+      "name": "Right Center Midfield"
+     },
+     "jersey_number": 7
+    },
+    {
+     "player": {
+      "id": 108,
+      "name": "Russia #8"
+     },
+     "position": {
+      "id": 15,
+      "name": "Left Center Midfield"
+     },
+     "jersey_number": 8
+    },
+    {
+     "player": {
+      "id": 109,
+      "name": "Russia #9"
+     },
+     "position": {
+      "id": 16,
+      "name": "Left Midfield"
+     },
+     "jersey_number": 9
+    },
+    {
+     "player": {
+      "id": 110,
+      "name": "Russia #10"
+     },
+     "position": {
+      "id": 22,
+      "name": "Right Center Forward"
+     },
+     "jersey_number": 10
+    },
+    {
+     "player": {
+      "id": 111,
+      "name": "Russia #11"
+     },
+     "position": {
+      "id": 24,
+      "name": "Left Center Forward"
+     },
+     "jersey_number": 11
+    }
+   ]
+  }
+ },
+ {
+  "id": "8a30839c-c7e8-58e4-8cbb-511a1dbc834f",
+  "index": 2,
+  "period": 1,
+  "timestamp": "00:00:00.000",
+  "minute": 0,
+  "second": 0,
+  "type": {
+   "id": 35,
+   "name": "Starting XI"
+  },
+  "possession": 2,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "duration": 0.0,
+  "tactics": {
+   "formation": 442,
+   "lineup": [
+    {
+     "player": {
+      "id": 201,
+      "name": "Saudi Arabia #1"
+     },
+     "position": {
+      "id": 1,
+      "name": "Goalkeeper"
+     },
+     "jersey_number": 1
+    },
+    {
+     "player": {
+      "id": 202,
+      "name": "Saudi Arabia #2"
+     },
+     "position": {
+      "id": 2,
+      "name": "Right Back"
+     },
+     "jersey_number": 2
+    },
+    {
+     "player": {
+      "id": 203,
+      "name": "Saudi Arabia #3"
+     },
+     "position": {
+      "id": 3,
+      "name": "Right Center Back"
+     },
+     "jersey_number": 3
+    },
+    {
+     "player": {
+      "id": 204,
+      "name": "Saudi Arabia #4"
+     },
+     "position": {
+      "id": 5,
+      "name": "Left Center Back"
+     },
+     "jersey_number": 4
+    },
+    {
+     "player": {
+      "id": 205,
+      "name": "Saudi Arabia #5"
+     },
+     "position": {
+      "id": 6,
+      "name": "Left Back"
+     },
+     "jersey_number": 5
+    },
+    {
+     "player": {
+      "id": 206,
+      "name": "Saudi Arabia #6"
+     },
+     "position": {
+      "id": 12,
+      "name": "Right Midfield"
+     },
+     "jersey_number": 6
+    },
+    {
+     "player": {
+      "id": 207,
+      "name": "Saudi Arabia #7"
+     },
+     "position": {
+      "id": 13,
+      "name": "Right Center Midfield"
+     },
+     "jersey_number": 7
+    },
+    {
+     "player": {
+      "id": 208,
+      "name": "Saudi Arabia #8"
+     },
+     "position": {
+      "id": 15,
+      "name": "Left Center Midfield"
+     },
+     "jersey_number": 8
+    },
+    {
+     "player": {
+      "id": 209,
+      "name": "Saudi Arabia #9"
+     },
+     "position": {
+      "id": 16,
+      "name": "Left Midfield"
+     },
+     "jersey_number": 9
+    },
+    {
+     "player": {
+      "id": 210,
+      "name": "Saudi Arabia #10"
+     },
+     "position": {
+      "id": 22,
+      "name": "Right Center Forward"
+     },
+     "jersey_number": 10
+    },
+    {
+     "player": {
+      "id": 211,
+      "name": "Saudi Arabia #11"
+     },
+     "position": {
+      "id": 24,
+      "name": "Left Center Forward"
+     },
+     "jersey_number": 11
+    }
+   ]
+  }
+ },
+ {
+  "id": "18418708-c96b-525a-97d1-25e9a0645051",
+  "index": 3,
+  "period": 1,
+  "timestamp": "00:00:00.000",
+  "minute": 0,
+  "second": 0,
+  "type": {
+   "id": 18,
+   "name": "Half Start"
+  },
+  "possession": 3,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  }
+ },
+ {
+  "id": "a9939d16-4b6a-541d-9632-22005563ff0f",
+  "index": 4,
+  "period": 1,
+  "timestamp": "00:00:00.000",
+  "minute": 0,
+  "second": 0,
+  "type": {
+   "id": 18,
+   "name": "Half Start"
+  },
+  "possession": 4,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  }
+ },
+ {
+  "id": "c9c0879f-d29f-5768-bb90-cabaaeb33922",
+  "index": 5,
+  "period": 1,
+  "timestamp": "00:01:28.000",
+  "minute": 1,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 5,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "3d008bf6-b22e-58e8-b659-e66cc59e5b2e",
+  "index": 6,
+  "period": 1,
+  "timestamp": "00:01:30.000",
+  "minute": 1,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 6,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 110,
+   "name": "Russia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "c9c0879f-d29f-5768-bb90-cabaaeb33922",
+   "outcome": {
+    "id": 97,
+    "name": "Goal"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "7e953713-f26d-5d03-a215-6100e7429a92",
+  "index": 7,
+  "period": 1,
+  "timestamp": "00:02:58.000",
+  "minute": 2,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 7,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "22853b2b-3541-5a76-8161-d7c39386829e",
+  "index": 8,
+  "period": 1,
+  "timestamp": "00:03:00.000",
+  "minute": 3,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 8,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 111,
+   "name": "Russia #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "7e953713-f26d-5d03-a215-6100e7429a92",
+   "outcome": {
+    "id": 98,
+    "name": "Off T"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "1acd8f84-c733-53f5-b328-4e0ae735f600",
+  "index": 9,
+  "period": 1,
+  "timestamp": "00:04:28.000",
+  "minute": 4,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 9,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    106.0,
+    38.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "d1221990-a66f-54a8-9ab9-f36152b63ab0",
+  "index": 10,
+  "period": 1,
+  "timestamp": "00:04:30.000",
+  "minute": 4,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 10,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 110,
+   "name": "Russia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   106.0,
+   38.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "1acd8f84-c733-53f5-b328-4e0ae735f600",
+   "outcome": {
+    "id": 97,
+    "name": "Goal"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "c5c8cb8c-6343-5772-be04-f9ea3720738f",
+  "index": 11,
+  "period": 1,
+  "timestamp": "00:05:58.000",
+  "minute": 5,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 11,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    109.0,
+    42.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "63ad7b55-90cd-5677-9a2b-bff5e9d361a3",
+  "index": 12,
+  "period": 1,
+  "timestamp": "00:06:00.000",
+  "minute": 6,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 12,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 111,
+   "name": "Russia #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   109.0,
+   42.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "c5c8cb8c-6343-5772-be04-f9ea3720738f",
+   "outcome": {
+    "id": 98,
+    "name": "Off T"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "c3dc94cb-c2bf-5013-b08e-3645ab5d5622",
+  "index": 13,
+  "period": 1,
+  "timestamp": "00:07:28.000",
+  "minute": 7,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 13,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    46.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "c5c09b17-5721-554c-8a27-e8e7bb47befd",
+  "index": 14,
+  "period": 1,
+  "timestamp": "00:07:30.000",
+  "minute": 7,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 14,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 110,
+   "name": "Russia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   46.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "c3dc94cb-c2bf-5013-b08e-3645ab5d5622",
+   "outcome": {
+    "id": 97,
+    "name": "Goal"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "6858267c-59f1-5227-b254-1ec937909a5f",
+  "index": 15,
+  "period": 1,
+  "timestamp": "00:08:58.000",
+  "minute": 8,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 15,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "abe1cb72-0874-5c4e-873f-7c977ba15549",
+  "index": 16,
+  "period": 1,
+  "timestamp": "00:09:00.000",
+  "minute": 9,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 16,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 111,
+   "name": "Russia #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "6858267c-59f1-5227-b254-1ec937909a5f",
+   "outcome": {
+    "id": 98,
+    "name": "Off T"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "da90b709-a39f-543a-8f9c-b2d54491080a",
+  "index": 17,
+  "period": 1,
+  "timestamp": "00:10:28.000",
+  "minute": 10,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 17,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    106.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "d6e16d95-d0d9-5861-8135-12b0d68f6cb3",
+  "index": 18,
+  "period": 1,
+  "timestamp": "00:10:30.000",
+  "minute": 10,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 18,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 110,
+   "name": "Russia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   106.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "da90b709-a39f-543a-8f9c-b2d54491080a",
+   "outcome": {
+    "id": 97,
+    "name": "Goal"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "94bc5f6e-eb60-519d-abfd-5701ca86e3a0",
+  "index": 19,
+  "period": 1,
+  "timestamp": "00:11:58.000",
+  "minute": 11,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 19,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 207,
+   "name": "Saudi Arabia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 210,
+    "name": "Saudi Arabia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "4a4f6714-52be-50eb-a59f-ff342fad51ad",
+  "index": 20,
+  "period": 1,
+  "timestamp": "00:12:00.000",
+  "minute": 12,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 20,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 210,
+   "name": "Saudi Arabia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "94bc5f6e-eb60-519d-abfd-5701ca86e3a0",
+   "outcome": {
+    "id": 98,
+    "name": "Off T"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "0d44ec66-0e27-5a29-bd58-c59b3d265f6f",
+  "index": 21,
+  "period": 1,
+  "timestamp": "00:13:28.000",
+  "minute": 13,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 21,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 207,
+   "name": "Saudi Arabia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 210,
+    "name": "Saudi Arabia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "c2a93cf3-fae7-5074-83c1-4312894f995a",
+  "index": 22,
+  "period": 1,
+  "timestamp": "00:13:30.000",
+  "minute": 13,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 22,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 211,
+   "name": "Saudi Arabia #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "0d44ec66-0e27-5a29-bd58-c59b3d265f6f",
+   "outcome": {
+    "id": 98,
+    "name": "Off T"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "d465121e-c681-5950-af7a-6f449ef04a46",
+  "index": 23,
+  "period": 1,
+  "timestamp": "00:14:58.000",
+  "minute": 14,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 23,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 207,
+   "name": "Saudi Arabia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 210,
+    "name": "Saudi Arabia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    106.0,
+    38.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "aerial_won": true
+  }
+ },
+ {
+  "id": "584bbb1f-e00f-5975-b4b3-734c6b5eb95b",
+  "index": 24,
+  "period": 1,
+  "timestamp": "00:15:00.000",
+  "minute": 15,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 24,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 210,
+   "name": "Saudi Arabia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   106.0,
+   38.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "d465121e-c681-5950-af7a-6f449ef04a46",
+   "outcome": {
+    "id": 98,
+    "name": "Off T"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "d32ad284-ed0d-5d2e-b36c-ee071e617d43",
+  "index": 25,
+  "period": 1,
+  "timestamp": "00:16:00.000",
+  "minute": 16,
+  "second": 0,
+  "type": {
+   "id": 34,
+   "name": "Half End"
+  },
+  "possession": 25,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  }
+ },
+ {
+  "id": "923e1b03-cd69-500a-99d4-0d03362e865d",
+  "index": 26,
+  "period": 1,
+  "timestamp": "00:16:00.000",
+  "minute": 16,
+  "second": 0,
+  "type": {
+   "id": 34,
+   "name": "Half End"
+  },
+  "possession": 26,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  }
+ },
+ {
+  "id": "b76947a5-d6fa-53fc-af16-459a13e8e822",
+  "index": 27,
+  "period": 2,
+  "timestamp": "00:00:00.000",
+  "minute": 45,
+  "second": 0,
+  "type": {
+   "id": 18,
+   "name": "Half Start"
+  },
+  "possession": 27,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  }
+ },
+ {
+  "id": "4dbe26d9-1608-5f36-bb10-f883b67b8cc9",
+  "index": 28,
+  "period": 2,
+  "timestamp": "00:00:00.000",
+  "minute": 45,
+  "second": 0,
+  "type": {
+   "id": 18,
+   "name": "Half Start"
+  },
+  "possession": 28,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  }
+ },
+ {
+  "id": "2097ef5b-a196-57be-a17a-45ea06de850f",
+  "index": 29,
+  "period": 2,
+  "timestamp": "00:01:28.000",
+  "minute": 46,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 29,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "4de99b39-e54b-5069-94d6-bb668b18c600",
+  "index": 30,
+  "period": 2,
+  "timestamp": "00:01:30.000",
+  "minute": 46,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 30,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 110,
+   "name": "Russia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "2097ef5b-a196-57be-a17a-45ea06de850f",
+   "outcome": {
+    "id": 97,
+    "name": "Goal"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "589eee91-a65c-5c28-9a66-e2bb68812cd9",
+  "index": 31,
+  "period": 2,
+  "timestamp": "00:02:58.000",
+  "minute": 47,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 31,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "5b526f0d-2ddb-50e0-b5d1-52e9c1991996",
+  "index": 32,
+  "period": 2,
+  "timestamp": "00:03:00.000",
+  "minute": 48,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 32,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 111,
+   "name": "Russia #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "589eee91-a65c-5c28-9a66-e2bb68812cd9",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "57bb071e-2383-56c4-82f5-68291ddc9590",
+  "index": 33,
+  "period": 2,
+  "timestamp": "00:04:28.000",
+  "minute": 49,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 33,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    106.0,
+    38.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "3f75d447-f951-5234-93bd-bb0950a6ffbb",
+  "index": 34,
+  "period": 2,
+  "timestamp": "00:04:30.000",
+  "minute": 49,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 34,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 110,
+   "name": "Russia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   106.0,
+   38.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "57bb071e-2383-56c4-82f5-68291ddc9590",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "80712019-426a-5a0a-bbd8-1ab99efc021a",
+  "index": 35,
+  "period": 2,
+  "timestamp": "00:05:58.000",
+  "minute": 50,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 35,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    109.0,
+    42.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "cfb09b3a-6d86-5104-be6d-3cf9b0b9600b",
+  "index": 36,
+  "period": 2,
+  "timestamp": "00:06:00.000",
+  "minute": 51,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 36,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 111,
+   "name": "Russia #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   109.0,
+   42.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "80712019-426a-5a0a-bbd8-1ab99efc021a",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "8a80d666-14a6-5882-9cca-a812bd0b097c",
+  "index": 37,
+  "period": 2,
+  "timestamp": "00:07:28.000",
+  "minute": 52,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 37,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    46.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "26466319-caf9-57d9-8db3-747be834b6a6",
+  "index": 38,
+  "period": 2,
+  "timestamp": "00:07:30.000",
+  "minute": 52,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 38,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 110,
+   "name": "Russia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   46.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "8a80d666-14a6-5882-9cca-a812bd0b097c",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "283b64d7-4a63-5cff-ace6-c0b7f0d336f1",
+  "index": 39,
+  "period": 2,
+  "timestamp": "00:08:58.000",
+  "minute": 53,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 39,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "734458f7-d5f8-55ac-bbb8-f84d862e0114",
+  "index": 40,
+  "period": 2,
+  "timestamp": "00:09:00.000",
+  "minute": 54,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 40,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 111,
+   "name": "Russia #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "283b64d7-4a63-5cff-ace6-c0b7f0d336f1",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "3f2591d6-3d39-53a2-a516-459bce064fc3",
+  "index": 41,
+  "period": 2,
+  "timestamp": "00:10:28.000",
+  "minute": 55,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 41,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 107,
+   "name": "Russia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 110,
+    "name": "Russia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    106.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "79017f1f-01f9-5cf0-9749-635da620b2da",
+  "index": 42,
+  "period": 2,
+  "timestamp": "00:10:30.000",
+  "minute": 55,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 42,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "player": {
+   "id": 110,
+   "name": "Russia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   106.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "3f2591d6-3d39-53a2-a516-459bce064fc3",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "a20632bf-b8d6-5a60-9bf2-79bfa332adf7",
+  "index": 43,
+  "period": 2,
+  "timestamp": "00:11:58.000",
+  "minute": 56,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 43,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 207,
+   "name": "Saudi Arabia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 210,
+    "name": "Saudi Arabia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    100.0,
+    30.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "86da5f65-0e08-57a6-87bc-6e6efd72af4e",
+  "index": 44,
+  "period": 2,
+  "timestamp": "00:12:00.000",
+  "minute": 57,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 44,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 210,
+   "name": "Saudi Arabia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   100.0,
+   30.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "a20632bf-b8d6-5a60-9bf2-79bfa332adf7",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "add90e0b-a099-5605-a0da-7470570f730f",
+  "index": 45,
+  "period": 2,
+  "timestamp": "00:13:28.000",
+  "minute": 58,
+  "second": 28,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 45,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 207,
+   "name": "Saudi Arabia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 210,
+    "name": "Saudi Arabia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    103.0,
+    34.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "e0059329-2877-5e7d-9d9d-4080629dc97b",
+  "index": 46,
+  "period": 2,
+  "timestamp": "00:13:30.000",
+  "minute": 58,
+  "second": 30,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 46,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 211,
+   "name": "Saudi Arabia #11"
+  },
+  "position": {
+   "id": 24,
+   "name": "Left Center Forward"
+  },
+  "location": [
+   103.0,
+   34.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "add90e0b-a099-5605-a0da-7470570f730f",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "3fe0876a-4c18-577f-b08e-88904698081e",
+  "index": 47,
+  "period": 2,
+  "timestamp": "00:14:58.000",
+  "minute": 59,
+  "second": 58,
+  "type": {
+   "id": 30,
+   "name": "Pass"
+  },
+  "possession": 47,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 207,
+   "name": "Saudi Arabia #7"
+  },
+  "position": {
+   "id": 13,
+   "name": "Right Center Midfield"
+  },
+  "location": [
+   80.0,
+   40.0
+  ],
+  "duration": 1.0,
+  "related_events": [],
+  "pass": {
+   "recipient": {
+    "id": 210,
+    "name": "Saudi Arabia #10"
+   },
+   "length": 20.0,
+   "angle": 0.0,
+   "height": {
+    "id": 1,
+    "name": "Ground Pass"
+   },
+   "end_location": [
+    106.0,
+    38.0
+   ],
+   "type": {
+    "id": 66,
+    "name": "Recovery"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   }
+  }
+ },
+ {
+  "id": "ddb72de0-09c9-58de-856a-f110ced9a946",
+  "index": 48,
+  "period": 2,
+  "timestamp": "00:15:00.000",
+  "minute": 60,
+  "second": 0,
+  "type": {
+   "id": 16,
+   "name": "Shot"
+  },
+  "possession": 48,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "player": {
+   "id": 210,
+   "name": "Saudi Arabia #10"
+  },
+  "position": {
+   "id": 22,
+   "name": "Right Center Forward"
+  },
+  "location": [
+   106.0,
+   38.0
+  ],
+  "duration": 0.5,
+  "related_events": [],
+  "shot": {
+   "statsbomb_xg": 0.1,
+   "end_location": [
+    120.0,
+    40.0,
+    1.0
+   ],
+   "key_pass_id": "3fe0876a-4c18-577f-b08e-88904698081e",
+   "outcome": {
+    "id": 100,
+    "name": "Saved"
+   },
+   "body_part": {
+    "id": 40,
+    "name": "Right Foot"
+   },
+   "type": {
+    "id": 87,
+    "name": "Open Play"
+   },
+   "technique": {
+    "id": 93,
+    "name": "Normal"
+   }
+  }
+ },
+ {
+  "id": "41db4e88-1073-5be2-afd3-fe04c3b381f6",
+  "index": 49,
+  "period": 2,
+  "timestamp": "00:16:00.000",
+  "minute": 61,
+  "second": 0,
+  "type": {
+   "id": 34,
+   "name": "Half End"
+  },
+  "possession": 49,
+  "possession_team": {
+   "id": 9201,
+   "name": "Russia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9201,
+   "name": "Russia"
+  }
+ },
+ {
+  "id": "2419f00c-c1d0-5d7f-8e82-08c2bb180146",
+  "index": 50,
+  "period": 2,
+  "timestamp": "00:16:00.000",
+  "minute": 61,
+  "second": 0,
+  "type": {
+   "id": 34,
+   "name": "Half End"
+  },
+  "possession": 50,
+  "possession_team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  },
+  "play_pattern": {
+   "id": 1,
+   "name": "Regular Play"
+  },
+  "team": {
+   "id": 9202,
+   "name": "Saudi Arabia"
+  }
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "iterationId": 743,
+  "id": 122838,
+  "homeSquadId": 9101,
+  "awaySquadId": 9102,
+  "scheduledDate": "2023-08-18T18:30:00Z",
+  "lastCalculationDate": "2023-08-18T18:30:00Z",
+  "matchDay": {
+   "index": 0,
+   "name": "1. Spieltag"
+  },
+  "available": true,
+  "idMappings": []
+ }
+]

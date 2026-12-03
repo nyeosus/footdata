@@ -1,0 +1,35 @@
+[
+ {
+  "id": "99001",
+  "date": "2022-12-10T15:00:00",
+  "fps": 29.97,
+  "week": 1,
+  "season": "2022",
+  "competition": {
+   "id": "1",
+   "name": "Synthetic Cup"
+  },
+  "homeTeam": {
+   "id": "901",
+   "name": "Home FC",
+   "shortName": "HOM"
+  },
+  "awayTeam": {
+   "id": "902",
+   "name": "Away FC",
+   "shortName": "AWA"
+  },
+  "homeTeamStartLeft": true,
+  "homeTeamStartLeftExtraTime": true,
+  "stadium": {
+   "id": "1",
+   "name": "Test Ground",
+   "pitches": [
+    {
+     "length": 105.0,
+     "width": 68.0
+    }
+   ]
+  }
+ }
+]

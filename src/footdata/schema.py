@@ -1,0 +1,234 @@
+"""Canonical column definitions and validation for each data kind.
+
+Bump ``SCHEMA_VERSION`` whenever columns, dtypes or normalisation logic change: it is
+part of the normalised-cache key, so old cached output is never served after a change.
+"""
+
+from __future__ import annotations
+
+from typing import Final
+
+import pandas as pd
+
+from footdata.errors import SchemaError
+
+SCHEMA_VERSION: Final = 5
+
+PITCH_LENGTH: Final = 105.0
+PITCH_WIDTH: Final = 68.0
+# Positions may legitimately sit off the pitch: throw-in takers, balls out of play, and
+# StatsBomb 360 players up to ~6.5 m beyond the touchline (seen at WC 2022).
+# v2: widened from 5 m, which rejected real 360 frames.
+COORD_TOLERANCE: Final = 10.0
+# The ball itself can fly well beyond the lines (shots into the stands: PFF 3818 has the
+# ball 12.8 m behind a goal line). Still tight enough to catch a broken coordinate transform.
+BALL_COORD_TOLERANCE: Final = 30.0
+
+# kloppy's generic event types (``EventType.name``).
+EVENT_TYPES: Final = frozenset(
+    {
+        "GENERIC",
+        "PASS",
+        "SHOT",
+        "TAKE_ON",
+        "CARRY",
+        "CLEARANCE",
+        "INTERCEPTION",
+        "DUEL",
+        "SUBSTITUTION",
+        "CARD",
+        "PLAYER_ON",
+        "PLAYER_OFF",
+        "RECOVERY",
+        "MISCONTROL",
+        "BALL_OUT",
+        "FOUL_COMMITTED",
+        "GOALKEEPER",
+        "PRESSURE",
+        "FORMATION_CHANGE",
+    }
+)
+
+# Union of kloppy's result enums (ShotResult, PassResult, DuelResult, ...), lower-cased.
+# Missing outcome is <NA>.
+OUTCOMES: Final = frozenset(
+    {
+        "blocked",
+        "complete",
+        "goal",
+        "incomplete",
+        "lost",
+        "neutral",
+        "off_target",
+        "offside",
+        "out",
+        "own_goal",
+        "post",
+        "saved",
+        "success",
+        "won",
+    }
+)
+
+EVENT_COLUMNS: Final[dict[str, str]] = {
+    "match_id": "string",
+    "event_id": "string",
+    "source": "category",
+    "period": "Int64",
+    "timestamp_s": "float64",
+    "team_id": "string",
+    "team_name": "string",
+    "player_id": "string",
+    "player_name": "string",
+    "event_type": "category",
+    "outcome": "category",
+    "x": "float64",
+    "y": "float64",
+    "end_x": "float64",
+    "end_y": "float64",
+    "extra": "string",
+}
+
+FREEZE_FRAME_COLUMNS: Final[dict[str, str]] = {
+    "match_id": "string",
+    "event_id": "string",
+    "source": "category",
+    "player_id": "string",
+    "team_id": "string",
+    "is_teammate": "boolean",
+    "is_actor": "boolean",
+    "is_keeper": "boolean",
+    "x": "float64",
+    "y": "float64",
+}
+
+# Long format: one row per entity (ball or player) per frame. Orientation is
+# STATIC_HOME_AWAY: the home team attacks left to right in every period.
+TRACKING_COLUMNS: Final[dict[str, str]] = {
+    "match_id": "string",
+    "source": "category",
+    "period": "Int64",
+    "frame": "Int64",
+    "timestamp_s": "float64",
+    "entity": "category",
+    "team_id": "string",
+    "player_id": "string",
+    "player_name": "string",
+    "jersey_no": "Int64",
+    "x": "float64",
+    "y": "float64",
+    "z": "float64",
+    "ball_state": "category",
+    "ball_owning_team_id": "string",
+}
+
+# One row per player per match (matchday squad: starters and substitutes).
+LINEUP_COLUMNS: Final[dict[str, str]] = {
+    "match_id": "string",
+    "source": "category",
+    "team_id": "string",
+    "team_name": "string",
+    "side": "category",
+    "player_id": "string",
+    "player_name": "string",
+    "jersey_no": "Int64",
+    "is_starter": "boolean",
+    "position": "string",
+    "position_group": "category",
+}
+
+SIDES: Final = ("home", "away")
+POSITION_GROUPS: Final = ("GK", "DEF", "MID", "FWD")
+
+ENTITIES: Final = ("ball", "player")
+BALL_STATES: Final = ("alive", "dead")
+
+COLUMNS_BY_KIND: Final[dict[str, dict[str, str]]] = {
+    "events": EVENT_COLUMNS,
+    "freeze_frames": FREEZE_FRAME_COLUMNS,
+    "tracking": TRACKING_COLUMNS,
+    "lineups": LINEUP_COLUMNS,
+}
+
+# Fixed category sets, so frames from different sources concatenate without
+# falling back to object dtype.
+_CATEGORIES: Final[dict[str, list[str]]] = {
+    "event_type": sorted(EVENT_TYPES),
+    "outcome": sorted(OUTCOMES),
+    "entity": list(ENTITIES),
+    "ball_state": list(BALL_STATES),
+    "side": list(SIDES),
+    "position_group": list(POSITION_GROUPS),
+}
+
+
+def columns(kind: str) -> dict[str, str]:
+    try:
+        return COLUMNS_BY_KIND[kind]
+    except KeyError:
+        known = ", ".join(sorted(COLUMNS_BY_KIND))
+        raise SchemaError(f"Unknown kind {kind!r}; known kinds: {known}") from None
+
+
+def empty(kind: str) -> pd.DataFrame:
+    """An empty frame with the canonical columns and dtypes for ``kind``."""
+    return conform(pd.DataFrame({c: [] for c in columns(kind)}), kind)
+
+
+def conform(df: pd.DataFrame, kind: str, source: str | None = None) -> pd.DataFrame:
+    """Order columns and cast them to the canonical dtypes. Missing columns raise."""
+    cols = columns(kind)
+    missing = [c for c in cols if c not in df.columns]
+    if missing:
+        raise SchemaError(f"{kind}: missing columns {missing}")
+    out = df.loc[:, list(cols)].copy()
+    for col, dtype in cols.items():
+        if col in _CATEGORIES:
+            out[col] = pd.Categorical(out[col].astype("object"), categories=_CATEGORIES[col])
+        elif col == "source":
+            cats = [source] if source else sorted({str(v) for v in out[col].dropna()})
+            out[col] = pd.Categorical(out[col].astype("object"), categories=cats)
+        else:
+            out[col] = out[col].astype(dtype)
+    return out.reset_index(drop=True)
+
+
+def validate(df: pd.DataFrame, kind: str) -> None:
+    """Raise ``SchemaError`` if ``df`` is not a valid canonical frame for ``kind``."""
+    cols = columns(kind)
+    if list(df.columns) != list(cols):
+        raise SchemaError(f"{kind}: columns {list(df.columns)} != canonical {list(cols)}")
+    problems: list[str] = []
+    for col, dtype in cols.items():
+        actual = str(df[col].dtype)
+        if actual != dtype:
+            problems.append(f"{col}: dtype {actual} (expected {dtype})")
+    for col, allowed in _CATEGORIES.items():
+        if col in df.columns:
+            bad = set(df[col].dropna().astype(str)) - set(allowed)
+            if bad:
+                problems.append(f"{col}: unexpected values {sorted(bad)}")
+    for col, limit in (
+        ("x", PITCH_LENGTH),
+        ("end_x", PITCH_LENGTH),
+        ("y", PITCH_WIDTH),
+        ("end_y", PITCH_WIDTH),
+    ):
+        if col in df.columns:
+            is_ball = (df["entity"] == "ball").fillna(False) if "entity" in df.columns else None
+            groups = (
+                [(df[col], COORD_TOLERANCE)]
+                if is_ball is None
+                else [
+                    (df.loc[~is_ball, col], COORD_TOLERANCE),
+                    (df.loc[is_ball, col], BALL_COORD_TOLERANCE),
+                ]
+            )
+            for values, tol in groups:
+                v = values.dropna()
+                if ((v < -tol) | (v > limit + tol)).any():
+                    problems.append(f"{col}: values outside 0..{limit} (+/-{tol} m)")
+    if "match_id" in df.columns and df["match_id"].isna().any():
+        problems.append("match_id: contains missing values")
+    if problems:
+        raise SchemaError(f"{kind} frame failed validation:\n  " + "\n  ".join(problems))

@@ -1,0 +1,658 @@
+[
+ {
+  "team_id": 9201,
+  "team_name": "Russia",
+  "lineup": [
+   {
+    "player_id": 101,
+    "player_name": "Russia #1",
+    "player_nickname": null,
+    "jersey_number": 1,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 1,
+      "position": "Goalkeeper",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 102,
+    "player_name": "Russia #2",
+    "player_nickname": null,
+    "jersey_number": 2,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 2,
+      "position": "Right Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 103,
+    "player_name": "Russia #3",
+    "player_nickname": null,
+    "jersey_number": 3,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 3,
+      "position": "Right Center Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 104,
+    "player_name": "Russia #4",
+    "player_nickname": null,
+    "jersey_number": 4,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 5,
+      "position": "Left Center Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 105,
+    "player_name": "Russia #5",
+    "player_nickname": null,
+    "jersey_number": 5,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 6,
+      "position": "Left Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 106,
+    "player_name": "Russia #6",
+    "player_nickname": null,
+    "jersey_number": 6,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 12,
+      "position": "Right Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 107,
+    "player_name": "Russia #7",
+    "player_nickname": null,
+    "jersey_number": 7,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 13,
+      "position": "Right Center Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 108,
+    "player_name": "Russia #8",
+    "player_nickname": null,
+    "jersey_number": 8,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 15,
+      "position": "Left Center Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 109,
+    "player_name": "Russia #9",
+    "player_nickname": null,
+    "jersey_number": 9,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 16,
+      "position": "Left Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 110,
+    "player_name": "Russia #10",
+    "player_nickname": null,
+    "jersey_number": 10,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 22,
+      "position": "Right Center Forward",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 111,
+    "player_name": "Russia #11",
+    "player_nickname": null,
+    "jersey_number": 11,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 24,
+      "position": "Left Center Forward",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 112,
+    "player_name": "Russia #12",
+    "player_nickname": null,
+    "jersey_number": 12,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 13,
+      "position": "Right Center Midfield",
+      "from": "70:00",
+      "to": null,
+      "from_period": 2,
+      "to_period": null,
+      "start_reason": "Substitution - On (Tactical)",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 113,
+    "player_name": "Russia #13",
+    "player_nickname": null,
+    "jersey_number": 13,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 13,
+      "position": "Right Center Midfield",
+      "from": "70:00",
+      "to": null,
+      "from_period": 2,
+      "to_period": null,
+      "start_reason": "Substitution - On (Tactical)",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 114,
+    "player_name": "Russia #14",
+    "player_nickname": null,
+    "jersey_number": 14,
+    "country": {
+     "id": 1,
+     "name": "Russia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 13,
+      "position": "Right Center Midfield",
+      "from": "70:00",
+      "to": null,
+      "from_period": 2,
+      "to_period": null,
+      "start_reason": "Substitution - On (Tactical)",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "team_id": 9202,
+  "team_name": "Saudi Arabia",
+  "lineup": [
+   {
+    "player_id": 201,
+    "player_name": "Saudi Arabia #1",
+    "player_nickname": null,
+    "jersey_number": 1,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 1,
+      "position": "Goalkeeper",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 202,
+    "player_name": "Saudi Arabia #2",
+    "player_nickname": null,
+    "jersey_number": 2,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 2,
+      "position": "Right Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 203,
+    "player_name": "Saudi Arabia #3",
+    "player_nickname": null,
+    "jersey_number": 3,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 3,
+      "position": "Right Center Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 204,
+    "player_name": "Saudi Arabia #4",
+    "player_nickname": null,
+    "jersey_number": 4,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 5,
+      "position": "Left Center Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 205,
+    "player_name": "Saudi Arabia #5",
+    "player_nickname": null,
+    "jersey_number": 5,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 6,
+      "position": "Left Back",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 206,
+    "player_name": "Saudi Arabia #6",
+    "player_nickname": null,
+    "jersey_number": 6,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 12,
+      "position": "Right Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 207,
+    "player_name": "Saudi Arabia #7",
+    "player_nickname": null,
+    "jersey_number": 7,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 13,
+      "position": "Right Center Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 208,
+    "player_name": "Saudi Arabia #8",
+    "player_nickname": null,
+    "jersey_number": 8,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 15,
+      "position": "Left Center Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 209,
+    "player_name": "Saudi Arabia #9",
+    "player_nickname": null,
+    "jersey_number": 9,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 16,
+      "position": "Left Midfield",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 210,
+    "player_name": "Saudi Arabia #10",
+    "player_nickname": null,
+    "jersey_number": 10,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 22,
+      "position": "Right Center Forward",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 211,
+    "player_name": "Saudi Arabia #11",
+    "player_nickname": null,
+    "jersey_number": 11,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 24,
+      "position": "Left Center Forward",
+      "from": "00:00",
+      "to": null,
+      "from_period": 1,
+      "to_period": null,
+      "start_reason": "Starting XI",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 212,
+    "player_name": "Saudi Arabia #12",
+    "player_nickname": null,
+    "jersey_number": 12,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 13,
+      "position": "Right Center Midfield",
+      "from": "70:00",
+      "to": null,
+      "from_period": 2,
+      "to_period": null,
+      "start_reason": "Substitution - On (Tactical)",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 213,
+    "player_name": "Saudi Arabia #13",
+    "player_nickname": null,
+    "jersey_number": 13,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 13,
+      "position": "Right Center Midfield",
+      "from": "70:00",
+      "to": null,
+      "from_period": 2,
+      "to_period": null,
+      "start_reason": "Substitution - On (Tactical)",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   },
+   {
+    "player_id": 214,
+    "player_name": "Saudi Arabia #14",
+    "player_nickname": null,
+    "jersey_number": 14,
+    "country": {
+     "id": 1,
+     "name": "Saudi Arabia"
+    },
+    "cards": [],
+    "positions": [
+     {
+      "position_id": 13,
+      "position": "Right Center Midfield",
+      "from": "70:00",
+      "to": null,
+      "from_period": 2,
+      "to_period": null,
+      "start_reason": "Substitution - On (Tactical)",
+      "end_reason": "Final Whistle"
+     }
+    ]
+   }
+  ]
+ }
+]

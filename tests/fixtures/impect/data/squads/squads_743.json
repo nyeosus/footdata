@@ -1,0 +1,22 @@
+[
+ {
+  "id": 9101,
+  "name": "SV Werder Bremen",
+  "countryId": 1,
+  "type": "CLUB",
+  "gender": "MALE",
+  "imageUrl": null,
+  "idMappings": [],
+  "access": true
+ },
+ {
+  "id": 9102,
+  "name": "FC Bayern München",
+  "countryId": 1,
+  "type": "CLUB",
+  "gender": "MALE",
+  "imageUrl": null,
+  "idMappings": [],
+  "access": true
+ }
+]
