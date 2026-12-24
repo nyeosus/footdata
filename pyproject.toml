@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "footdata"
-version = "0.4.0"
+version = "0.5.0"
 description = "One consistent interface to free football (soccer) data sources."
 readme = "README.md"
 license = { text = "MIT" }
@@ -21,6 +21,8 @@ dependencies = [
 dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10"]
 # Notebooks only (all preinstalled in Colab); the package itself never imports these.
 analysis = ["matplotlib>=3.8", "scikit-learn>=1.4", "scipy>=1.11", "nbclient>=0.10", "ipykernel>=6.29"]
+# Scraped stats sites (Understat). Optional: the core package never imports soccerdata.
+scrapers = ["soccerdata>=2026.43"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/footdata"]
@@ -49,5 +51,5 @@ mypy_path = "src"
 
 [[tool.mypy.overrides]]
 # No type stubs installed for these (types-PyYAML / pandas-stubs need approval).
-module = ["yaml", "yaml.*", "pandas", "pandas.*", "pyarrow", "pyarrow.*", "kloppy", "kloppy.*"]
+module = ["yaml", "yaml.*", "pandas", "pandas.*", "pyarrow", "pyarrow.*", "kloppy", "kloppy.*", "soccerdata", "soccerdata.*"]
 ignore_missing_imports = true

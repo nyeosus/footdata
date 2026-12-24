@@ -6,6 +6,7 @@ catalog's canonical entries.
 
 from __future__ import annotations
 
+import datetime as dt
 import difflib
 import re
 from dataclasses import dataclass, field
@@ -30,6 +31,8 @@ class SeasonEntry:
     matches: int
     coverage: str
     ids: dict[str, Any] = field(default_factory=dict, hash=False, compare=False)
+    # True for the season still being played (its files change: re-download when stale)
+    is_current: bool = field(default=False, compare=False)
 
 
 @dataclass(frozen=True)
@@ -49,10 +52,13 @@ class SourceInfo:
 class Catalog:
     sources: dict[str, SourceInfo]
     aliases: dict[str, str]  # lower-cased alias or canonical name -> canonical name
+    source_aliases: dict[str, str] = field(default_factory=dict)  # e.g. football-data
 
     def source(self, key: str) -> SourceInfo:
+        name = key.lower().strip()
+        name = self.source_aliases.get(name, name)
         try:
-            return self.sources[key.lower()]
+            return self.sources[name]
         except KeyError:
             known = ", ".join(sorted(self.sources))
             raise UnknownCompetitionError(
@@ -88,7 +94,8 @@ class Catalog:
         # Unknown names pass through unchanged; resolve() reports them with suggestions.
         return name
 
-    def to_frame(self) -> pd.DataFrame:
+    def to_frame(self, source: str | None = None) -> pd.DataFrame:
+        infos = [self.source(source)] if source else list(self.sources.values())
         rows = [
             {
                 "source": e.source,
@@ -99,7 +106,7 @@ class Catalog:
                 "coverage": e.coverage,
                 "licence": info.licence,
             }
-            for info in self.sources.values()
+            for info in infos
             for e in info.seasons
         ]
         return pd.DataFrame(rows)
@@ -135,6 +142,50 @@ def normalise_season(season: str | int) -> str:
     return f"{start_year}/{end_two:02d}"
 
 
+def current_season(split_year: bool, today: dt.date | None = None) -> str:
+    """The season being played on ``today``: split-year seasons start in July."""
+    today = today or dt.date.today()
+    if not split_year:
+        return str(today.year)
+    start = today.year if today.month >= 7 else today.year - 1
+    return f"{start}/{(start + 1) % 100:02d}"
+
+
+def season_range(first: str, last: str, today: dt.date | None = None) -> list[str]:
+    """Canonical seasons from ``first`` to ``last`` inclusive; ``last`` may be 'current'."""
+    first = normalise_season(first)
+    split = "/" in first
+    last = current_season(split, today) if last == "current" else normalise_season(last)
+    if ("/" in last) != split:
+        raise ValueError(f"Season range mixes formats: {first!r} .. {last!r}")
+    start, end = int(first[:4]), int(last[:4])
+    if end < start:
+        raise ValueError(f"Empty season range {first!r} .. {last!r}")
+    if split:
+        return [f"{y}/{(y + 1) % 100:02d}" for y in range(start, end + 1)]
+    return [str(y) for y in range(start, end + 1)]
+
+
+_ENTRY_KEYS = {
+    "competition",
+    "season",
+    "season_list",
+    "seasons_from",
+    "seasons_to",
+    "kinds",
+    "matches",
+    "coverage",
+}
+
+
+def _with_implied(kinds: list[str]) -> tuple[str, ...]:
+    """Every source with events also offers shots (derived from its events)."""
+    out = list(kinds)
+    if "events" in out and "shots" not in out:
+        out.insert(out.index("events") + 1, "shots")
+    return tuple(out)
+
+
 def _norm_name(name: str) -> str:
     return " ".join(name.lower().replace("’", "'").split())
 
@@ -144,7 +195,7 @@ def _suggest(name: str, options: list[str]) -> str:
     return f" (did you mean {', '.join(repr(c) for c in close)}?)" if close else ""
 
 
-def _parse(raw: dict[str, Any]) -> Catalog:
+def _parse(raw: dict[str, Any], today: dt.date | None = None) -> Catalog:
     aliases: dict[str, str] = {}
     for canonical, extra in (raw.get("aliases") or {}).items():
         aliases[_norm_name(canonical)] = canonical
@@ -154,22 +205,29 @@ def _parse(raw: dict[str, Any]) -> Catalog:
     for key, src in raw["sources"].items():
         entries = []
         for s in src["seasons"]:
-            ids = {
-                k: v
-                for k, v in s.items()
-                if k not in {"competition", "season", "kinds", "matches", "coverage"}
-            }
-            entries.append(
-                SeasonEntry(
-                    source=key,
-                    competition=s["competition"],
-                    season=normalise_season(s["season"]),
-                    kinds=tuple(s["kinds"]),
-                    matches=int(s["matches"]),
-                    coverage=s["coverage"],
-                    ids=ids,
+            ids = {k: v for k, v in s.items() if k not in _ENTRY_KEYS}
+            if "seasons_from" in s:
+                # A range, e.g. football-data's 1993/94 .. current: one entry per season.
+                last = str(s.get("seasons_to", "current"))
+                seasons = season_range(str(s["seasons_from"]), last, today)
+                current = last == "current"
+            elif "season_list" in s:
+                seasons, current = [normalise_season(x) for x in s["season_list"]], False
+            else:
+                seasons, current = [normalise_season(s["season"])], False
+            for i, season in enumerate(seasons):
+                entries.append(
+                    SeasonEntry(
+                        source=key,
+                        competition=s["competition"],
+                        season=season,
+                        kinds=_with_implied(s["kinds"]),
+                        matches=int(s.get("matches", 0)),
+                        coverage=s["coverage"],
+                        ids=ids,
+                        is_current=current and i == len(seasons) - 1,
+                    )
                 )
-            )
             aliases.setdefault(_norm_name(s["competition"]), s["competition"])
         sources[key] = SourceInfo(
             key=key,
@@ -178,11 +236,16 @@ def _parse(raw: dict[str, Any]) -> Catalog:
             licence=src["licence"],
             attribution=src["attribution"],
             base_url=src["base_url"],
-            kinds=tuple(src["kinds"]),
+            kinds=_with_implied(src["kinds"]),
             seasons=tuple(entries),
             local_only=bool(src.get("local_only", False)),
         )
-    return Catalog(sources=sources, aliases=aliases)
+    source_aliases = {
+        _norm_name(alias): key
+        for key, extra in (raw.get("source_aliases") or {}).items()
+        for alias in extra
+    }
+    return Catalog(sources=sources, aliases=aliases, source_aliases=source_aliases)
 
 
 @cache

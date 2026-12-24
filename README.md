@@ -7,6 +7,8 @@ Built on [kloppy](https://kloppy.pysport.org) for parsing.
 - **Events:** StatsBomb open data, the Wyscout public dataset, Impect open data, IDSSE.
 - **Tracking:** IDSSE (DFL/Sportec), Metrica sample data, PFF FC World Cup 2022 (from your
   own download).
+- **Stats & results:** football-data.co.uk (results, team stats, odds), Understat (shots
+  with xG, team xG; optional extra), openfootball (fixtures and results, CC0).
 
 ## Install
 
@@ -21,6 +23,10 @@ In Google Colab:
 ```python
 %pip install -q "git+https://github.com/nyeosus/footdata.git"
 ```
+
+Understat needs the optional extra (it installs [soccerdata](https://github.com/probberechts/soccerdata),
+which brings selenium and a TLS client that downloads a native library on first use):
+`pip install "footdata[scrapers] @ git+https://github.com/nyeosus/footdata.git"`.
 
 ## Colab notebook
 
@@ -62,6 +68,9 @@ print(ev.attrs["licence"])
 | freeze_frames | `fd.load(..., kind="freeze_frames")` | player visible at an event (360) | StatsBomb seasons with 360 |
 | lineups | `fd.load(..., kind="lineups")` | matchday-squad player | StatsBomb, Wyscout, Impect, IDSSE, PFF |
 | tracking | `fd.load(..., kind="tracking", period=, start_s=, end_s=)` | player/ball per frame | IDSSE, Metrica, PFF |
+| shots | `fd.load(..., kind="shots")` | shot: minute, outcome, x/y, **xg**, body part, situation | every event source (derived from events), Understat |
+| team_stats | `fd.load(..., kind="team_stats")` | team per match: goals, shots, corners, cards, xG, PPDA | football-data, Understat |
+| odds | `fd.load(..., kind="odds")` | bookmaker × market × selection | football-data |
 
 ```python
 m = fd.matches("statsbomb", "World Cup", "2018")
@@ -86,6 +95,41 @@ home_goals = m.set_index("match_id").loc[ev.match_id.iloc[0], "home_score"]
     general role.
   - Metrica has no lineups.
   - Minutes played aren't included yet.
+
+## Stats & results
+
+```python
+fd.available("football-data")  # 12 leagues, 1993/94 to the current season
+m = fd.matches("football-data", "Premier League", "2017/18")
+ts = fd.load("football-data", "Premier League", "2017/18", kind="team_stats", match_ids="all")
+odds = fd.load("football-data", "Premier League", "2017/18", kind="odds", match_ids=m.match_id[:10])
+
+sb = fd.matches("statsbomb", "La Liga", "2015/16")
+sh = fd.load("statsbomb", "La Liga", "2015/16", kind="shots", match_ids=sb.match_id[:5])
+us = fd.matches("understat", "La Liga", "2015/16")  # needs footdata[scrapers]
+sh = fd.load(
+    "understat", "La Liga", "2015/16", kind="shots", match_ids=us.match_id[:5]
+)  # same columns
+
+wc = fd.matches("openfootball", "World Cup", "1930")  # results back to 1930 (match lists only)
+```
+
+- **shots** (`match_id, shot_id, source, period, minute, timestamp_s, team_id, team_name,
+  player_id, player_name, outcome, x, y, xg, body_part, situation, extra`): every source
+  with events offers them. `xg` comes from StatsBomb, IDSSE (DFL's model) and Understat;
+  Wyscout and Impect have none (`<NA>`). Understat records minutes only, so its `period`
+  and `timestamp_s` are `<NA>`. `situation` is `open_play`, `corner` (incl. play after a
+  corner), `set_piece`, `free_kick` (direct) or `penalty`.
+- **team_stats**: one row per team per match; a statistic the source lacks is `<NA>`.
+  football-data's early seasons have results only; statistics and bookmakers vary by
+  season.
+- **odds**: long format (`bookmaker, market, selection, line, odds, is_closing`);
+  `market` is `1x2`, `over_under` (line 2.5) or `asian_handicap` (line = home handicap).
+- Seasons still being played are refreshed from the source at most every 12 hours; past
+  seasons are downloaded once.
+- football-data and openfootball have no ids: footdata builds them from division, date and
+  team names (`footballdata:E0-20170811-arsenal-leicester`). Matching ids across sources
+  is phase 5.
 
 ## Canonical events schema
 
@@ -223,11 +267,15 @@ fd.set_local_path("statsbomb", "~/code/open-data")  # folder that contains data/
 | IDSSE (DFL/Sportec) | CC BY 4.0 | cite Bassek et al. (2025), *Sci Data* 12, 195 |
 | Metrica sample data | none stated (all rights reserved): personal use only | credit Metrica Sports |
 | PFF FC World Cup 2022 | terms accepted at sign-up (to be recorded) | credit PFF FC / Gradient Sports |
+| football-data.co.uk | site terms: private individuals only; no commercial or automated AI-training products | credit football-data.co.uk |
+| Understat | site terms, no open licence: personal, non-commercial use | credit understat.com |
+| openfootball | CC0 (public domain) | none required (credit appreciated) |
 
 The code is MIT-licensed ([LICENSE](LICENSE)); the data is not. footdata downloads
 each provider's data from the provider and never redistributes it. The test fixtures are
-synthetic for StatsBomb, Impect, Metrica and PFF (their terms don't allow redistribution),
-and short CC BY 4.0 excerpts for Wyscout and IDSSE: see
+synthetic for StatsBomb, Impect, Metrica, PFF, football-data and Understat (their terms
+don't allow redistribution), short CC BY 4.0 excerpts for Wyscout and IDSSE and a CC0
+excerpt for openfootball: see
 [tests/fixtures/ATTRIBUTION.md](tests/fixtures/ATTRIBUTION.md).
 
 ## Development

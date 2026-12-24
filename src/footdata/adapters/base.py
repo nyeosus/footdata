@@ -2,10 +2,12 @@
 
 from __future__ import annotations
 
+import json
 from abc import ABC, abstractmethod
 from collections.abc import Iterator
+from dataclasses import dataclass
 from pathlib import Path
-from typing import ClassVar
+from typing import Any, ClassVar
 
 import pandas as pd
 
@@ -32,6 +34,18 @@ MATCH_COLUMNS: dict[str, str] = {
 }
 
 
+CURRENT_SEASON_MAX_AGE_S = 12 * 3600
+# Minute at which each period starts (StatsBomb/Understat convention: 0-based, continuous).
+PERIOD_START_MINUTE = {1: 0, 2: 45, 3: 90, 4: 105}
+
+
+@dataclass(frozen=True)
+class ShotDetails:
+    xg: float | None = None
+    body_part: str | None = None  # schema.BODY_PARTS
+    situation: str | None = None  # schema.SITUATIONS
+
+
 class Adapter(ABC):
     """Base class for source adapters.
 
@@ -42,19 +56,26 @@ class Adapter(ABC):
 
     key: ClassVar[str]
     version: ClassVar[int] = 1
+    # Kinds that come as one file per competition-season (results, stats, odds): fd.load
+    # calls load_season() once and filters to the requested matches.
+    season_kinds: ClassVar[frozenset[str]] = frozenset()
 
     def __init__(self, info: SourceInfo) -> None:
         self.info = info
 
     # -- raw files ---------------------------------------------------------------
-    def fetch(self, relpath: str) -> Path:
-        path = cache.fetch(self.key, relpath, self.info.base_url)
+    def fetch(self, relpath: str, max_age_s: float | None = None) -> Path:
+        path = cache.fetch(self.key, relpath, self.info.base_url, max_age_s=max_age_s)
         if path is None:  # pragma: no cover - only optional fetches return None
             raise FootdataError(f"{self.key}: {relpath} unavailable")
         return path
 
     def fetch_optional(self, relpath: str) -> Path | None:
         return cache.fetch(self.key, relpath, self.info.base_url, optional=True)
+
+    def fetch_season(self, relpath: str, entry: SeasonEntry) -> Path:
+        """Like fetch(), but files of the season still being played are refreshed daily."""
+        return self.fetch(relpath, max_age_s=CURRENT_SEASON_MAX_AGE_S if entry.is_current else None)
 
     # -- contract ----------------------------------------------------------------
     @abstractmethod
@@ -76,6 +97,62 @@ class Adapter(ABC):
         """Canonical tracking for one match, yielded in chunks (bounded memory)."""
         raise NotAvailableError(f"{self.info.name} does not offer tracking data")
 
+    def load_shots(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:
+        """Canonical shots for one match. Event sources derive them from their events."""
+        return self.derive_shots(self.load_events(entry, match_id))
+
+    def load_team_stats(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:
+        raise NotAvailableError(f"{self.info.name} does not offer team match stats")
+
+    def load_odds(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:
+        raise NotAvailableError(f"{self.info.name} does not offer betting odds")
+
+    def load_season(self, kind: str, entry: SeasonEntry) -> pd.DataFrame:
+        """A whole competition-season of a ``season_kinds`` kind, canonical."""
+        raise NotAvailableError(f"{self.info.name} does not offer {kind!r} per season")
+
+    # -- shots from events -------------------------------------------------------
+    def shot_details(self, extra: dict[str, Any]) -> ShotDetails:
+        """(xg, body_part, situation) from one shot's raw provider event; <NA> if unknown."""
+        return ShotDetails()
+
+    def derive_shots(self, events: pd.DataFrame) -> pd.DataFrame:
+        """Canonical shots from canonical events (shootout kicks excluded)."""
+        from footdata import schema
+
+        is_shot = (events["event_type"] == "SHOT").fillna(False) & (events["period"] < 5).fillna(
+            True
+        )
+        sh = events[is_shot].reset_index(drop=True)
+        details = [
+            self.shot_details(json.loads(e) if isinstance(e, str) else {}) for e in sh["extra"]
+        ]
+        offset = sh["period"].map(PERIOD_START_MINUTE).astype("Int64")
+        minute = (sh["timestamp_s"] // 60).astype("Int64") + offset
+        df = pd.DataFrame(
+            {
+                "match_id": sh["match_id"],
+                "shot_id": sh["event_id"],
+                "source": self.key,
+                "period": sh["period"],
+                "minute": minute,
+                "timestamp_s": sh["timestamp_s"],
+                "team_id": sh["team_id"],
+                "team_name": sh["team_name"],
+                "player_id": sh["player_id"],
+                "player_name": sh["player_name"],
+                "outcome": sh["outcome"].astype("object"),
+                "x": sh["x"],
+                "y": sh["y"],
+                "xg": [d.xg for d in details],
+                "body_part": [d.body_part for d in details],
+                "situation": [d.situation for d in details],
+                "extra": sh["extra"],
+            }
+        )
+        df["xg"] = pd.to_numeric(df["xg"], errors="coerce")
+        return schema.conform(df, "shots", source=self.key)
+
     def check_kind(self, kind: str, entry: SeasonEntry) -> None:
         if kind not in entry.kinds:
             offered = ", ".join(entry.kinds)
@@ -95,6 +172,9 @@ class Adapter(ABC):
             "events": self.load_events,
             "freeze_frames": self.load_freeze_frames,
             "lineups": self.load_lineups,
+            "shots": self.load_shots,
+            "team_stats": self.load_team_stats,
+            "odds": self.load_odds,
         }
         if kind not in loaders:
             raise NotAvailableError(f"Unknown kind {kind!r}")

@@ -30,10 +30,10 @@ from footdata.errors import (
     UnknownCompetitionError,
 )
 from footdata.extra import expand_extra
-from footdata.ids import raw_id
+from footdata.ids import make_id, raw_id
 from footdata.tracking import align, estimate_offset, frame_at, to_team_direction
 
-__version__ = "0.4.0"
+__version__ = "0.5.0"
 
 __all__ = [
     "FootdataError",
@@ -53,9 +53,13 @@ __all__ = [
 ]
 
 
-def available() -> pd.DataFrame:
-    """Every source/competition/season footdata can load, with kinds, coverage and licence."""
-    return load_catalog().to_frame()
+def available(source: str | None = None) -> pd.DataFrame:
+    """Every source/competition/season footdata can load, with kinds, coverage and licence.
+
+    ``source`` limits the list to one source (football-data alone has several hundred
+    competition-seasons).
+    """
+    return load_catalog().to_frame(source)
 
 
 def matches(source: str, competition: str, season: str | int) -> pd.DataFrame:
@@ -100,6 +104,10 @@ def load(
     info = catalog.source(source)
     adapter = get_adapter(source)
     if kind not in entry.kinds:
+        if not entry.kinds:
+            raise NotAvailableError(
+                f"{info.name} offers match lists only: use fd.matches({info.key!r}, ...)"
+            )
         raise NotAvailableError(
             f"{info.name} has no {kind!r} for {entry.competition} {entry.season} "
             f"(offered: {', '.join(entry.kinds)})"
@@ -126,6 +134,11 @@ def load(
                 + (" ..." if len(unknown) > 5 else "")
             )
 
+    if kind in adapter.season_kinds:
+        whole = _load_season(adapter, entry, kind)
+        ids = {make_id(info.key, m) for m in wanted}
+        return _finish(whole[whole["match_id"].isin(ids)], kind, info, entry)
+
     if kind == "tracking":
         if len(wanted) > 1 and not windowed:
             raise FootdataError(
@@ -147,11 +160,14 @@ def load(
     if progress and len(wanted) > 1:
         print(file=sys.stderr)
 
-    df = (
-        schema.conform(pd.concat(frames, ignore_index=True), kind, source=info.key)
-        if frames
-        else schema.empty(kind)
+    return _finish(
+        pd.concat(frames, ignore_index=True) if frames else schema.empty(kind), kind, info, entry
     )
+
+
+def _finish(df: pd.DataFrame, kind: str, info: SourceInfo, entry: SeasonEntry) -> pd.DataFrame:
+    """Conform, validate and label a loaded frame."""
+    df = schema.conform(df, kind, source=info.key)
     schema.validate(df, kind)
     df.attrs.update(
         {
@@ -173,8 +189,26 @@ def _load_one(adapter: Adapter, entry: SeasonEntry, kind: str, match_id: str) ->
     cached = cache.read_normalised(path)
     if cached is not None:
         return schema.conform(cached, kind, source=adapter.key)
-    df = adapter.load(kind, entry, match_id)
+    if kind == "shots" and "events" in entry.kinds:
+        # Derived from the (cached) events, so a match's events are parsed only once.
+        df = adapter.derive_shots(_load_one(adapter, entry, "events", match_id))
+    else:
+        df = adapter.load(kind, entry, match_id)
     cache.write_normalised(df, path)
+    return df
+
+
+def _load_season(adapter: Adapter, entry: SeasonEntry, kind: str) -> pd.DataFrame:
+    """A whole competition-season of ``kind``; cached unless the season is still running."""
+    label = f"season-{entry.competition}-{entry.season}"
+    path = cache.normalised_path(adapter.key, kind, label, adapter.version)
+    if not entry.is_current:
+        cached = cache.read_normalised(path)
+        if cached is not None:
+            return schema.conform(cached, kind, source=adapter.key)
+    df = schema.conform(adapter.load_season(kind, entry), kind, source=adapter.key)
+    if not entry.is_current:
+        cache.write_normalised(df, path)
     return df
 
 

@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 from footdata.adapters.base import Adapter
+from footdata.adapters.footballdata import FootballDataAdapter
 from footdata.adapters.idsse import IdsseAdapter
 from footdata.adapters.impect import ImpectAdapter
 from footdata.adapters.metrica import MetricaAdapter
+from footdata.adapters.openfootball import OpenFootballAdapter
 from footdata.adapters.pff import PffAdapter
 from footdata.adapters.statsbomb import StatsBombAdapter
+from footdata.adapters.understat import UnderstatAdapter
 from footdata.adapters.wyscout import WyscoutAdapter
 from footdata.catalog import load_catalog
 
@@ -20,6 +23,9 @@ ADAPTERS: dict[str, type[Adapter]] = {
         IdsseAdapter,
         MetricaAdapter,
         PffAdapter,
+        FootballDataAdapter,
+        OpenFootballAdapter,
+        UnderstatAdapter,
     )
 }
 

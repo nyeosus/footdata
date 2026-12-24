@@ -4,19 +4,42 @@ from __future__ import annotations
 
 import json
 import warnings
+from typing import Any
 
 import pandas as pd
 from kloppy import impect
 
 from footdata.adapters import _kloppy
-from footdata.adapters.base import Adapter, lineups_frame, matches_frame
+from footdata.adapters.base import Adapter, ShotDetails, lineups_frame, matches_frame
 from footdata.catalog import SeasonEntry
 from footdata.ids import make_id
+
+_IMPECT_BODY = {
+    "FOOT_RIGHT": "right_foot",
+    "FOOT_LEFT": "left_foot",
+    "HEAD": "head",
+    "BODY": "other",
+}
 
 
 class ImpectAdapter(Adapter):
     key = "impect"
     version = 2  # v2: lineups
+
+    def shot_details(self, extra: dict[str, Any]) -> ShotDetails:
+        """No xG in Impect's open data. A shot inside a set-piece phase is ``set_piece``."""
+        action = str(extra.get("action") or "")
+        if "PENALTY" in action:
+            situation = "penalty"
+        elif action == "DIRECT_FREE_KICK":
+            situation = "free_kick"
+        elif extra.get("setPiece"):
+            situation = "set_piece"
+        else:
+            situation = "open_play"
+        return ShotDetails(
+            body_part=_IMPECT_BODY.get(str(extra.get("bodyPart"))), situation=situation
+        )
 
     def list_matches(self, entry: SeasonEntry) -> pd.DataFrame:
         iteration = entry.ids["iteration_id"]

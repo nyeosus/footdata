@@ -5,7 +5,19 @@
 # for tournaments. `coverage` says how complete each competition-season is; read it
 # before treating numbers as league-wide.
 
+# Other spellings of source keys.
+source_aliases:
+  footballdata: ["football-data", "football-data.co.uk", "football_data", "fdco"]
+
 aliases:
+  "Championship": ["efl championship", "english championship", "england 2"]
+  "League One": ["efl league one", "league 1", "england 3"]
+  "League Two": ["efl league two", "league 2", "england 4"]
+  "Segunda División": ["segunda division", "laliga 2", "la liga 2", "laliga hypermotion", "spain 2"]
+  "Serie B": ["italy 2", "serie bkt"]
+  "Ligue 2": ["france 2", "ligue 2 bkt"]
+  "Eredivisie": ["netherlands", "dutch eredivisie"]
+  "Primeira Liga": ["portugal", "liga portugal", "liga nos", "liga portugal betclic"]
   "La Liga": ["laliga", "liga", "spain", "primera division", "primera división", "laliga ea sports"]
   "Premier League": ["epl", "england", "english premier league", "pl"]
   "Serie A": ["italy", "serie a tim"]
@@ -203,3 +215,62 @@ sources:
         matches: 64
         kinds: [tracking, lineups]
         coverage: "complete tournament (64 matches), broadcast tracking ~30 fps; read from a local copy (sign-up required)"
+
+  # --- stats & results (phase 3) --------------------------------------------------
+  footballdata:
+    name: "football-data.co.uk results, match statistics and betting odds"
+    homepage: "https://www.football-data.co.uk/data.php"
+    licence: "football-data.co.uk terms (https://www.football-data.co.uk/data.php): free for private individuals only; not for commercial products or automated bot/scraper/AI-training products; provided for league match prediction; no warranty"
+    attribution: "Data: football-data.co.uk (results, statistics and odds compiled from several third-party sources)."
+    base_url: "https://www.football-data.co.uk/"
+    kinds: [team_stats, odds]
+    seasons:
+      # One CSV per league and season (mmz4281/{YYZZ}/{division}.csv). Early seasons carry
+      # results only; statistics (shots, corners, cards) and the bookmakers vary by season.
+      - {competition: "Premier League", seasons_from: "1993/94", division: E0, kinds: [team_stats, odds], coverage: "complete seasons; results from 1993/94, match stats and odds in later seasons (columns vary by season)"}
+      - {competition: "Championship", seasons_from: "1993/94", division: E1, kinds: [team_stats, odds], coverage: "complete seasons (English second tier, 'Division 1' before 2004/05); stats and odds in later seasons"}
+      - {competition: "League One", seasons_from: "1993/94", division: E2, kinds: [team_stats, odds], coverage: "complete seasons (English third tier); stats and odds in later seasons"}
+      - {competition: "League Two", seasons_from: "1993/94", division: E3, kinds: [team_stats, odds], coverage: "complete seasons (English fourth tier); stats and odds in later seasons"}
+      - {competition: "La Liga", seasons_from: "1993/94", division: SP1, kinds: [team_stats, odds], coverage: "complete seasons; stats and odds in later seasons"}
+      - {competition: "Segunda División", seasons_from: "1996/97", division: SP2, kinds: [team_stats, odds], coverage: "complete seasons; stats and odds in later seasons"}
+      - {competition: "Serie A", seasons_from: "1993/94", division: I1, kinds: [team_stats, odds], coverage: "complete seasons; stats and odds in later seasons"}
+      - {competition: "Serie B", seasons_from: "1997/98", division: I2, kinds: [team_stats, odds], coverage: "complete seasons; stats and odds in later seasons"}
+      - {competition: "1. Bundesliga", seasons_from: "1993/94", division: D1, kinds: [team_stats, odds], coverage: "complete seasons; stats and odds in later seasons"}
+      - {competition: "2. Bundesliga", seasons_from: "1993/94", division: D2, kinds: [team_stats, odds], coverage: "complete seasons; stats and odds in later seasons"}
+      - {competition: "Ligue 1", seasons_from: "1993/94", division: F1, kinds: [team_stats, odds], coverage: "complete seasons; stats and odds in later seasons"}
+      - {competition: "Ligue 2", seasons_from: "1996/97", division: F2, kinds: [team_stats, odds], coverage: "complete seasons; stats and odds in later seasons"}
+
+  openfootball:
+    name: "openfootball (football.json, worldcup.json)"
+    homepage: "https://github.com/openfootball"
+    licence: "CC0 1.0 (public domain dedication): https://creativecommons.org/publicdomain/zero/1.0/"
+    attribution: "Data: openfootball (https://github.com/openfootball), public domain (CC0)."
+    base_url: "https://raw.githubusercontent.com/openfootball/"
+    kinds: []
+    seasons:
+      # Match lists only (fd.matches). World Cup scores include extra time; shootouts in
+      # home/away_penalties. League files have full-time scores only. Seasons listed are
+      # those with a file upstream (checked 2026-12-23).
+      - {competition: "FIFA World Cup", season_list: [1930, 1934, 1938, 1950, 1954, 1958, 1962, 1966, 1970, 1974, 1978, 1982, 1986, 1990, 1994, 1998, 2002, 2006, 2010, 2014, 2018, 2022, 2026], repo: worldcup, file: worldcup.json, kinds: [], coverage: "fixtures and results (incl. extra time and shootouts); match lists only"}
+      - {competition: "FIFA Club World Cup", season_list: [2025], repo: worldcup, file: clubworldcup.json, kinds: [], coverage: "fixtures and results; match lists only"}
+      - {competition: "Premier League", seasons_from: "2010/11", repo: league, file: en.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "1. Bundesliga", seasons_from: "2010/11", repo: league, file: de.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "La Liga", seasons_from: "2012/13", repo: league, file: es.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Serie A", seasons_from: "2013/14", repo: league, file: it.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Ligue 1", seasons_from: "2014/15", repo: league, file: fr.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Eredivisie", seasons_from: "2018/19", repo: league, file: nl.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Primeira Liga", seasons_from: "2018/19", repo: league, file: pt.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+
+  understat:
+    name: "Understat shots, xG and team match stats"
+    homepage: "https://understat.com"
+    licence: "Understat website terms; no open licence: personal, non-commercial use only, do not redistribute, credit understat.com. Fetched with soccerdata (optional extra footdata[scrapers])"
+    attribution: "Data: understat.com (shots and expected goals), fetched with soccerdata."
+    base_url: "https://understat.com/"
+    kinds: [shots, team_stats]
+    seasons:
+      - {competition: "Premier League", seasons_from: "2014/15", kinds: [shots, team_stats], coverage: "complete seasons from 2014/15: shots with xG (minute only, no period), team xG/PPDA/deep completions"}
+      - {competition: "La Liga", seasons_from: "2014/15", kinds: [shots, team_stats], coverage: "complete seasons from 2014/15: shots with xG (minute only, no period), team xG/PPDA/deep completions"}
+      - {competition: "Serie A", seasons_from: "2014/15", kinds: [shots, team_stats], coverage: "complete seasons from 2014/15: shots with xG (minute only, no period), team xG/PPDA/deep completions"}
+      - {competition: "1. Bundesliga", seasons_from: "2014/15", kinds: [shots, team_stats], coverage: "complete seasons from 2014/15: shots with xG (minute only, no period), team xG/PPDA/deep completions"}
+      - {competition: "Ligue 1", seasons_from: "2014/15", kinds: [shots, team_stats], coverage: "complete seasons from 2014/15: shots with xG (minute only, no period), team xG/PPDA/deep completions"}

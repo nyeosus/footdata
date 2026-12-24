@@ -12,7 +12,8 @@ import pandas as pd
 
 from footdata.errors import SchemaError
 
-SCHEMA_VERSION: Final = 5
+# v6: new kinds shots, team_stats, odds (phase 3)
+SCHEMA_VERSION: Final = 6
 
 PITCH_LENGTH: Final = 105.0
 PITCH_WIDTH: Final = 68.0
@@ -137,6 +138,69 @@ LINEUP_COLUMNS: Final[dict[str, str]] = {
     "position_group": "category",
 }
 
+# One row per shot. Same coordinate convention as events (105 x 68, attacking left to
+# right). Shootout kicks (period 5) are not shots. Sources with minutes only (Understat)
+# leave period/timestamp_s <NA>.
+SHOT_COLUMNS: Final[dict[str, str]] = {
+    "match_id": "string",
+    "shot_id": "string",
+    "source": "category",
+    "period": "Int64",
+    "minute": "Int64",
+    "timestamp_s": "float64",
+    "team_id": "string",
+    "team_name": "string",
+    "player_id": "string",
+    "player_name": "string",
+    "outcome": "category",
+    "x": "float64",
+    "y": "float64",
+    "xg": "float64",
+    "body_part": "category",
+    "situation": "category",
+    "extra": "string",
+}
+
+# One row per team per match; <NA> where a source lacks a statistic.
+TEAM_STATS_COLUMNS: Final[dict[str, str]] = {
+    "match_id": "string",
+    "source": "category",
+    "team_id": "string",
+    "team_name": "string",
+    "side": "category",
+    "goals": "Int64",
+    "goals_ht": "Int64",
+    "shots": "Int64",
+    "shots_on_target": "Int64",
+    "corners": "Int64",
+    "fouls": "Int64",
+    "yellow_cards": "Int64",
+    "red_cards": "Int64",
+    "xg": "float64",
+    "np_xg": "float64",
+    "ppda": "float64",
+    "deep_completions": "Int64",
+    "extra": "string",
+}
+
+# Long format: one row per bookmaker x market x selection (x opening/closing).
+ODDS_COLUMNS: Final[dict[str, str]] = {
+    "match_id": "string",
+    "source": "category",
+    "bookmaker": "string",
+    "market": "category",
+    "selection": "category",
+    "line": "float64",
+    "odds": "float64",
+    "is_closing": "boolean",
+}
+
+SHOT_OUTCOMES: Final = ("goal", "saved", "blocked", "off_target", "post", "own_goal")
+BODY_PARTS: Final = ("right_foot", "left_foot", "head", "other")
+SITUATIONS: Final = ("open_play", "corner", "set_piece", "free_kick", "penalty")
+MARKETS: Final = ("1x2", "over_under", "asian_handicap")
+SELECTIONS: Final = ("home", "draw", "away", "over", "under")
+
 SIDES: Final = ("home", "away")
 POSITION_GROUPS: Final = ("GK", "DEF", "MID", "FWD")
 
@@ -148,6 +212,9 @@ COLUMNS_BY_KIND: Final[dict[str, dict[str, str]]] = {
     "freeze_frames": FREEZE_FRAME_COLUMNS,
     "tracking": TRACKING_COLUMNS,
     "lineups": LINEUP_COLUMNS,
+    "shots": SHOT_COLUMNS,
+    "team_stats": TEAM_STATS_COLUMNS,
+    "odds": ODDS_COLUMNS,
 }
 
 # Fixed category sets, so frames from different sources concatenate without
@@ -159,6 +226,10 @@ _CATEGORIES: Final[dict[str, list[str]]] = {
     "ball_state": list(BALL_STATES),
     "side": list(SIDES),
     "position_group": list(POSITION_GROUPS),
+    "body_part": list(BODY_PARTS),
+    "situation": list(SITUATIONS),
+    "market": list(MARKETS),
+    "selection": list(SELECTIONS),
 }
 
 
@@ -228,6 +299,10 @@ def validate(df: pd.DataFrame, kind: str) -> None:
                 v = values.dropna()
                 if ((v < -tol) | (v > limit + tol)).any():
                     problems.append(f"{col}: values outside 0..{limit} (+/-{tol} m)")
+    if kind == "shots":
+        bad_outcomes = set(df["outcome"].dropna().astype(str)) - set(SHOT_OUTCOMES)
+        if bad_outcomes:
+            problems.append(f"outcome: not a shot outcome {sorted(bad_outcomes)}")
     if "match_id" in df.columns and df["match_id"].isna().any():
         problems.append("match_id: contains missing values")
     if problems:

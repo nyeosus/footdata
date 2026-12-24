@@ -16,13 +16,16 @@ import pandas as pd
 from kloppy import wyscout
 
 from footdata.adapters import _kloppy
-from footdata.adapters.base import Adapter, lineups_frame, matches_frame
+from footdata.adapters.base import Adapter, ShotDetails, lineups_frame, matches_frame
 from footdata.catalog import SeasonEntry
 from footdata.errors import FootdataError, NotAvailableError
 from footdata.ids import make_id
 
 _ESCAPED = re.compile(r"\\u[0-9a-fA-F]{4}")
 _WY_GROUPS = {"GK": "GK", "DF": "DEF", "MD": "MID", "FW": "FWD"}
+# Wyscout tags: 401 left foot, 402 right foot, 403 head/body.
+_WY_BODY = {401: "left_foot", 402: "right_foot", 403: "head"}
+_WY_SITUATION = {"Penalty": "penalty", "Free kick shot": "free_kick"}
 
 
 def unescape(text: Any) -> Any:
@@ -85,6 +88,17 @@ class WyscoutAdapter(Adapter):
                 }
             )
         return matches_frame(rows)
+
+    def shot_details(self, extra: dict[str, Any]) -> ShotDetails:
+        """Body part from tags 401/402/403; penalties and direct free kicks by sub-event.
+
+        A plain "Shot" may follow a set piece, which Wyscout doesn't flag: situation <NA>.
+        """
+        tags = {t.get("id") for t in extra.get("tags") or [] if isinstance(t, dict)}
+        body = next((b for tag, b in _WY_BODY.items() if tag in tags), None)
+        return ShotDetails(
+            body_part=body, situation=_WY_SITUATION.get(str(extra.get("subEventName")))
+        )
 
     def load_events(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:
         path = self.fetch(f"processed-v2/files/{match_id}.json")

@@ -16,6 +16,7 @@ import json
 import os
 import shutil
 import sys
+import time
 import urllib.error
 import urllib.request
 import warnings
@@ -81,12 +82,21 @@ def _maybe_warn_colab(root: Path) -> None:
         )
 
 
-def fetch(source: str, relpath: str, base_url: str, *, optional: bool = False) -> Path | None:
+def fetch(
+    source: str,
+    relpath: str,
+    base_url: str,
+    *,
+    optional: bool = False,
+    max_age_s: float | None = None,
+) -> Path | None:
     """Return a local path to ``relpath`` of ``source``, downloading it if needed.
 
     Looks in the local-path override first, then the raw cache, then downloads
     ``base_url + relpath``. With ``optional=True`` a missing remote file (HTTP 404)
-    returns ``None`` instead of raising.
+    returns ``None`` instead of raising. ``max_age_s`` re-downloads a cached copy older
+    than that (for files of a season still being played); if the refresh fails, the
+    cached copy is used with a warning.
     """
     if source in _local_paths:
         local = _local_paths[source] / relpath
@@ -94,6 +104,16 @@ def fetch(source: str, relpath: str, base_url: str, *, optional: bool = False) -
             return local
     target = cache_dir() / "raw" / source / relpath
     if target.exists():
+        stale = max_age_s is not None and time.time() - target.stat().st_mtime > max_age_s
+        if not stale or os.environ.get(OFFLINE_ENV):
+            return target
+        try:
+            _download(base_url + relpath, target)
+        except (urllib.error.URLError, OSError) as exc:
+            warnings.warn(
+                f"{source}: could not refresh {relpath} ({exc}); using the cached copy",
+                stacklevel=2,
+            )
         return target
     if os.environ.get(OFFLINE_ENV):
         raise FootdataError(

@@ -4,13 +4,14 @@ from __future__ import annotations
 
 import json
 import warnings
+from typing import Any
 
 import pandas as pd
 from kloppy import statsbomb
 from kloppy.domain import EventDataset
 
 from footdata.adapters import _kloppy
-from footdata.adapters.base import Adapter, lineups_frame, matches_frame
+from footdata.adapters.base import Adapter, ShotDetails, lineups_frame, matches_frame
 from footdata.catalog import SeasonEntry
 from footdata.ids import make_id
 
@@ -43,6 +44,17 @@ class StatsBombAdapter(Adapter):
             for m in raw
         ]
         return matches_frame(rows)
+
+    def shot_details(self, extra: dict[str, Any]) -> ShotDetails:
+        shot = extra.get("shot") or {}
+        situation = _SB_SHOT_TYPE.get(_name(shot.get("type"))) or _SB_PATTERN.get(
+            _name(extra.get("play_pattern")), "open_play"
+        )
+        return ShotDetails(
+            xg=shot.get("statsbomb_xg"),
+            body_part=_SB_BODY.get(_name(shot.get("body_part"))),
+            situation=situation if shot else None,
+        )
 
     def _dataset(self, match_id: str, with_360: bool) -> EventDataset:
         events = self.fetch(f"data/events/{match_id}.json")
@@ -92,6 +104,16 @@ class StatsBombAdapter(Adapter):
                     }
                 )
         return lineups_frame(rows, self.key)
+
+
+_SB_BODY = {"Right Foot": "right_foot", "Left Foot": "left_foot", "Head": "head", "Other": "other"}
+_SB_SHOT_TYPE = {"Penalty": "penalty", "Free Kick": "free_kick", "Corner": "corner"}
+# Shots in open play after a set piece (Understat's FromCorner / SetPiece).
+_SB_PATTERN = {"From Corner": "corner", "From Free Kick": "set_piece", "From Throw In": "set_piece"}
+
+
+def _name(obj: Any) -> str:
+    return str(obj.get("name")) if isinstance(obj, dict) else ""
 
 
 def statsbomb_group(position: str | None) -> str | None:

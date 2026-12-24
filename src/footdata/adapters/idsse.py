@@ -9,12 +9,13 @@ from __future__ import annotations
 
 import xml.etree.ElementTree as ET
 from collections.abc import Iterator
+from typing import Any
 
 import pandas as pd
 from kloppy import sportec
 
 from footdata.adapters import _kloppy
-from footdata.adapters.base import Adapter, lineups_frame, matches_frame
+from footdata.adapters.base import Adapter, ShotDetails, lineups_frame, matches_frame
 from footdata.catalog import SeasonEntry
 from footdata.ids import make_id
 
@@ -25,9 +26,34 @@ _FILES = {
 }
 
 
+_IDSSE_BODY = {"rightLeg": "right_foot", "leftLeg": "left_foot", "head": "head"}
+
+
+def _idsse_situation(extra: dict[str, Any]) -> str:
+    build_up = str(extra.get("BuildUp") or "")
+    if build_up == "penaltyKick":
+        return "penalty"
+    if build_up == "cornerKick":
+        return "corner"
+    if "freekick" in build_up.lower():
+        return "free_kick" if "direct" in build_up.lower() else "set_piece"
+    if build_up == "throwIn" or extra.get("AfterFreeKick") == "true":
+        return "set_piece"
+    return "open_play"
+
+
 class IdsseAdapter(Adapter):
     key = "idsse"
     version = 2  # v2: lineups
+
+    def shot_details(self, extra: dict[str, Any]) -> ShotDetails:
+        """DFL ships its own xG; body part from TypeOfShot, situation from BuildUp."""
+        body = extra.get("TypeOfShot")
+        return ShotDetails(
+            xg=extra.get("xG"),  # a string in the XML; derive_shots makes it numeric
+            body_part=_IDSSE_BODY.get(str(body), "other" if body else None),
+            situation=_idsse_situation(extra),
+        )
 
     def _file(self, entry: SeasonEntry, match_id: str, kind: str) -> str:
         name = _FILES[kind].format(competition=entry.ids["dfl_competition"], match_id=match_id)
