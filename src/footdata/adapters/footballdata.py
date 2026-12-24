@@ -1,6 +1,7 @@
 """football-data.co.uk: results, match statistics and betting odds as CSV files.
 
-One file per league and season (``mmz4281/1516/E0.csv``). Columns are documented in
+One file per league and season (``mmz4281/1516/E0.csv``); other countries have one file
+with every season (``new/ARG.csv``, catalog ``extra_league: true``). Columns are documented in
 https://www.football-data.co.uk/notes.txt and vary by season: early seasons have results
 only, statistics and the set of bookmakers change over the years. Whatever a season has
 is returned; the rest is ``<NA>``.
@@ -13,16 +14,14 @@ from __future__ import annotations
 
 import io
 import json
-import re
-import unicodedata
 from typing import Any
 
 import pandas as pd
 
 from footdata.adapters.base import Adapter, matches_frame
-from footdata.catalog import SeasonEntry
+from footdata.catalog import SeasonEntry, normalise_season
 from footdata.errors import FootdataError
-from footdata.ids import make_id
+from footdata.ids import make_id, slug
 
 # Bookmaker codes used in column prefixes (notes.txt).
 BOOKMAKERS: dict[str, str] = {
@@ -74,12 +73,6 @@ _MATCH_EXTRA = {
 }
 
 
-def slug(name: str) -> str:
-    """``"Nott'm Forest"`` -> ``"nott-m-forest"``, ``"Nürnberg"`` -> ``"nurnberg"`` (ids)."""
-    ascii_name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
-    return re.sub(r"[^a-z0-9]+", "-", ascii_name.lower()).strip("-")
-
-
 def season_code(season: str) -> str:
     """``"2015/16"`` -> ``"1516"`` (football-data's folder name)."""
     return f"{season[2:4]}{season[-2:]}"
@@ -122,13 +115,22 @@ def _parse_dates(values: pd.Series) -> pd.Series:
 
 class FootballDataAdapter(Adapter):
     key = "footballdata"
-    version = 1
+    version = 2
     season_kinds = frozenset({"team_stats", "odds"})
 
     def _season(self, entry: SeasonEntry) -> pd.DataFrame:
         division = entry.ids["division"]
-        path = self.fetch_season(f"mmz4281/{season_code(entry.season)}/{division}.csv", entry)
-        df = read_csv(path.read_bytes())
+        if entry.ids.get("extra_league"):
+            # Other countries: one file new/{CODE}.csv with every season, Season column
+            # "2012/2013" (split years) or "2024" (calendar years).
+            df = read_csv(self.fetch_season(f"new/{division}.csv", entry).read_bytes())
+            if "Season" not in df.columns:
+                raise FootdataError(f"footballdata: new/{division}.csv has no Season column")
+            seasons = df["Season"].astype(str).str.strip().map(normalise_season)
+            df = df[seasons == entry.season].reset_index(drop=True)
+        else:
+            path = self.fetch_season(f"mmz4281/{season_code(entry.season)}/{division}.csv", entry)
+            df = read_csv(path.read_bytes())
         df["match_id"] = [
             make_id(self.key, f"{division}-{d:%Y%m%d}-{slug(h)}-{slug(a)}")
             for d, h, a in zip(df["Date"], df["HomeTeam"], df["AwayTeam"], strict=True)

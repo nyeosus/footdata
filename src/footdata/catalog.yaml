@@ -18,6 +18,18 @@ aliases:
   "Ligue 2": ["france 2", "ligue 2 bkt"]
   "Eredivisie": ["netherlands", "dutch eredivisie"]
   "Primeira Liga": ["portugal", "liga portugal", "liga nos", "liga portugal betclic"]
+  "FIFA Club World Cup": ["club world cup", "cwc"]
+  "3. Liga": ["3 liga", "germany 3"]
+  "Belgian Pro League": ["belgium", "jupiler pro league"]
+  "Super League Greece": ["greece"]
+  "Scottish Premiership": ["scotland", "spfl"]
+  "Süper Lig": ["super lig", "turkey", "türkiye"]
+  "Austrian Bundesliga": ["austria"]
+  "Swiss Super League": ["switzerland"]
+  "Brasileirão Série A": ["brazil", "brasileirao", "brasileirão", "serie a brazil"]
+  "Liga MX": ["mexico"]
+  "Botola": ["morocco", "botola pro"]
+  "Liga Profesional": ["argentina", "liga profesional argentina"]
   "La Liga": ["laliga", "liga", "spain", "primera division", "primera división", "laliga ea sports"]
   "Premier League": ["epl", "england", "english premier league", "pl"]
   "Serie A": ["italy", "serie a tim"]
@@ -250,16 +262,54 @@ sources:
     seasons:
       # Match lists only (fd.matches). World Cup scores include extra time; shootouts in
       # home/away_penalties. League files have full-time scores only. Seasons listed are
-      # those with a file upstream (checked 2026-12-23).
+      # those with a file upstream (every file checked to exist and parse, 2026-12-23/24);
+      # gaps in a league's seasons are gaps upstream.
       - {competition: "FIFA World Cup", season_list: [1930, 1934, 1938, 1950, 1954, 1958, 1962, 1966, 1970, 1974, 1978, 1982, 1986, 1990, 1994, 1998, 2002, 2006, 2010, 2014, 2018, 2022, 2026], repo: worldcup, file: worldcup.json, kinds: [], coverage: "fixtures and results (incl. extra time and shootouts); match lists only"}
       - {competition: "FIFA Club World Cup", season_list: [2025], repo: worldcup, file: clubworldcup.json, kinds: [], coverage: "fixtures and results; match lists only"}
-      - {competition: "Premier League", seasons_from: "2010/11", repo: league, file: en.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
-      - {competition: "1. Bundesliga", seasons_from: "2010/11", repo: league, file: de.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
-      - {competition: "La Liga", seasons_from: "2012/13", repo: league, file: es.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
-      - {competition: "Serie A", seasons_from: "2013/14", repo: league, file: it.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
-      - {competition: "Ligue 1", seasons_from: "2014/15", repo: league, file: fr.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
-      - {competition: "Eredivisie", seasons_from: "2018/19", repo: league, file: nl.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
-      - {competition: "Primeira Liga", seasons_from: "2018/19", repo: league, file: pt.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Premier League", seasons_from: "2010/11", seasons_to: current, repo: league, file: en.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Championship", seasons_from: "2010/11", seasons_to: "2015/16", repo: league, file: en.2.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Championship", seasons_from: "2018/19", seasons_to: current, repo: league, file: en.2.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "League One", seasons_from: "2010/11", seasons_to: "2015/16", repo: league, file: en.3.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "League One", seasons_from: "2018/19", seasons_to: "2020/21", repo: league, file: en.3.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "League One", seasons_from: "2024/25", seasons_to: "2025/26", repo: league, file: en.3.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "League Two", seasons_from: "2010/11", seasons_to: "2015/16", repo: league, file: en.4.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "League Two", seasons_from: "2018/19", seasons_to: "2020/21", repo: league, file: en.4.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "League Two", seasons_from: "2024/25", seasons_to: "2025/26", repo: league, file: en.4.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "1. Bundesliga", seasons_from: "2010/11", seasons_to: current, repo: league, file: de.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "2. Bundesliga", seasons_from: "2012/13", seasons_to: "2025/26", repo: league, file: de.2.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "3. Liga", seasons_from: "2014/15", seasons_to: "2020/21", repo: league, file: de.3.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "La Liga", seasons_from: "2012/13", seasons_to: current, repo: league, file: es.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Segunda División", seasons_from: "2012/13", seasons_to: "2020/21", repo: league, file: es.2.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Segunda División", seasons_from: "2024/25", seasons_to: "2025/26", repo: league, file: es.2.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Serie A", seasons_from: "2013/14", seasons_to: current, repo: league, file: it.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Serie B", seasons_from: "2013/14", seasons_to: "2020/21", repo: league, file: it.2.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Serie B", seasons_from: "2024/25", seasons_to: "2025/26", repo: league, file: it.2.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Ligue 1", seasons_from: "2014/15", seasons_to: current, repo: league, file: fr.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Ligue 2", seasons_from: "2014/15", seasons_to: "2020/21", repo: league, file: fr.2.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Ligue 2", seasons_from: "2024/25", seasons_to: "2025/26", repo: league, file: fr.2.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Eredivisie", seasons_from: "2018/19", seasons_to: current, repo: league, file: nl.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Primeira Liga", seasons_from: "2018/19", seasons_to: current, repo: league, file: pt.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Belgian Pro League", seasons_from: "2018/19", seasons_to: "2020/21", repo: league, file: be.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Belgian Pro League", seasons_from: "2024/25", seasons_to: "2025/26", repo: league, file: be.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Super League Greece", seasons_from: "2018/19", seasons_to: "2020/21", repo: league, file: gr.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Super League Greece", seasons_from: "2024/25", seasons_to: "2025/26", repo: league, file: gr.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Scottish Premiership", seasons_from: "2018/19", seasons_to: "2020/21", repo: league, file: sco.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Scottish Premiership", seasons_from: "2024/25", seasons_to: "2025/26", repo: league, file: sco.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Süper Lig", seasons_from: "2018/19", seasons_to: "2020/21", repo: league, file: tr.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Süper Lig", seasons_from: "2024/25", seasons_to: "2025/26", repo: league, file: tr.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Austrian Bundesliga", seasons_from: "2010/11", seasons_to: "2025/26", repo: league, file: at.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Swiss Super League", season: "2014/15", repo: league, file: ch.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Swiss Super League", seasons_from: "2018/19", seasons_to: "2020/21", repo: league, file: ch.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Champions League", seasons_from: "2011/12", seasons_to: "2019/20", repo: league, file: uefa.cl.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Champions League", season: "2024/25", repo: league, file: uefa.cl.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Liga MX", seasons_from: "2018/19", seasons_to: "2020/21", repo: league, file: mx.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Liga MX", season: "2024/25", repo: league, file: mx.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Liga Profesional", seasons_from: "2018/19", seasons_to: "2019/20", repo: league, file: ar.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Liga Profesional", season: "2025", repo: league, file: ar.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Brasileirão Série A", seasons_from: "2019", seasons_to: "2020", repo: league, file: br.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Brasileirão Série A", seasons_from: "2025", seasons_to: current, repo: league, file: br.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only; current season updated daily upstream"}
+      - {competition: "Major League Soccer", season: "2025", repo: league, file: mls.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
+      - {competition: "Botola", season: "2024/25", repo: league, file: ma.1.json, kinds: [], coverage: "fixtures and full-time results; match lists only"}
 
   understat:
     name: "Understat shots, xG and team match stats"

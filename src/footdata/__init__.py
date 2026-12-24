@@ -33,7 +33,7 @@ from footdata.extra import expand_extra
 from footdata.ids import make_id, raw_id
 from footdata.tracking import align, estimate_offset, frame_at, to_team_direction
 
-__version__ = "0.5.0"
+__version__ = "0.5.1"
 
 __all__ = [
     "FootdataError",
@@ -113,7 +113,8 @@ def load(
             f"(offered: {', '.join(entry.kinds)})"
         )
 
-    listed = adapter.list_matches(entry)["match_id"].tolist()
+    match_list = adapter.list_matches(entry)
+    listed = match_list["match_id"].tolist()
     if match_ids is None:
         raise FootdataError(
             f"{info.key} {entry.competition} {entry.season} has {len(listed)} matches "
@@ -121,7 +122,8 @@ def load(
             f"or match_ids='all' to load all {len(listed)}."
         )
     if isinstance(match_ids, str) and match_ids == "all":
-        wanted = [raw_id(m, info.key) for m in listed]
+        # e.g. unplayed fixtures of a season still being played are left out
+        wanted = [raw_id(m, info.key) for m in adapter.loadable(kind, match_list)["match_id"]]
     else:
         if isinstance(match_ids, (str, int)):
             match_ids = [match_ids]
@@ -202,12 +204,13 @@ def _load_season(adapter: Adapter, entry: SeasonEntry, kind: str) -> pd.DataFram
     """A whole competition-season of ``kind``; cached unless the season is still running."""
     label = f"season-{entry.competition}-{entry.season}"
     path = cache.normalised_path(adapter.key, kind, label, adapter.version)
-    if not entry.is_current:
+    live = entry.is_live()
+    if not live:
         cached = cache.read_normalised(path)
         if cached is not None:
             return schema.conform(cached, kind, source=adapter.key)
     df = schema.conform(adapter.load_season(kind, entry), kind, source=adapter.key)
-    if not entry.is_current:
+    if not live:
         cache.write_normalised(df, path)
     return df
 

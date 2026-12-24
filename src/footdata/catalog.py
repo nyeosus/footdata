@@ -31,8 +31,10 @@ class SeasonEntry:
     matches: int
     coverage: str
     ids: dict[str, Any] = field(default_factory=dict, hash=False, compare=False)
-    # True for the season still being played (its files change: re-download when stale)
-    is_current: bool = field(default=False, compare=False)
+
+    def is_live(self, today: dt.date | None = None) -> bool:
+        """Whether results may still be added: ``today`` is before the season's end."""
+        return (today or dt.date.today()) < season_end(self.season)
 
 
 @dataclass(frozen=True)
@@ -151,6 +153,18 @@ def current_season(split_year: bool, today: dt.date | None = None) -> str:
     return f"{start}/{(start + 1) % 100:02d}"
 
 
+def season_end(season: str) -> dt.date:
+    """First day after a canonical season: 1 July for split years, 1 January otherwise.
+
+    Undated seasons (sample data) count as long over.
+    """
+    if re.fullmatch(r"\d{4}/\d{2}", season):
+        return dt.date(int(season[:4]) + 1, 7, 1)
+    if re.fullmatch(r"\d{4}", season):
+        return dt.date(int(season) + 1, 1, 1)
+    return dt.date.min
+
+
 def season_range(first: str, last: str, today: dt.date | None = None) -> list[str]:
     """Canonical seasons from ``first`` to ``last`` inclusive; ``last`` may be 'current'."""
     first = normalise_season(first)
@@ -210,12 +224,11 @@ def _parse(raw: dict[str, Any], today: dt.date | None = None) -> Catalog:
                 # A range, e.g. football-data's 1993/94 .. current: one entry per season.
                 last = str(s.get("seasons_to", "current"))
                 seasons = season_range(str(s["seasons_from"]), last, today)
-                current = last == "current"
             elif "season_list" in s:
-                seasons, current = [normalise_season(x) for x in s["season_list"]], False
+                seasons = [normalise_season(x) for x in s["season_list"]]
             else:
-                seasons, current = [normalise_season(s["season"])], False
-            for i, season in enumerate(seasons):
+                seasons = [normalise_season(s["season"])]
+            for season in seasons:
                 entries.append(
                     SeasonEntry(
                         source=key,
@@ -225,7 +238,6 @@ def _parse(raw: dict[str, Any], today: dt.date | None = None) -> Catalog:
                         matches=int(s.get("matches", 0)),
                         coverage=s["coverage"],
                         ids=ids,
-                        is_current=current and i == len(seasons) - 1,
                     )
                 )
             aliases.setdefault(_norm_name(s["competition"]), s["competition"])

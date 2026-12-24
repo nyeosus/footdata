@@ -48,9 +48,15 @@ Bournemouth"), while its match list uses the short names. The script therefore j
 
 ## Understat vs StatsBomb: La Liga 2015/16 — pending
 
-Blocked: on 2026-12-23 understat.com showed a maintenance page ("We will come back soon"). Still
-to do once it is back:
+Blocked: on 2026-12-23 understat.com showed a maintenance page ("We will come back soon"). The
+script is ready: `uv run python examples/crosscheck_laliga1516.py` (`-n 10` for a quick look;
+needs `footdata[scrapers]`). Still to do once the site is back:
 - shots per team per match, StatsBomb vs Understat, with the same analysis code;
 - xG per team-season, comparing the two xG models;
 - Understat's X/Y orientation: the adapter currently maps `X*105, Y*68`. The check is that penalties
-  land near (94.5, 34) and that shot locations agree with StatsBomb's for the same shots.
+  land near (94.5, 34) and that shot locations agree with StatsBomb's for the same shots (the
+  script prints the correlation of mean shot y per team-match: clearly negative means flip `y`);
+- own goals: the script counts matches whose score can't be rebuilt from shots;
+- situations: StatsBomb shots after a throw-in are labelled `set_piece`; Understat's own labels
+  will show whether `open_play` compares better.
+- team names: the script's Understat→StatsBomb map is unverified and lists any unpaired team.

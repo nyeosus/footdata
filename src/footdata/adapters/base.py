@@ -6,13 +6,14 @@ import json
 from abc import ABC, abstractmethod
 from collections.abc import Iterator
 from dataclasses import dataclass
+from datetime import UTC, datetime
 from pathlib import Path
 from typing import Any, ClassVar
 
 import pandas as pd
 
 from footdata import cache
-from footdata.catalog import SeasonEntry, SourceInfo
+from footdata.catalog import SeasonEntry, SourceInfo, season_end
 from footdata.errors import FootdataError, NotAvailableError
 
 MATCH_COLUMNS: dict[str, str] = {
@@ -34,9 +35,22 @@ MATCH_COLUMNS: dict[str, str] = {
 }
 
 
+# How long a downloaded file of a season still being played is trusted.
 CURRENT_SEASON_MAX_AGE_S = 12 * 3600
 # Minute at which each period starts (StatsBomb/Understat convention: 0-based, continuous).
 PERIOD_START_MINUTE = {1: 0, 2: 45, 3: 90, 4: 105}
+
+
+def freshness(entry: SeasonEntry) -> tuple[float | None, float | None]:
+    """``(max_age_s, not_before)`` for a file that grows during ``entry``'s season.
+
+    While the season is on, the file is refreshed every ``CURRENT_SEASON_MAX_AGE_S``. Once
+    it is over, a copy downloaded *during* the season is incomplete: fetched one last time.
+    """
+    if entry.is_live():
+        return CURRENT_SEASON_MAX_AGE_S, None
+    end = season_end(entry.season)
+    return None, datetime(end.year, end.month, end.day, tzinfo=UTC).timestamp()
 
 
 @dataclass(frozen=True)
@@ -64,8 +78,12 @@ class Adapter(ABC):
         self.info = info
 
     # -- raw files ---------------------------------------------------------------
-    def fetch(self, relpath: str, max_age_s: float | None = None) -> Path:
-        path = cache.fetch(self.key, relpath, self.info.base_url, max_age_s=max_age_s)
+    def fetch(
+        self, relpath: str, max_age_s: float | None = None, not_before: float | None = None
+    ) -> Path:
+        path = cache.fetch(
+            self.key, relpath, self.info.base_url, max_age_s=max_age_s, not_before=not_before
+        )
         if path is None:  # pragma: no cover - only optional fetches return None
             raise FootdataError(f"{self.key}: {relpath} unavailable")
         return path
@@ -74,13 +92,18 @@ class Adapter(ABC):
         return cache.fetch(self.key, relpath, self.info.base_url, optional=True)
 
     def fetch_season(self, relpath: str, entry: SeasonEntry) -> Path:
-        """Like fetch(), but files of the season still being played are refreshed daily."""
-        return self.fetch(relpath, max_age_s=CURRENT_SEASON_MAX_AGE_S if entry.is_current else None)
+        """Like fetch(), for a file that grows while ``entry`` is being played."""
+        max_age_s, not_before = freshness(entry)
+        return self.fetch(relpath, max_age_s=max_age_s, not_before=not_before)
 
     # -- contract ----------------------------------------------------------------
     @abstractmethod
     def list_matches(self, entry: SeasonEntry) -> pd.DataFrame:
         """Matches in ``entry``, with ``MATCH_COLUMNS``."""
+
+    def loadable(self, kind: str, matches: pd.DataFrame) -> pd.DataFrame:
+        """The matches ``match_ids="all"`` stands for (e.g. without unplayed fixtures)."""
+        return matches
 
     @abstractmethod
     def load_events(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:

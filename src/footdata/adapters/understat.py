@@ -20,9 +20,9 @@ from typing import Any
 import pandas as pd
 
 from footdata import cache, schema
-from footdata.adapters.base import Adapter, matches_frame
+from footdata.adapters.base import Adapter, freshness, matches_frame
 from footdata.catalog import SeasonEntry
-from footdata.errors import FootdataError
+from footdata.errors import FootdataError, NotAvailableError
 from footdata.ids import make_id
 
 LEAGUES = {
@@ -58,7 +58,7 @@ INSTALL_HINT = "Understat needs the optional extra: pip install 'footdata[scrape
 
 class UnderstatAdapter(Adapter):
     key = "understat"
-    version = 1
+    version = 2
     season_kinds = frozenset({"team_stats"})
 
     # -- soccerdata access (the one seam tests replace) ---------------------------
@@ -70,7 +70,12 @@ class UnderstatAdapter(Adapter):
             import soccerdata  # noqa: PLC0415 - optional dependency, imported on use
         except ImportError as exc:
             raise FootdataError(INSTALL_HINT) from exc
+        if os.environ.get(cache.OFFLINE_ENV):
+            raise FootdataError(
+                f"understat needs the network and {cache.OFFLINE_ENV} is set; refusing to download"
+            )
         start = entry.season[:4]
+        _drop_stale_files(data_root / "data" / "Understat", entry)
         return soccerdata.Understat(
             leagues=LEAGUES[entry.competition],
             seasons=f"{start}-{entry.season[-2:]}",
@@ -90,9 +95,17 @@ class UnderstatAdapter(Adapter):
             ) from exc
         return out.reset_index()
 
+    def _schedule(self, entry: SeasonEntry, reader: Any) -> pd.DataFrame:
+        """The season's schedule, read once per adapter (a whole-season load asks per match)."""
+        key = (entry.competition, entry.season)
+        memo: dict[tuple[str, str], pd.DataFrame] = self.__dict__.setdefault("_schedules", {})
+        if key not in memo:
+            memo[key] = self._call(reader, "read_schedule")
+        return memo[key]
+
     # -- contract ----------------------------------------------------------------
     def list_matches(self, entry: SeasonEntry) -> pd.DataFrame:
-        sched = self._call(self._reader(entry), "read_schedule")
+        sched = self._schedule(entry, self._reader(entry))
         rows: list[dict[str, object]] = [
             {
                 "match_id": make_id(self.key, int(r["game_id"])),
@@ -103,18 +116,27 @@ class UnderstatAdapter(Adapter):
                 "season": entry.season,
                 "home_team_id": make_id(self.key, int(r["home_team_id"])),
                 "away_team_id": make_id(self.key, int(r["away_team_id"])),
-                "home_score": _int(r.get("home_goals")),
-                "away_score": _int(r.get("away_goals")),
+                "home_score": _int(r.get("home_goals")) if _played(r) else None,
+                "away_score": _int(r.get("away_goals")) if _played(r) else None,
             }
             for r in sched.to_dict("records")
         ]
         return matches_frame(rows)
+
+    def loadable(self, kind: str, matches: pd.DataFrame) -> pd.DataFrame:
+        """``match_ids="all"`` skips fixtures not played yet."""
+        return matches[matches["home_score"].notna()]
 
     def load_events(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:  # pragma: no cover
         raise FootdataError("understat has no event data")  # catalog never offers events
 
     def load_shots(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:
         reader = self._reader(entry)
+        sched = self._schedule(entry, reader)
+        match = sched[sched["game_id"].astype(int) == int(match_id)]
+        if not match.empty and not _played(match.iloc[0].to_dict()):
+            # soccerdata would cache the empty page of an unplayed match for good
+            raise NotAvailableError(f"understat: match {match_id} has not been played yet")
         # Makes soccerdata download (and cache) the match; its table is then re-read raw.
         self._call(reader, "read_shot_events", match_id=int(match_id))
         raw_path = Path(reader.data_dir) / f"match_{int(match_id)}.json"
@@ -199,6 +221,24 @@ def _team_ids(raw: dict[str, Any]) -> dict[str, int]:
         if first and first.get("team_id") is not None:
             out[side] = int(first["team_id"])
     return out
+
+
+def _played(row: dict[str, Any]) -> bool:
+    """Whether a schedule row has a result (soccerdata's ``is_result``; assumed if absent)."""
+    value = row.get("is_result", True)
+    return bool(value) if _present(value) else False
+
+
+def _drop_stale_files(folder: Path, entry: SeasonEntry) -> None:
+    """Delete soccerdata files it would keep although out of date.
+
+    soccerdata never refreshes its league list, and keeps a season file it saved while the
+    season was being played once that season is over. Deleted files are downloaded again.
+    """
+    max_age_s, not_before = freshness(entry)
+    for path in (folder / "leagues.json", *folder.glob(f"league_*_season_{entry.season[:4]}.json")):
+        if path.exists() and cache.is_stale(path, max_age_s, not_before):
+            path.unlink()
 
 
 def _drop_invalid_json(folder: Path) -> None:

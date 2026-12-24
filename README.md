@@ -8,7 +8,8 @@ Built on [kloppy](https://kloppy.pysport.org) for parsing.
 - **Tracking:** IDSSE (DFL/Sportec), Metrica sample data, PFF FC World Cup 2022 (from your
   own download).
 - **Stats & results:** football-data.co.uk (results, team stats, odds), Understat (shots
-  with xG, team xG; optional extra), openfootball (fixtures and results, CC0).
+  with xG, team xG; optional extra), openfootball (fixtures and results, CC0: World Cups
+  since 1930 and about 30 leagues, among them the Botola, MLS and the Champions League).
 
 ## Install
 
@@ -125,8 +126,9 @@ wc = fd.matches("openfootball", "World Cup", "1930")  # results back to 1930 (ma
   season.
 - **odds**: long format (`bookmaker, market, selection, line, odds, is_closing`);
   `market` is `1x2`, `over_under` (line 2.5) or `asian_handicap` (line = home handicap).
-- Seasons still being played are refreshed from the source at most every 12 hours; past
-  seasons are downloaded once.
+- Seasons still being played are refreshed from the source at most every 12 hours. A file
+  downloaded before its season ended is fetched once more afterwards; then it is kept.
+  `match_ids="all"` leaves out fixtures not played yet.
 - football-data and openfootball have no ids: footdata builds them from division, date and
   team names (`footballdata:E0-20170811-arsenal-leicester`). Matching ids across sources
   is phase 5.

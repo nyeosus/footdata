@@ -82,6 +82,14 @@ def _maybe_warn_colab(root: Path) -> None:
         )
 
 
+def is_stale(path: Path, max_age_s: float | None, not_before: float | None = None) -> bool:
+    """Whether ``path`` is older than ``max_age_s`` or was written before ``not_before``."""
+    written = path.stat().st_mtime
+    if max_age_s is not None and time.time() - written > max_age_s:
+        return True
+    return not_before is not None and written < not_before
+
+
 def fetch(
     source: str,
     relpath: str,
@@ -89,14 +97,16 @@ def fetch(
     *,
     optional: bool = False,
     max_age_s: float | None = None,
+    not_before: float | None = None,
 ) -> Path | None:
     """Return a local path to ``relpath`` of ``source``, downloading it if needed.
 
     Looks in the local-path override first, then the raw cache, then downloads
     ``base_url + relpath``. With ``optional=True`` a missing remote file (HTTP 404)
-    returns ``None`` instead of raising. ``max_age_s`` re-downloads a cached copy older
-    than that (for files of a season still being played); if the refresh fails, the
-    cached copy is used with a warning.
+    returns ``None`` instead of raising. A cached copy is re-downloaded when it is older
+    than ``max_age_s`` (files of a season still being played) or was written before
+    ``not_before`` (Unix time: a copy taken before its season ended); if the refresh
+    fails, the cached copy is used with a warning.
     """
     if source in _local_paths:
         local = _local_paths[source] / relpath
@@ -104,9 +114,10 @@ def fetch(
             return local
     target = cache_dir() / "raw" / source / relpath
     if target.exists():
-        stale = max_age_s is not None and time.time() - target.stat().st_mtime > max_age_s
-        if not stale or os.environ.get(OFFLINE_ENV):
+        if not is_stale(target, max_age_s, not_before) or os.environ.get(OFFLINE_ENV):
             return target
+        # The remote file has changed: a partial download of the old one can't be resumed.
+        _part_path(target).unlink(missing_ok=True)
         try:
             _download(base_url + relpath, target)
         except (urllib.error.URLError, OSError) as exc:
@@ -141,6 +152,10 @@ _CHUNK = 1 << 20  # 1 MiB
 _PROGRESS_MIN_BYTES = 50 << 20  # show progress for files over 50 MB
 
 
+def _part_path(target: Path) -> Path:
+    return target.with_name(f".{target.name}.part")
+
+
 def _download(url: str, target: Path) -> None:
     """Download ``url`` to ``target`` atomically, resuming a partial ``.part`` file.
 
@@ -148,7 +163,7 @@ def _download(url: str, target: Path) -> None:
     continues from the bytes already on disk with an HTTP Range request.
     """
     target.parent.mkdir(parents=True, exist_ok=True)
-    part = target.with_name(f".{target.name}.part")
+    part = _part_path(target)
     for attempt in range(1, DOWNLOAD_RETRIES + 1):
         have = part.stat().st_size if part.exists() else 0
         headers = {"User-Agent": USER_AGENT}

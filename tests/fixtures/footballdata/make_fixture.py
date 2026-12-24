@@ -48,6 +48,14 @@ D1_ROWS = [
     "D1,08/08/93,Südstadt,Waldheim,1,1,D",
 ]
 
+# The single file of an "extra" league (new/{CODE}.csv): every season, Season column,
+# short column names, Pinnacle (P*) and closing average (AvgC*) prices.
+NEW_HEADER = "Country,League,Season,Date,Time,Home,Away,HG,AG,Res,PH,PD,PA,AvgCH,AvgCD,AvgCA"
+NEW_ROWS = [
+    "Testland,Test League,2012/2013,04/08/2012,20:00,Alpha,Beta,1,0,H,2.00,3.10,4.00,,,",
+    "Testland,Test League,2024,10/02/2024,20:00,Beta,Alpha,2,2,D,,,,2.40,3.00,3.10",
+]
+
 
 def main() -> None:
     e0 = HERE / "mmz4281" / "1718" / "E0.csv"
@@ -59,7 +67,10 @@ def main() -> None:
     d1.write_bytes(
         ("\n".join([D1_HEADER + ",,", *(r + ",," for r in D1_ROWS)]) + "\n").encode("latin-1")
     )
-    print("wrote", e0, d1)
+    new = HERE / "new" / "TST.csv"
+    new.parent.mkdir(parents=True, exist_ok=True)
+    new.write_text("\n".join([NEW_HEADER, *NEW_ROWS]) + "\n", encoding="utf-8")
+    print("wrote", e0, d1, new)
 
 
 if __name__ == "__main__":
