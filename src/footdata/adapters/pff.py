@@ -53,7 +53,7 @@ _SIGN_UP = (
 
 class PffAdapter(Adapter):
     key = "pff"
-    version = 2  # v2: lineups
+    version = 3  # v2: lineups; v3: extra-time coordinates (kloppy flip on a centred pitch)
 
     # -- locating files ------------------------------------------------------------
     def root(self) -> Path:
@@ -203,8 +203,14 @@ class PffAdapter(Adapter):
             for period, period_file in split_by_period(self._find(match_id, "tracking"), split_dir):
                 with warnings.catch_warnings():
                     warnings.simplefilter("ignore", UserWarning)
+                    # PFF's own pitch-centred metres: kloppy 3.19 turns extra time round
+                    # by negating x and y, which is only right on a centred pitch (in its
+                    # default 0-1 system the frames land a pitch length away)
                     dataset = pff.load_tracking(
-                        meta_data=str(meta), roster_meta_data=str(roster), raw_data=str(period_file)
+                        meta_data=str(meta),
+                        roster_meta_data=str(roster),
+                        raw_data=str(period_file),
+                        coordinates="pff",
                     )
                 for chunk in _kloppy.tracking_chunks(
                     _kloppy.to_canonical_tracking(dataset), self.key, match_id

@@ -132,10 +132,16 @@ team + shirt:
 ### Morocco's 7 matches in one call
 ```python
 import footdata as fd
-ids = [m for m in fd.matches("fifa", "World Cup", "2022").query(
-    "home_team == 'Morocco' or away_team == 'Morocco'").match_id]
-tm = fd.load(source="fifa", competition="World Cup", season="2022",
-             kind="team_metrics", match_ids=ids)
+
+ids = [
+    m
+    for m in fd.matches("fifa", "World Cup", "2022")
+    .query("home_team == 'Morocco' or away_team == 'Morocco'")
+    .match_id
+]
+tm = fd.load(
+    source="fifa", competition="World Cup", season="2022", kind="team_metrics", match_ids=ids
+)
 ```
 
 | match | completed line breaks (MAR / opp) | defensive line breaks | forced turnovers | possession % | distance km |

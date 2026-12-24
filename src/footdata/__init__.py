@@ -33,7 +33,7 @@ from footdata.extra import expand_extra
 from footdata.ids import make_id, raw_id
 from footdata.tracking import align, estimate_offset, frame_at, to_team_direction
 
-__version__ = "0.6.0"
+__version__ = "0.6.1"
 
 __all__ = [
     "FootdataError",

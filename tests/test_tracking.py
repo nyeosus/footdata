@@ -413,3 +413,55 @@ def test_pff_prefers_current_file_over_dated_snapshots(tmp_path: object) -> None
     march = root / "Event Data" / "March 14, 2025" / "1.json"
     assert min([march, may, current], key=lambda p: _version_rank(p, root)) == current
     assert min([march, may], key=lambda p: _version_rank(p, root)) == may
+
+
+def test_pff_extra_time_stays_on_the_pitch(tmp_path: object) -> None:
+    """kloppy turns extra time round by negating x/y when the home team starts it on the
+    other side; that is only right in PFF's pitch-centred metres (Morocco v Spain landed
+    a pitch length away before adapter v3). Extra time here is periods 1-2 mirrored, so
+    once turned it must equal them."""
+    import bz2
+    import importlib.util
+    import json
+    import shutil
+    from pathlib import Path
+
+    from footdata import cache
+
+    src = Path(__file__).parent / "fixtures" / "pff"
+    spec = importlib.util.spec_from_file_location("pff_fixture", src / "make_fixture.py")
+    assert spec and spec.loader
+    fixture = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(fixture)
+
+    def mirrored(frame: dict[str, object], period: int) -> dict[str, object]:
+        out = json.loads(json.dumps(frame))
+        out["period"] = period
+        for side in ("homePlayersSmoothed", "awayPlayersSmoothed"):
+            for p in out[side]:
+                p["x"], p["y"] = -p["x"], -p["y"]
+        ball = out["ballsSmoothed"]
+        ball["x"], ball["y"] = -ball["x"], -ball["y"]
+        return out
+
+    root = Path(str(tmp_path)) / "pff"
+    shutil.copytree(src, root, ignore=shutil.ignore_patterns("*.py"))
+    path = root / "Tracking Data" / "99001.jsonl.bz2"
+    lines = bz2.decompress(path.read_bytes()).decode().splitlines()
+    frames = [json.loads(line) for line in lines if json.loads(line)["period"]]
+    last = max(f["frameNum"] for f in frames)
+    extra = [
+        mirrored({**f, "frameNum": last + 1000 + k}, f["period"] + 2) for k, f in enumerate(frames)
+    ]
+    text = "\n".join(lines + [json.dumps(f) for f in extra]) + "\n"
+    path.write_bytes(bz2.compress(text.encode()))
+
+    cache.set_local_path("pff", root)
+    tr = pd.concat(get_adapter("pff").tracking(_pff_entry(), "99001"), ignore_index=True)
+    schema.validate(tr, "tracking")
+    assert set(tr["period"]) == {1, 2, 3, 4}
+    cols = ["entity", "player_id", "x", "y"]
+    for regular, et in ((1, 3), (2, 4)):
+        a = tr[tr["period"] == regular][cols].reset_index(drop=True)
+        b = tr[tr["period"] == et][cols].reset_index(drop=True)
+        pd.testing.assert_frame_equal(a, b)
