@@ -119,7 +119,7 @@ def fetch(
         # The remote file has changed: a partial download of the old one can't be resumed.
         _part_path(target).unlink(missing_ok=True)
         try:
-            _download(base_url + relpath, target)
+            _download(base_url + _url_path(relpath), target)
         except (urllib.error.URLError, OSError) as exc:
             warnings.warn(
                 f"{source}: could not refresh {relpath} ({exc}); using the cached copy",
@@ -130,7 +130,7 @@ def fetch(
         raise FootdataError(
             f"{source}/{relpath} is not cached and {OFFLINE_ENV} is set; refusing to download"
         )
-    url = base_url + relpath
+    url = base_url + _url_path(relpath)
     try:
         _download(url, target)
     except urllib.error.HTTPError as exc:
@@ -145,6 +145,11 @@ def fetch(
             f"{source}: could not download {url}: {reason}. Re-run to resume the download."
         ) from exc
     return target
+
+
+def _url_path(relpath: str) -> str:
+    """``relpath`` as it goes in a URL: spaces escaped (FIFA's "M01 QAT v ECU ....pdf")."""
+    return relpath.replace(" ", "%20")
 
 
 DOWNLOAD_RETRIES = 3

@@ -13,7 +13,7 @@ import pandas as pd
 from footdata.errors import SchemaError
 
 # v6: new kinds shots, team_stats, odds (phase 3)
-SCHEMA_VERSION: Final = 6
+SCHEMA_VERSION: Final = 7
 
 PITCH_LENGTH: Final = 105.0
 PITCH_WIDTH: Final = 68.0
@@ -195,6 +195,42 @@ ODDS_COLUMNS: Final[dict[str, str]] = {
     "is_closing": "boolean",
 }
 
+# Long format, one row per printed table cell (FIFA post-match reports). ``section`` and
+# ``metric`` are the report's headings; ``split`` a breakdown (zone, phase, receiver...);
+# ``raw`` the cell as printed; ``page`` where to check it in the PDF.
+TEAM_METRIC_COLUMNS: Final[dict[str, str]] = {
+    "match_id": "string",
+    "source": "category",
+    "team_id": "string",
+    "team_name": "string",
+    "side": "category",
+    "section": "string",
+    "metric": "string",
+    "split": "string",
+    "value": "float64",
+    "unit": "category",
+    "raw": "string",
+    "page": "Int64",
+}
+PLAYER_METRIC_COLUMNS: Final[dict[str, str]] = {
+    "match_id": "string",
+    "source": "category",
+    "team_id": "string",
+    "team_name": "string",
+    "side": "category",
+    "player_id": "string",
+    "player_name": "string",
+    "jersey_no": "Int64",
+    "section": "string",
+    "metric": "string",
+    "split": "string",
+    "value": "float64",
+    "unit": "category",
+    "raw": "string",
+    "page": "Int64",
+}
+UNITS: Final = ("count", "pct", "m", "km", "km/h", "s", "min")
+
 SHOT_OUTCOMES: Final = ("goal", "saved", "blocked", "off_target", "post", "own_goal")
 BODY_PARTS: Final = ("right_foot", "left_foot", "head", "other")
 SITUATIONS: Final = ("open_play", "corner", "set_piece", "free_kick", "penalty")
@@ -215,6 +251,8 @@ COLUMNS_BY_KIND: Final[dict[str, dict[str, str]]] = {
     "shots": SHOT_COLUMNS,
     "team_stats": TEAM_STATS_COLUMNS,
     "odds": ODDS_COLUMNS,
+    "team_metrics": TEAM_METRIC_COLUMNS,
+    "player_metrics": PLAYER_METRIC_COLUMNS,
 }
 
 # Fixed category sets, so frames from different sources concatenate without
@@ -230,6 +268,7 @@ _CATEGORIES: Final[dict[str, list[str]]] = {
     "situation": list(SITUATIONS),
     "market": list(MARKETS),
     "selection": list(SELECTIONS),
+    "unit": list(UNITS),
 }
 
 

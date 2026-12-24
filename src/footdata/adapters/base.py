@@ -130,6 +130,12 @@ class Adapter(ABC):
     def load_odds(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:
         raise NotAvailableError(f"{self.info.name} does not offer betting odds")
 
+    def load_team_metrics(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:
+        raise NotAvailableError(f"{self.info.name} does not offer report team metrics")
+
+    def load_player_metrics(self, entry: SeasonEntry, match_id: str) -> pd.DataFrame:
+        raise NotAvailableError(f"{self.info.name} does not offer report player metrics")
+
     def load_season(self, kind: str, entry: SeasonEntry) -> pd.DataFrame:
         """A whole competition-season of a ``season_kinds`` kind, canonical."""
         raise NotAvailableError(f"{self.info.name} does not offer {kind!r} per season")
@@ -198,6 +204,8 @@ class Adapter(ABC):
             "shots": self.load_shots,
             "team_stats": self.load_team_stats,
             "odds": self.load_odds,
+            "team_metrics": self.load_team_metrics,
+            "player_metrics": self.load_player_metrics,
         }
         if kind not in loaders:
             raise NotAvailableError(f"Unknown kind {kind!r}")

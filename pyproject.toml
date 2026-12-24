@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "footdata"
-version = "0.5.1"
+version = "0.6.0"
 description = "One consistent interface to free football (soccer) data sources."
 readme = "README.md"
 license = { text = "MIT" }
@@ -23,6 +23,8 @@ dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.10"]
 analysis = ["matplotlib>=3.8", "scikit-learn>=1.4", "scipy>=1.11", "nbclient>=0.10", "ipykernel>=6.29"]
 # Scraped stats sites (Understat). Optional: the core package never imports soccerdata.
 scrapers = ["soccerdata>=2026.43"]
+# FIFA post-match report PDFs. Optional: only footdata.pdf imports pypdfium2.
+pdf = ["pypdfium2>=4.30"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/footdata"]
@@ -51,5 +53,5 @@ mypy_path = "src"
 
 [[tool.mypy.overrides]]
 # No type stubs installed for these (types-PyYAML / pandas-stubs need approval).
-module = ["yaml", "yaml.*", "pandas", "pandas.*", "pyarrow", "pyarrow.*", "kloppy", "kloppy.*", "soccerdata", "soccerdata.*"]
+module = ["yaml", "yaml.*", "pandas", "pandas.*", "pyarrow", "pyarrow.*", "kloppy", "kloppy.*", "soccerdata", "soccerdata.*", "pypdfium2", "pypdfium2.*"]
 ignore_missing_imports = true

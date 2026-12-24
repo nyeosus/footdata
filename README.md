@@ -10,6 +10,9 @@ Built on [kloppy](https://kloppy.pysport.org) for parsing.
 - **Stats & results:** football-data.co.uk (results, team stats, odds), Understat (shots
   with xG, team xG; optional extra), openfootball (fixtures and results, CC0: World Cups
   since 1930 and about 30 leagues, among them the Botola, MLS and the Champions League).
+- **Match reports:** FIFA's post-match summary reports for all 64 World Cup 2022 matches,
+  read from the PDFs (line breaks, phases of play, physical data, passing networks, ...;
+  optional extra).
 
 ## Install
 
@@ -28,6 +31,8 @@ In Google Colab:
 Understat needs the optional extra (it installs [soccerdata](https://github.com/probberechts/soccerdata),
 which brings selenium and a TLS client that downloads a native library on first use):
 `pip install "footdata[scrapers] @ git+https://github.com/nyeosus/footdata.git"`.
+FIFA's reports need the extra `pdf` ([pypdfium2](https://github.com/pypdfium2-team/pypdfium2),
+PDFium's Python binding): `pip install "footdata[pdf] @ git+https://github.com/nyeosus/footdata.git"`.
 
 ## Colab notebook
 
@@ -67,10 +72,12 @@ print(ev.attrs["licence"])
 | matches | `fd.matches(source, competition, season)` | match: date, teams, **team ids, score, shootout** | all |
 | events | `fd.load(..., kind="events")` | on-ball event | StatsBomb, Wyscout, Impect, IDSSE, Metrica (game 3) |
 | freeze_frames | `fd.load(..., kind="freeze_frames")` | player visible at an event (360) | StatsBomb seasons with 360 |
-| lineups | `fd.load(..., kind="lineups")` | matchday-squad player | StatsBomb, Wyscout, Impect, IDSSE, PFF |
+| lineups | `fd.load(..., kind="lineups")` | matchday-squad player | StatsBomb, Wyscout, Impect, IDSSE, PFF, FIFA |
 | tracking | `fd.load(..., kind="tracking", period=, start_s=, end_s=)` | player/ball per frame | IDSSE, Metrica, PFF |
-| shots | `fd.load(..., kind="shots")` | shot: minute, outcome, x/y, **xg**, body part, situation | every event source (derived from events), Understat |
-| team_stats | `fd.load(..., kind="team_stats")` | team per match: goals, shots, corners, cards, xG, PPDA | football-data, Understat |
+| shots | `fd.load(..., kind="shots")` | shot: minute, outcome, x/y, **xg**, body part, situation | every event source (derived from events), Understat, FIFA |
+| team_stats | `fd.load(..., kind="team_stats")` | team per match: goals, shots, corners, cards, xG, PPDA | football-data, Understat, FIFA |
+| team_metrics | `fd.load(..., kind="team_metrics")` | printed team figure (section, metric, split) | FIFA |
+| player_metrics | `fd.load(..., kind="player_metrics")` | printed player figure (section, metric, split) | FIFA |
 | odds | `fd.load(..., kind="odds")` | bookmaker × market × selection | football-data |
 
 ```python
@@ -132,6 +139,34 @@ wc = fd.matches("openfootball", "World Cup", "1930")  # results back to 1930 (ma
 - football-data and openfootball have no ids: footdata builds them from division, date and
   team names (`footballdata:E0-20170811-arsenal-leicester`). Matching ids across sources
   is phase 5.
+
+## FIFA post-match reports (World Cup 2022)
+
+```python
+m = fd.matches("fifa", "World Cup", "2022")  # 64 matches: fifa:wc2022-m01 ... m64
+mar = m[(m.home_team == "Morocco") | (m.away_team == "Morocco")].match_id
+tm = fd.load("fifa", "World Cup", "2022", kind="team_metrics", match_ids=mar)
+pm = fd.load("fifa", "World Cup", "2022", kind="player_metrics", match_ids=mar)
+pm[(pm.section == "Physical Data") & (pm.metric == "Top Speed")]
+```
+
+- One PDF per match (~5 MB), downloaded once and read with pypdfium2 (about 0.2 s each).
+  The parser checks each table's printed header and raises a `SchemaError` naming the
+  page if a layout differs; the cover's match number and score must equal the catalogue.
+- **team_metrics / player_metrics** (long format): `section` and `metric` are FIFA's
+  headings, `split` a breakdown (zone, phase, receiver, "On Target"...), `value` the
+  number (`54%` → 54 with `unit` `pct`), `raw` the cell as printed and `page` where to
+  find it. Sections: key statistics, phases of play, defensive pressure, line breaks,
+  passing networks (`metric` "Passes To", `split` the receiver), crosses, offering to
+  receive, defensive actions, in/out of possession, physical data, line-ups.
+  Pages that only draw charts are skipped.
+- **shots** are FIFA's attempts at goal: minute (straight through extra time, so `period`
+  is `<NA>`), player, outcome, body part and delivery; no location or xG. FIFA's own
+  outcome string is kept in `extra`.
+- **team_stats**: goals, shots, shots on target; the rest of the key statistics go in
+  `extra`. **lineups**: squads from the "Teams" page.
+- Ids: `fifa:wc2022-m51` (FIFA match number), `fifa:MAR`, `fifa:MAR-19` (team code +
+  shirt; the reports print no player ids). Join StatsBomb on team + `jersey_no`.
 
 ## Canonical events schema
 
@@ -272,10 +307,11 @@ fd.set_local_path("statsbomb", "~/code/open-data")  # folder that contains data/
 | football-data.co.uk | site terms: private individuals only; no commercial or automated AI-training products | credit football-data.co.uk |
 | Understat | site terms, no open licence: personal, non-commercial use | credit understat.com |
 | openfootball | CC0 (public domain) | none required (credit appreciated) |
+| FIFA post-match reports | FIFA Training Centre terms: private, non-commercial use only; no redistribution | credit FIFA |
 
 The code is MIT-licensed ([LICENSE](LICENSE)); the data is not. footdata downloads
 each provider's data from the provider and never redistributes it. The test fixtures are
-synthetic for StatsBomb, Impect, Metrica, PFF, football-data and Understat (their terms
+synthetic for StatsBomb, Impect, Metrica, PFF, football-data, Understat and FIFA (their terms
 don't allow redistribution), short CC BY 4.0 excerpts for Wyscout and IDSSE and a CC0
 excerpt for openfootball: see
 [tests/fixtures/ATTRIBUTION.md](tests/fixtures/ATTRIBUTION.md).

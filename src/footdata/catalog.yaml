@@ -324,3 +324,84 @@ sources:
       - {competition: "Serie A", seasons_from: "2014/15", kinds: [shots, team_stats], coverage: "complete seasons from 2014/15: shots with xG (minute only, no period), team xG/PPDA/deep completions"}
       - {competition: "1. Bundesliga", seasons_from: "2014/15", kinds: [shots, team_stats], coverage: "complete seasons from 2014/15: shots with xG (minute only, no period), team xG/PPDA/deep completions"}
       - {competition: "Ligue 1", seasons_from: "2014/15", kinds: [shots, team_stats], coverage: "complete seasons from 2014/15: shots with xG (minute only, no period), team xG/PPDA/deep completions"}
+
+  fifa:
+    name: "FIFA post-match summary reports (FIFA Training Centre)"
+    homepage: "https://www.fifatrainingcentre.com/en/fwc2022/post-match-summaries/post-match-summary-reports.php"
+    licence: "FIFA Training Centre terms of service: a limited, revocable, non-exclusive licence to use the content privately for non-commercial purposes; no use, reproduction or distribution without FIFA's written consent. Personal analysis only; never redistribute the PDFs or tables. Parsed with pypdfium2 (optional extra footdata[pdf])"
+    attribution: "Data: FIFA post-match summary reports (FIFA Training Centre, Enhanced Football Intelligence)."
+    base_url: "https://www.fifatrainingcentre.com/media/native/"
+    kinds: [shots, team_stats, team_metrics, player_metrics, lineups]
+    seasons:
+      - competition: "FIFA World Cup"
+        season: "2022"
+        matches: 64
+        kinds: [shots, team_stats, team_metrics, player_metrics, lineups]
+        coverage: "all 64 matches, one PDF each (~5 MB): every text table (key statistics, phases of play, line breaks, passing networks, crosses, offers, defensive pressure, in/out of possession, physical data), attempts at goal (minute, no location or xG) and line-ups; no events"
+        # match_no = FIFA match number (cover page); scores incl. extra time from the cover, checked
+        # against openfootball; dates and shootouts from openfootball. Paths as on the hub page.
+        fixtures:
+          - {match_no: 1, date: "2022-11-20", stage: "Group A", home: "Qatar", away: "Ecuador", home_code: "QAT", away_code: "ECU", home_score: 0, away_score: 2, path: "world-cup-2022/M01 QAT v ECU post-match report 1.1.pdf"}
+          - {match_no: 2, date: "2022-11-21", stage: "Group A", home: "Senegal", away: "Netherlands", home_code: "SEN", away_code: "NED", home_score: 0, away_score: 2, path: "world-cup-2022/M02 SEN v NED post-match report 1.1.pdf"}
+          - {match_no: 3, date: "2022-11-21", stage: "Group B", home: "England", away: "IR Iran", home_code: "ENG", away_code: "IRN", home_score: 6, away_score: 2, path: "world-cup-2022/M03 ENG v IRN post-match report 1.1.pdf"}
+          - {match_no: 4, date: "2022-11-21", stage: "Group B", home: "USA", away: "Wales", home_code: "USA", away_code: "WAL", home_score: 1, away_score: 1, path: "world-cup-2022/M04 USA v WAL post-match report 1.1.pdf"}
+          - {match_no: 5, date: "2022-11-22", stage: "Group D", home: "France", away: "Australia", home_code: "FRA", away_code: "AUS", home_score: 4, away_score: 1, path: "world-cup-2022/M05 FRA v AUS post-match report 1.1.pdf"}
+          - {match_no: 6, date: "2022-11-22", stage: "Group D", home: "Denmark", away: "Tunisia", home_code: "DEN", away_code: "TUN", home_score: 0, away_score: 0, path: "world-cup-2022/M06 DEN v TUN post-match report 1.1.pdf"}
+          - {match_no: 7, date: "2022-11-22", stage: "Group C", home: "Mexico", away: "Poland", home_code: "MEX", away_code: "POL", home_score: 0, away_score: 0, path: "world-cup-2022/M07 MEX v POL post-match report 1.1.pdf"}
+          - {match_no: 8, date: "2022-11-22", stage: "Group C", home: "Argentina", away: "Saudi Arabia", home_code: "ARG", away_code: "KSA", home_score: 1, away_score: 2, path: "world-cup-2022/M08 ARG v KSA post-match report 1.1.pdf"}
+          - {match_no: 9, date: "2022-11-23", stage: "Group F", home: "Belgium", away: "Canada", home_code: "BEL", away_code: "CAN", home_score: 1, away_score: 0, path: "world-cup-2022/report_133002.pdf"}
+          - {match_no: 10, date: "2022-11-23", stage: "Group E", home: "Spain", away: "Costa Rica", home_code: "ESP", away_code: "CRC", home_score: 7, away_score: 0, path: "test/report_133004.pdf"}
+          - {match_no: 11, date: "2022-11-23", stage: "Group E", home: "Germany", away: "Japan", home_code: "GER", away_code: "JPN", home_score: 1, away_score: 2, path: "test/report_133005.pdf"}
+          - {match_no: 12, date: "2022-11-23", stage: "Group F", home: "Morocco", away: "Croatia", home_code: "MAR", away_code: "CRO", home_score: 0, away_score: 0, path: "world-cup-2022/report_133003.pdf"}
+          - {match_no: 13, date: "2022-11-24", stage: "Group G", home: "Switzerland", away: "Cameroon", home_code: "SUI", away_code: "CMR", home_score: 1, away_score: 0, path: "world-cup-2022/report_133006.pdf"}
+          - {match_no: 14, date: "2022-11-24", stage: "Group H", home: "Uruguay", away: "Korea Republic", home_code: "URU", away_code: "KOR", home_score: 0, away_score: 0, path: "world-cup-2022/report_133008.pdf"}
+          - {match_no: 15, date: "2022-11-24", stage: "Group H", home: "Portugal", away: "Ghana", home_code: "POR", away_code: "GHA", home_score: 3, away_score: 2, path: "world-cup-2022/report_133017.pdf"}
+          - {match_no: 16, date: "2022-11-24", stage: "Group G", home: "Brazil", away: "Serbia", home_code: "BRA", away_code: "SRB", home_score: 2, away_score: 0, path: "world-cup-2022/report_133007.pdf"}
+          - {match_no: 17, date: "2022-11-25", stage: "Group B", home: "Wales", away: "IR Iran", home_code: "WAL", away_code: "IRN", home_score: 0, away_score: 2, path: "world-cup-2022/report_133011.pdf"}
+          - {match_no: 18, date: "2022-11-25", stage: "Group A", home: "Qatar", away: "Senegal", home_code: "QAT", away_code: "SEN", home_score: 1, away_score: 3, path: "world-cup-2022/report_133009.pdf"}
+          - {match_no: 19, date: "2022-11-25", stage: "Group A", home: "Netherlands", away: "Ecuador", home_code: "NED", away_code: "ECU", home_score: 1, away_score: 1, path: "world-cup-2022/report_133010.pdf"}
+          - {match_no: 20, date: "2022-11-25", stage: "Group B", home: "England", away: "USA", home_code: "ENG", away_code: "USA", home_score: 0, away_score: 0, path: "world-cup-2022/report_133012.pdf"}
+          - {match_no: 21, date: "2022-11-26", stage: "Group D", home: "Tunisia", away: "Australia", home_code: "TUN", away_code: "AUS", home_score: 0, away_score: 1, path: "world-cup-2022/report_133015.pdf"}
+          - {match_no: 22, date: "2022-11-26", stage: "Group C", home: "Poland", away: "Saudi Arabia", home_code: "POL", away_code: "KSA", home_score: 2, away_score: 0, path: "world-cup-2022/report_133013.pdf"}
+          - {match_no: 23, date: "2022-11-26", stage: "Group D", home: "France", away: "Denmark", home_code: "FRA", away_code: "DEN", home_score: 2, away_score: 1, path: "world-cup-2022/report_133016.pdf"}
+          - {match_no: 24, date: "2022-11-26", stage: "Group C", home: "Argentina", away: "Mexico", home_code: "ARG", away_code: "MEX", home_score: 2, away_score: 0, path: "world-cup-2022/report_133014.pdf"}
+          - {match_no: 25, date: "2022-11-27", stage: "Group E", home: "Japan", away: "Costa Rica", home_code: "JPN", away_code: "CRC", home_score: 0, away_score: 1, path: "world-cup-2022/report_133020.pdf"}
+          - {match_no: 26, date: "2022-11-27", stage: "Group F", home: "Belgium", away: "Morocco", home_code: "BEL", away_code: "MAR", home_score: 0, away_score: 2, path: "world-cup-2022/report_133018.pdf"}
+          - {match_no: 27, date: "2022-11-27", stage: "Group F", home: "Croatia", away: "Canada", home_code: "CRO", away_code: "CAN", home_score: 4, away_score: 1, path: "world-cup-2022/report_133019.pdf"}
+          - {match_no: 28, date: "2022-11-27", stage: "Group E", home: "Spain", away: "Germany", home_code: "ESP", away_code: "GER", home_score: 1, away_score: 1, path: "world-cup-2022/report_133021b.pdf"}
+          - {match_no: 29, date: "2022-11-28", stage: "Group G", home: "Cameroon", away: "Serbia", home_code: "CMR", away_code: "SRB", home_score: 3, away_score: 3, path: "world-cup-2022/report_133022.pdf"}
+          - {match_no: 30, date: "2022-11-28", stage: "Group H", home: "Korea Republic", away: "Ghana", home_code: "KOR", away_code: "GHA", home_score: 2, away_score: 3, path: "world-cup-2022/report_133024b.pdf"}
+          - {match_no: 31, date: "2022-11-28", stage: "Group G", home: "Brazil", away: "Switzerland", home_code: "BRA", away_code: "SUI", home_score: 1, away_score: 0, path: "world-cup-2022/report_133023.pdf"}
+          - {match_no: 32, date: "2022-11-28", stage: "Group H", home: "Portugal", away: "Uruguay", home_code: "POR", away_code: "URU", home_score: 2, away_score: 0, path: "world-cup-2022/report_133025.pdf"}
+          - {match_no: 33, date: "2022-11-29", stage: "Group B", home: "Wales", away: "England", home_code: "WAL", away_code: "ENG", home_score: 0, away_score: 3, path: "world-cup-2022/report_133029.pdf"}
+          - {match_no: 34, date: "2022-11-29", stage: "Group B", home: "IR Iran", away: "USA", home_code: "IRN", away_code: "USA", home_score: 0, away_score: 1, path: "world-cup-2022/report_133028.pdf"}
+          - {match_no: 35, date: "2022-11-29", stage: "Group A", home: "Ecuador", away: "Senegal", home_code: "ECU", away_code: "SEN", home_score: 1, away_score: 2, path: "world-cup-2022/report_133026.pdf"}
+          - {match_no: 36, date: "2022-11-29", stage: "Group A", home: "Netherlands", away: "Qatar", home_code: "NED", away_code: "QAT", home_score: 2, away_score: 0, path: "world-cup-2022/report_133027.pdf"}
+          - {match_no: 37, date: "2022-11-30", stage: "Group D", home: "Australia", away: "Denmark", home_code: "AUS", away_code: "DEN", home_score: 1, away_score: 0, path: "world-cup-2022/report_133033.pdf"}
+          - {match_no: 38, date: "2022-11-30", stage: "Group D", home: "Tunisia", away: "France", home_code: "TUN", away_code: "FRA", home_score: 1, away_score: 0, path: "world-cup-2022/report_133032.pdf"}
+          - {match_no: 39, date: "2022-11-30", stage: "Group C", home: "Poland", away: "Argentina", home_code: "POL", away_code: "ARG", home_score: 0, away_score: 2, path: "world-cup-2022/report_133031.pdf"}
+          - {match_no: 40, date: "2022-11-30", stage: "Group C", home: "Saudi Arabia", away: "Mexico", home_code: "KSA", away_code: "MEX", home_score: 1, away_score: 2, path: "world-cup-2022/report_133030.pdf"}
+          - {match_no: 41, date: "2022-12-01", stage: "Group F", home: "Croatia", away: "Belgium", home_code: "CRO", away_code: "BEL", home_score: 0, away_score: 0, path: "world-cup-2022/report_133037.pdf"}
+          - {match_no: 42, date: "2022-12-01", stage: "Group F", home: "Canada", away: "Morocco", home_code: "CAN", away_code: "MAR", home_score: 1, away_score: 2, path: "world-cup-2022/report_133036.pdf"}
+          - {match_no: 43, date: "2022-12-01", stage: "Group E", home: "Japan", away: "Spain", home_code: "JPN", away_code: "ESP", home_score: 2, away_score: 1, path: "world-cup-2022/report_133035.pdf"}
+          - {match_no: 44, date: "2022-12-01", stage: "Group E", home: "Costa Rica", away: "Germany", home_code: "CRC", away_code: "GER", home_score: 2, away_score: 4, path: "world-cup-2022/report_133034v2.pdf"}
+          - {match_no: 45, date: "2022-12-02", stage: "Group H", home: "Ghana", away: "Uruguay", home_code: "GHA", away_code: "URU", home_score: 0, away_score: 2, path: "world-cup-2022/report_133041b.pdf"}
+          - {match_no: 46, date: "2022-12-02", stage: "Group H", home: "Korea Republic", away: "Portugal", home_code: "KOR", away_code: "POR", home_score: 2, away_score: 1, path: "world-cup-2022/report_133040.pdf"}
+          - {match_no: 47, date: "2022-12-02", stage: "Group G", home: "Serbia", away: "Switzerland", home_code: "SRB", away_code: "SUI", home_score: 2, away_score: 3, path: "world-cup-2022/report_133039.pdf"}
+          - {match_no: 48, date: "2022-12-02", stage: "Group G", home: "Cameroon", away: "Brazil", home_code: "CMR", away_code: "BRA", home_score: 1, away_score: 0, path: "world-cup-2022/report_133038.pdf"}
+          - {match_no: 49, date: "2022-12-03", stage: "Round of 16", home: "Netherlands", away: "USA", home_code: "NED", away_code: "USA", home_score: 3, away_score: 1, path: "world-cup-2022/report_128068.pdf"}
+          - {match_no: 50, date: "2022-12-03", stage: "Round of 16", home: "Argentina", away: "Australia", home_code: "ARG", away_code: "AUS", home_score: 2, away_score: 1, path: "world-cup-2022/report_128069.pdf"}
+          - {match_no: 51, date: "2022-12-04", stage: "Round of 16", home: "England", away: "Senegal", home_code: "ENG", away_code: "SEN", home_score: 3, away_score: 0, path: "world-cup-2022/report_128070.pdf"}
+          - {match_no: 52, date: "2022-12-04", stage: "Round of 16", home: "France", away: "Poland", home_code: "FRA", away_code: "POL", home_score: 3, away_score: 1, path: "world-cup-2022/report_128071.pdf"}
+          - {match_no: 53, date: "2022-12-05", stage: "Round of 16", home: "Japan", away: "Croatia", home_code: "JPN", away_code: "CRO", home_score: 1, away_score: 1, home_penalties: 1, away_penalties: 3, path: "world-cup-2022/report_128072b.pdf"}
+          - {match_no: 54, date: "2022-12-05", stage: "Round of 16", home: "Brazil", away: "Korea Republic", home_code: "BRA", away_code: "KOR", home_score: 4, away_score: 1, path: "world-cup-2022/report_128073.pdf"}
+          - {match_no: 55, date: "2022-12-06", stage: "Round of 16", home: "Morocco", away: "Spain", home_code: "MAR", away_code: "ESP", home_score: 0, away_score: 0, home_penalties: 3, away_penalties: 0, path: "world-cup-2022/report_128074.pdf"}
+          - {match_no: 56, date: "2022-12-06", stage: "Round of 16", home: "Portugal", away: "Switzerland", home_code: "POR", away_code: "SUI", home_score: 6, away_score: 1, path: "world-cup-2022/report_128075.pdf"}
+          - {match_no: 57, date: "2022-12-09", stage: "Quarter-final", home: "Netherlands", away: "Argentina", home_code: "NED", away_code: "ARG", home_score: 2, away_score: 2, home_penalties: 3, away_penalties: 4, path: "world-cup-2022/M57 Ned v Arg Post-Match Report 1.1.pdf"}
+          - {match_no: 58, date: "2022-12-09", stage: "Quarter-final", home: "Croatia", away: "Brazil", home_code: "CRO", away_code: "BRA", home_score: 1, away_score: 1, home_penalties: 4, away_penalties: 2, path: "world-cup-2022/report_128077b.pdf"}
+          - {match_no: 59, date: "2022-12-10", stage: "Quarter-final", home: "England", away: "France", home_code: "ENG", away_code: "FRA", home_score: 1, away_score: 2, path: "world-cup-2022/report_128078.pdf"}
+          - {match_no: 60, date: "2022-12-10", stage: "Quarter-final", home: "Morocco", away: "Portugal", home_code: "MAR", away_code: "POR", home_score: 1, away_score: 0, path: "world-cup-2022/report_128079.pdf"}
+          - {match_no: 61, date: "2022-12-13", stage: "Semi-final", home: "Argentina", away: "Croatia", home_code: "ARG", away_code: "CRO", home_score: 3, away_score: 0, path: "world-cup-2022/report_128080.pdf"}
+          - {match_no: 62, date: "2022-12-14", stage: "Semi-final", home: "France", away: "Morocco", home_code: "FRA", away_code: "MAR", home_score: 2, away_score: 0, path: "world-cup-2022/report_128081.pdf"}
+          - {match_no: 63, date: "2022-12-17", stage: "Play-off for third place", home: "Croatia", away: "Morocco", home_code: "CRO", away_code: "MAR", home_score: 2, away_score: 1, path: "world-cup-2022/report_128082.pdf"}
+          - {match_no: 64, date: "2022-12-18", stage: "Final", home: "Argentina", away: "France", home_code: "ARG", away_code: "FRA", home_score: 3, away_score: 3, home_penalties: 4, away_penalties: 2, path: "world-cup-2022/report_128083.pdf"}

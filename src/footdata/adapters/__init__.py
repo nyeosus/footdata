@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from footdata.adapters.base import Adapter
+from footdata.adapters.fifa import FifaAdapter
 from footdata.adapters.footballdata import FootballDataAdapter
 from footdata.adapters.idsse import IdsseAdapter
 from footdata.adapters.impect import ImpectAdapter
@@ -26,6 +27,7 @@ ADAPTERS: dict[str, type[Adapter]] = {
         FootballDataAdapter,
         OpenFootballAdapter,
         UnderstatAdapter,
+        FifaAdapter,
     )
 }
 
