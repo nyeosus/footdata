@@ -8,6 +8,7 @@
 >>> tr = fd.load("idsse", "Bundesliga", "2022/23", kind="tracking",
 ...              match_ids=["idsse:J03WMX"], period=2, start_s=2500, end_s=2560)
 >>> ev = fd.align(ev, tr, refine="ball")              # attach the matching frame
+>>> fd.link_matches("statsbomb", "fifa", "World Cup", "2022")  # ids across sources
 """
 
 from __future__ import annotations
@@ -31,9 +32,10 @@ from footdata.errors import (
 )
 from footdata.extra import expand_extra
 from footdata.ids import make_id, raw_id
+from footdata.links import link_matches, link_players, link_teams, set_links_file
 from footdata.tracking import align, estimate_offset, frame_at, to_team_direction
 
-__version__ = "0.6.1"
+__version__ = "0.7.0"
 
 __all__ = [
     "FootdataError",
@@ -45,9 +47,13 @@ __all__ = [
     "estimate_offset",
     "expand_extra",
     "frame_at",
+    "link_matches",
+    "link_players",
+    "link_teams",
     "load",
     "matches",
     "set_cache_dir",
+    "set_links_file",
     "set_local_path",
     "to_team_direction",
 ]

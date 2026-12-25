@@ -6,8 +6,8 @@
 2. football-data.co.uk vs Wyscout, Premier League 2017/18: all 380 scores, and
    football-data's shots (HS/AS) against Wyscout's shot events per team and match.
 
-Matches are paired by date and team name with small name maps written here; phase 5
-turns this into a general cross-provider id mapping.
+Matches are paired with fd.link_matches (phase 5: team names learnt from the fixture
+lists, no hand-written name maps).
 
 python examples/crosscheck_results.py            # downloads ~200 MB of Wyscout files once
 """
@@ -18,41 +18,35 @@ import pandas as pd
 
 import footdata as fd
 
-# openfootball / football-data spelling -> StatsBomb / Wyscout spelling
-OPENFOOTBALL_TO_STATSBOMB = {"USA": "United States"}
-FOOTBALLDATA_TO_WYSCOUT = {
-    "Bournemouth": "AFC Bournemouth",
-    "Brighton": "Brighton & Hove Albion",
-    "Huddersfield": "Huddersfield Town",
-    "Leicester": "Leicester City",
-    "Man City": "Manchester City",
-    "Man United": "Manchester United",
-    "Newcastle": "Newcastle United",
-    "Stoke": "Stoke City",
-    "Swansea": "Swansea City",
-    "Tottenham": "Tottenham Hotspur",
-    "West Brom": "West Bromwich Albion",
-    "West Ham": "West Ham United",
-}
+SIDE_COLUMNS = ("team", "team_id", "score", "penalties")
 
 
-def pair(left: pd.DataFrame, right: pd.DataFrame, names: dict[str, str]) -> pd.DataFrame:
-    """Pair two match lists on (date, home, away) after renaming ``left``'s teams.
+def pair(left: str, right: str, competition: str, season: str) -> pd.DataFrame:
+    """Linked matches with both match lists side by side (``_l`` / ``_r`` columns).
 
-    A one-day tolerance covers late kick-offs stored in UTC by one source.
+    Where the two sources list home and away the other way round, the right-hand
+    source's columns are turned to the left-hand order. ``home`` / ``away`` are the
+    right-hand source's team names.
     """
-    lft = left.assign(home=left["home_team"].replace(names), away=left["away_team"].replace(names))
-    rgt = right.assign(home=right["home_team"], away=right["away_team"])
-    out = lft.merge(rgt, on=["home", "away"], suffixes=("_l", "_r"))
-    out = out[(out["date_l"] - out["date_r"]).abs() <= pd.Timedelta(days=1)]
-    return out
+    links = fd.link_matches(left, right, competition, season)
+    lm = fd.matches(left, competition, season).add_suffix("_l")
+    rm = fd.matches(right, competition, season).add_suffix("_r")
+    out = links[["match_id_a", "match_id_b", "swapped"]].merge(
+        lm, left_on="match_id_a", right_on="match_id_l"
+    )
+    out = out.merge(rm, left_on="match_id_b", right_on="match_id_r")
+    swap = out["swapped"].to_numpy(dtype=bool)
+    for col in SIDE_COLUMNS:
+        h, a = f"home_{col}_r", f"away_{col}_r"
+        out.loc[swap, [h, a]] = out.loc[swap, [a, h]].to_numpy()
+    return out.assign(home=out["home_team_r"], away=out["away_team_r"])
 
 
 def world_cups() -> None:
     for year in ("2018", "2022"):
         of = fd.matches("openfootball", "World Cup", year)
         sb = fd.matches("statsbomb", "World Cup", year)
-        p = pair(of, sb, OPENFOOTBALL_TO_STATSBOMB)
+        p = pair("openfootball", "statsbomb", "World Cup", year)
         ev = fd.load("statsbomb", "World Cup", year, match_ids="all", progress=False)
         so = ev[(ev["period"] == 5) & (ev["event_type"] == "SHOT") & (ev["outcome"] == "goal")]
         so_goals = so.groupby(["match_id", "team_name"], observed=True).size()
@@ -102,7 +96,7 @@ def world_cups() -> None:
 def premier_league() -> None:
     fdm = fd.matches("footballdata", "EPL", "2017/18")
     wy = fd.matches("wyscout", "EPL", "2017/18")
-    p = pair(fdm, wy, FOOTBALLDATA_TO_WYSCOUT)
+    p = pair("footballdata", "wyscout", "EPL", "2017/18")
     score_ok = (p["home_score_l"] == p["home_score_r"]) & (p["away_score_l"] == p["away_score_r"])
     print(
         f"\nPL 2017/18: paired {len(p)}/{len(fdm)} football-data and {len(wy)} Wyscout matches; "

@@ -12,7 +12,8 @@ import pandas as pd
 
 from footdata.errors import SchemaError
 
-# v6: new kinds shots, team_stats, odds (phase 3)
+# v6: new kinds shots, team_stats, odds (phase 3); v7: team/player metrics (phase 4).
+# Link frames (phase 5) are computed, never cached, so they did not need a bump.
 SCHEMA_VERSION: Final = 7
 
 PITCH_LENGTH: Final = 105.0
@@ -231,6 +232,54 @@ PLAYER_METRIC_COLUMNS: Final[dict[str, str]] = {
 }
 UNITS: Final = ("count", "pct", "m", "km", "km/h", "s", "min")
 
+# Links between two sources (phase 5, footdata.links): ``_a`` columns belong to the
+# first source passed, ``_b`` to the second.
+MATCH_LINK_COLUMNS: Final[dict[str, str]] = {
+    "match_id_a": "string",
+    "match_id_b": "string",
+    "date_a": "datetime64[ns]",
+    "date_b": "datetime64[ns]",
+    "home_a": "string",
+    "away_a": "string",
+    "home_b": "string",
+    "away_b": "string",
+    "swapped": "boolean",
+    "method": "category",
+}
+TEAM_LINK_COLUMNS: Final[dict[str, str]] = {
+    "team_id_a": "string",
+    "team_id_b": "string",
+    "name_a": "string",
+    "name_b": "string",
+    "matches": "Int64",
+    "method": "category",
+}
+PLAYER_LINK_COLUMNS: Final[dict[str, str]] = {
+    "player_id_a": "string",
+    "player_id_b": "string",
+    "name_a": "string",
+    "name_b": "string",
+    "team_id_a": "string",
+    "team_id_b": "string",
+    "matches": "Int64",
+    "agree": "float64",
+    "method": "category",
+}
+# how a link was made: matches by date / teams only; teams by exact name, alias, similar
+# name or learned from the fixtures; players by shirt, name or as the last one left in
+# two same-size squads; any by a links file
+LINK_METHODS: Final = (
+    "date",
+    "teams",
+    "exact",
+    "alias",
+    "name",
+    "learned",
+    "shirt",
+    "last",
+    "override",
+)
+
 SHOT_OUTCOMES: Final = ("goal", "saved", "blocked", "off_target", "post", "own_goal")
 BODY_PARTS: Final = ("right_foot", "left_foot", "head", "other")
 SITUATIONS: Final = ("open_play", "corner", "set_piece", "free_kick", "penalty")
@@ -253,6 +302,9 @@ COLUMNS_BY_KIND: Final[dict[str, dict[str, str]]] = {
     "odds": ODDS_COLUMNS,
     "team_metrics": TEAM_METRIC_COLUMNS,
     "player_metrics": PLAYER_METRIC_COLUMNS,
+    "match_links": MATCH_LINK_COLUMNS,
+    "team_links": TEAM_LINK_COLUMNS,
+    "player_links": PLAYER_LINK_COLUMNS,
 }
 
 # Fixed category sets, so frames from different sources concatenate without
@@ -269,6 +321,7 @@ _CATEGORIES: Final[dict[str, list[str]]] = {
     "market": list(MARKETS),
     "selection": list(SELECTIONS),
     "unit": list(UNITS),
+    "method": list(LINK_METHODS),
 }
 
 

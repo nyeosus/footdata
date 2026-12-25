@@ -1,0 +1,27 @@
+# Manual corrections for footdata.links (phase 5). Your own file (fd.set_links_file or
+# FOOTDATA_LINKS) uses the same format and wins where both say something.
+#
+# teams: canonical name -> other spellings. Names are compared after ids.slug (accents
+#   folded, lower case, punctuation to "-"), so list each spelling once.
+# matches / players: {a: <id>, b: <id>} forces a link (either order); add `forbid: true`
+#   to block one instead.
+#
+# Most team links need nothing here: names that clearly agree link by themselves, and the
+# rest is learnt from the fixture lists. These are the names that don't look alike.
+
+teams:
+  # national teams (FIFA, Wyscout, openfootball spellings)
+  iran: [ir-iran]
+  south-korea: [korea-republic, korea-rep]
+  united-states: [usa]
+  # football-data.co.uk Premier League abbreviations (2017/18 check, phase 3)
+  manchester-city: [man-city]
+  manchester-united: [man-united]
+  wolverhampton-wanderers: [wolves]
+  # La Liga (StatsBomb ~ Understat, phase 3)
+  rc-deportivo-la-coruna: [deportivo-la-coruna]
+  levante-ud: [levante]
+
+matches: []
+
+players: []

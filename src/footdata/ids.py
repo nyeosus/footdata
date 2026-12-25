@@ -1,8 +1,8 @@
 """Namespaced identifiers.
 
 Every id footdata returns is prefixed with its source, e.g. ``"statsbomb:3788741"``.
-Cross-provider mapping arrives in phase 5; until then this module only builds and
-splits namespaced ids.
+This module builds and splits them and slugs names (``slug``); linking ids across
+providers lives in ``footdata.links`` (phase 5).
 """
 
 from __future__ import annotations

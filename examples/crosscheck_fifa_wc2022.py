@@ -21,9 +21,6 @@ import footdata as fd
 from footdata.ids import slug
 
 WC = ("World Cup", "2022")
-# StatsBomb team name -> FIFA's
-SB_NAMES = {"Iran": "IR Iran", "South Korea": "Korea Republic", "United States": "USA"}
-OF_NAMES = {"Iran": "IR Iran", "South Korea": "Korea Republic"}  # openfootball -> FIFA
 MOROCCO_PFF = {"3820": "Croatia (group)", "10512": "Portugal (QF)"}
 
 
@@ -31,14 +28,23 @@ def fifa(kind: str) -> pd.DataFrame:
     return fd.load("fifa", *WC, kind=kind, match_ids="all")
 
 
-def paired() -> pd.DataFrame:
-    """FIFA match ids next to StatsBomb's (same date, same teams)."""
+def paired(other: str = "statsbomb", suffix: str = "_sb") -> pd.DataFrame:
+    """FIFA's match list next to ``other``'s (suffixed columns, turned to FIFA's home side).
+
+    Matches are paired with ``fd.link_matches`` (phase 5), not by team names.
+    """
+    links = fd.link_matches("fifa", other, *WC)
     f = fd.matches("fifa", *WC)
-    s = fd.matches("statsbomb", *WC)
-    s = s.assign(
-        home_team=s["home_team"].replace(SB_NAMES), away_team=s["away_team"].replace(SB_NAMES)
+    o = fd.matches(other, *WC).add_suffix(suffix)
+    out = links[["match_id_a", "match_id_b", "swapped"]].merge(
+        f, left_on="match_id_a", right_on="match_id"
     )
-    out = f.merge(s, on=["date", "home_team", "away_team"], suffixes=("", "_sb"))
+    out = out.merge(o, left_on="match_id_b", right_on=f"match_id{suffix}")
+    swap = out["swapped"].to_numpy(dtype=bool)
+    for col in ("team", "team_id", "score", "penalties"):
+        h, a = f"home_{col}{suffix}", f"away_{col}{suffix}"
+        out.loc[swap, [h, a]] = out.loc[swap, [a, h]].to_numpy()
+    out = out.drop(columns=["match_id_a", "match_id_b", "swapped"])
     assert len(out) == 64, len(out)
     return out
 
@@ -74,8 +80,9 @@ def check_goals(pairs: pd.DataFrame) -> None:
     wide = ts.pivot(index="match_id", columns="side", values="goals")
     p = pairs.set_index("match_id")
     eq_sb = ((wide["home"] == p["home_score_sb"]) & (wide["away"] == p["away_score_sb"])).sum()
-    of = fd.matches("openfootball", *WC).replace({"home_team": OF_NAMES, "away_team": OF_NAMES})
-    of_eq = len(pairs.merge(of, on=["date", "home_team", "away_team", "home_score", "away_score"]))
+    of = paired("openfootball", "_of")
+    same = (of["home_score"] == of["home_score_of"]) & (of["away_score"] == of["away_score_of"])
+    of_eq = int(same.sum())
     print(f"## goals: cover = StatsBomb in {eq_sb}/64, = openfootball in {of_eq}/64")
 
 

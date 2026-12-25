@@ -16,22 +16,23 @@ import argparse
 import pandas as pd
 
 import footdata as fd
-from footdata.ids import slug
 
 SEASON = ("La Liga", "2015/16")
 
-# Understat slug -> StatsBomb slug, only where they differ (phase 5 generalises this).
-# The StatsBomb side is checked; Understat's spellings are not yet (site down 2026-12-23):
-# the script lists any team it cannot pair.
-TEAM_ALIASES = {
-    "deportivo-la-coruna": "rc-deportivo-la-coruna",
-    "levante": "levante-ud",
-}
+SIDE_COLUMNS = ("team", "team_id", "score", "penalties")
 
 
-def team_key(name: str) -> str:
-    key = slug(name)
-    return TEAM_ALIASES.get(key, key)
+def team_names() -> dict[str, str]:
+    """Team id of either source -> StatsBomb's team name, via fd.link_teams (phase 5)."""
+    teams = fd.link_teams("statsbomb", "understat", *SEASON)
+    names = dict(zip(teams["team_id_a"], teams["name_a"], strict=True))
+    names.update(zip(teams["team_id_b"], teams["name_a"], strict=True))
+    if teams.attrs["unlinked_a"] or teams.attrs["unlinked_b"]:
+        print(
+            f"  teams not linked: statsbomb {teams.attrs['unlinked_a']}, "
+            f"understat {teams.attrs['unlinked_b']} (add an alias to links.yaml)"
+        )
+    return names
 
 
 def shots_per_team(shots: pd.DataFrame) -> pd.DataFrame:
@@ -57,26 +58,32 @@ def shots_per_team(shots: pd.DataFrame) -> pd.DataFrame:
 
 
 def pair_matches(sb: pd.DataFrame, us: pd.DataFrame) -> pd.DataFrame:
-    """Pair two match lists by home and away team (unique within a league season).
+    """Both match lists side by side (``_sb``/``_us``), paired by fd.link_matches.
 
-    Dates only have to agree within a day: kick-off time zones differ between sources.
+    Understat's columns are turned to StatsBomb's home side where the link is ``swapped``.
     """
-    keyed = [
-        m.assign(home=m["home_team"].map(team_key), away=m["away_team"].map(team_key))
-        for m in (sb, us)
-    ]
-    pairs = keyed[0].merge(keyed[1], on=["home", "away"], suffixes=("_sb", "_us"))
-    return pairs[(pairs["date_sb"] - pairs["date_us"]).abs() <= pd.Timedelta(days=1)]
+    links = fd.link_matches("statsbomb", "understat", *SEASON)
+    pairs = links[["match_id_a", "match_id_b", "swapped"]].merge(
+        sb.add_suffix("_sb"), left_on="match_id_a", right_on="match_id_sb"
+    )
+    pairs = pairs.merge(us.add_suffix("_us"), left_on="match_id_b", right_on="match_id_us")
+    swap = pairs["swapped"].to_numpy(dtype=bool)
+    for col in SIDE_COLUMNS:
+        h, a = f"home_{col}_us", f"away_{col}_us"
+        pairs.loc[swap, [h, a]] = pairs.loc[swap, [a, h]].to_numpy()
+    return pairs.drop(columns=["match_id_a", "match_id_b", "swapped"])
 
 
-def compare(pairs: pd.DataFrame, sb: pd.DataFrame, us: pd.DataFrame) -> pd.DataFrame:
+def compare(
+    pairs: pd.DataFrame, sb: pd.DataFrame, us: pd.DataFrame, names: dict[str, str]
+) -> pd.DataFrame:
     """Per match and team: both sources' numbers side by side."""
     tables = []
     for source, shots in (("sb", sb), ("us", us)):
         t = shots_per_team(shots)
         match = pairs.set_index(f"match_id_{source}").index
         keys = pd.Series(range(len(match)), index=match)
-        t = t.assign(pair=t["match_id"].map(keys), team=t["team_name"].map(team_key))
+        t = t.assign(pair=t["match_id"].map(keys), team=t["team_id"].map(names))
         t = t.dropna(subset=["pair"]).set_index(["pair", "team"])
         tables.append(t.drop(columns=["match_id", "team_id", "team_name"]).add_suffix(f"_{source}"))
     return tables[0].join(tables[1], how="outer").fillna(0).reset_index()
@@ -106,16 +113,13 @@ def main() -> None:
     lists = {s: fd.matches(s, *SEASON) for s in ("statsbomb", "understat")}
     pairs = pair_matches(lists["statsbomb"], lists["understat"]).head(args.n or 380)
     print(f"Paired matches: {len(pairs)}")
-    keys = {s: set(m["home_team"].map(team_key)) for s, m in lists.items()}
-    for s, other in (("statsbomb", "understat"), ("understat", "statsbomb")):
-        if unpaired := sorted(keys[s] - keys[other]):
-            print(f"  {s} teams not found in {other}: {unpaired} (extend TEAM_ALIASES)")
+    names = team_names()
     same = (pairs["home_score_sb"] == pairs["home_score_us"]) & (
         pairs["away_score_sb"] == pairs["away_score_us"]
     )
     print(f"Same final score: {int(same.sum())}")
     if pairs.empty:
-        raise SystemExit("No pairs: check TEAM_ALIASES")
+        raise SystemExit("No pairs: check fd.link_matches and links.yaml")
 
     sb = fd.load("statsbomb", *SEASON, kind="shots", match_ids=pairs["match_id_sb"])
     us = fd.load("understat", *SEASON, kind="shots", match_ids=pairs["match_id_us"])
@@ -132,10 +136,10 @@ def main() -> None:
 
     # Orientation: a player shooting from one side in StatsBomb must do so in Understat.
     # Mirrored y would give a clearly negative correlation.
-    side = compare_sides(sb, us, pairs)
+    side = compare_sides(sb, us, pairs, names)
     print(f"\nMean shot y per match-team, correlation StatsBomb/Understat: {side:.2f}")
 
-    both = compare(pairs, sb, us)
+    both = compare(pairs, sb, us, names)
     for col in ("shots", "goals", "blocked", "penalties", "xg"):
         a, b = both[f"{col}_sb"], both[f"{col}_us"]
         corr = a.corr(b)
@@ -145,10 +149,12 @@ def main() -> None:
     print(totals.round(1).to_string())
 
 
-def compare_sides(sb: pd.DataFrame, us: pd.DataFrame, pairs: pd.DataFrame) -> float:
+def compare_sides(
+    sb: pd.DataFrame, us: pd.DataFrame, pairs: pd.DataFrame, names: dict[str, str]
+) -> float:
     to_sb = dict(zip(pairs["match_id_us"], pairs["match_id_sb"], strict=True))
     means = [
-        s.assign(team=s["team_name"].map(team_key), match=s["match_id"].replace(to_sb))
+        s.assign(team=s["team_id"].map(names), match=s["match_id"].replace(to_sb))
         .groupby(["match", "team"])["y"]
         .mean()
         for s in (sb, us)

@@ -166,7 +166,47 @@ pm[(pm.section == "Physical Data") & (pm.metric == "Top Speed")]
 - **team_stats**: goals, shots, shots on target; the rest of the key statistics go in
   `extra`. **lineups**: squads from the "Teams" page.
 - Ids: `fifa:wc2022-m51` (FIFA match number), `fifa:MAR`, `fifa:MAR-19` (team code +
-  shirt; the reports print no player ids). Join StatsBomb on team + `jersey_no`.
+  shirt; the reports print no player ids). `fd.link_players("statsbomb", "fifa", ...)`
+  joins StatsBomb on team + `jersey_no`.
+
+## Linking sources
+
+Ids are namespaced by source, so two providers' frames don't join by themselves. The
+linker pairs them from the data footdata already has:
+
+```python
+ml = fd.link_matches("statsbomb", "fifa", "World Cup", "2022")  # match_id_a ~ match_id_b
+tl = fd.link_teams("footballdata", "wyscout", "Premier League", "2017/18")
+pl = fd.link_players("statsbomb", "wyscout", "World Cup", "2018", match_ids="all")
+
+# Morocco's PFF games without typing PFF ids
+sb = fd.matches("statsbomb", "World Cup", "2022")
+mar = sb[(sb.home_team == "Morocco") | (sb.away_team == "Morocco")].match_id
+pff_ids = fd.link_matches("statsbomb", "pff", "World Cup", "2022").set_index("match_id_a")
+pff_ids = pff_ids.loc[pff_ids.index.intersection(mar), "match_id_b"]
+```
+
+- **Matches** come from the two match lists only (cheap): same two teams, dates within a
+  day (time zones), home and away in either order (`swapped`: neutral venues). Scores are
+  compared where both sources have them; unlinked matches are in `attrs["unlinked_a"]` /
+  `attrs["unlinked_b"]` with a warning.
+- **Teams**: names that clearly agree (accents folded, aliases, `Man City` ~ `Manchester
+  City`) link first; the fixture list teaches the rest (`Ath Madrid` plays Barcelona on
+  the day StatsBomb's `Atlético Madrid` does). `method` says which rule linked each row.
+- **Players** need line-ups, so like `fd.load` they take `match_ids` (or `"all"`): shirt
+  numbers within the linked team where both sources print them, else names (accents and
+  spelling variants tolerated), then one link per player for the season with `agree`
+  (share of matches that agree) and `attrs["conflicts"]`.
+- Corrections go in your own YAML file (`fd.set_links_file(path)` or `FOOTDATA_LINKS`),
+  which wins over the shipped `links.yaml`:
+
+  ```yaml
+  teams: {south-korea: [korea-republic]}                  # aliases (slugged names)
+  matches: [{a: "pff:10512", b: "statsbomb:3869486"}]     # force a link
+  players: [{a: "fifa:QAT-1", b: "statsbomb:1234", forbid: true}]  # block one
+  ```
+
+See `docs/phase5-links.md` for the rules and the checks on real data.
 
 ## Canonical events schema
 

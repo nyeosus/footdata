@@ -1,8 +1,8 @@
 """Phase 1 done-criterion: shots per team, StatsBomb vs Wyscout, World Cup 2018.
 
 Both providers cover the same 64 matches, so the same analysis should give
-near-identical numbers. Matches are paired by date + the two team names (a stop-gap
-until proper cross-provider id mapping in phase 5).
+near-identical numbers. Matches and teams are paired with fd.link_matches and
+fd.link_teams (phase 5); tables are keyed by StatsBomb's date and team names.
 
     uv run python examples/crosscheck_wc2018.py
 """
@@ -20,23 +20,22 @@ import footdata as fd
 sys.path.insert(0, str(Path(__file__).parent))
 from shots_per_team import shots_per_team  # noqa: E402
 
-# Wyscout name -> StatsBomb name (only names that differ).
-TEAM_ALIASES = {"Korea Republic": "South Korea"}
+
+def match_key_table() -> pd.DataFrame:
+    """StatsBomb match key (date|teams) for each match id of both sources, via fd.link_matches."""
+    m = fd.matches("statsbomb", "World Cup", "2018")
+    teams = ["|".join(sorted(p)) for p in zip(m["home_team"], m["away_team"], strict=True)]
+    sb = m.assign(key=m["date"].dt.strftime("%Y-%m-%d") + "|" + pd.Series(teams))
+    sb = sb[["match_id", "key"]]
+    links = fd.link_matches("statsbomb", "wyscout", "World Cup", "2018")
+    wy = links.merge(sb, left_on="match_id_a", right_on="match_id")[["match_id_b", "key"]]
+    return pd.concat([sb, wy.rename(columns={"match_id_b": "match_id"})], ignore_index=True)
 
 
-def _canon(team: str) -> str:
-    return TEAM_ALIASES.get(team, team)
-
-
-def match_key_table(source: str) -> pd.DataFrame:
-    m = fd.matches(source, "World Cup", "2018")
-    teams = [
-        "|".join(sorted((_canon(h), _canon(a))))
-        for h, a in zip(m["home_team"], m["away_team"], strict=True)
-    ]
-    return m.assign(key=m["date"].dt.strftime("%Y-%m-%d") + "|" + pd.Series(teams))[
-        ["match_id", "key"]
-    ]
+def team_names() -> dict[str, str]:
+    """Wyscout team id -> StatsBomb team name, via fd.link_teams."""
+    teams = fd.link_teams("statsbomb", "wyscout", "World Cup", "2018")
+    return dict(zip(teams["team_id_b"], teams["name_a"], strict=True))
 
 
 def shot_subtype(source: str, extra: str) -> str:
@@ -50,9 +49,10 @@ def shot_subtype(source: str, extra: str) -> str:
 def load_shots(source: str) -> pd.DataFrame:
     ev = fd.load(source, "World Cup", "2018", match_ids="all", progress=False)
     shots = ev[(ev["event_type"] == "SHOT") & (ev["outcome"] != "own_goal").fillna(True)].copy()
-    shots["team_name"] = shots["team_name"].map(_canon)
+    if source == "wyscout":
+        shots["team_name"] = shots["team_id"].map(team_names()).astype("string")
     shots["subtype"] = [shot_subtype(source, e) for e in shots["extra"]]
-    return shots.merge(match_key_table(source), on="match_id")
+    return shots.merge(match_key_table(), on="match_id")
 
 
 def compare() -> tuple[pd.DataFrame, pd.DataFrame, pd.DataFrame]:
